@@ -1,0 +1,34 @@
+# Luminovo product marketing challenge
+
+Work in progress. So far: the market radar.
+
+## Run the radar
+
+You need Python 3.9 or newer and Claude Code. There are no packages to install and no API keys.
+
+1. Open this folder in Claude Code.
+2. Type `/radar`.
+
+It collects new items from the public sources in `radar/sources.json`, decides on each one, checks its own evidence, and writes `report.md` in a new folder under `radar/runs/`.
+
+To try new input, add a source to `radar/sources.json` and run it again.
+
+Without Claude Code: run `python3 radar/radar.py collect`, write `decisions.json` by hand, then run `python3 radar/radar.py finish <run folder name>`.
+
+## What is in a run
+
+| File | What it is |
+|---|---|
+| `items.json` | The original log: every source, what it returned, what was skipped and why, and any errors |
+| `decisions.json` | One verdict and reason for every item |
+| `report.md` | The readable version |
+
+Run folders are named by UTC start time and are never edited after the day they were made.
+
+## Known limits
+
+- The first run treats existing competitor blog posts as a baseline, not as news.
+- Busy feeds are capped. The log shows how many items were cut.
+- The compliance search is noisy, because "REACH" is also an ordinary word.
+- Some sources show only the first lines without a subscription. We quote only what is public.
+- SiliconExpert blocks automated reading, so the second competitor is Z2Data.

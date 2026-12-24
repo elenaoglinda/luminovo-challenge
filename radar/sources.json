@@ -1,0 +1,19 @@
+{
+  "max_age_days": 14,
+  "max_items": 15,
+  "sources": [
+    {"id": "fedreg", "kind": "fedreg", "topic": "trade rules", "url": "https://www.federalregister.gov/api/v1/documents.json?conditions[term]=semiconductor&conditions[agencies][]=industry-and-security-bureau&conditions[agencies][]=trade-representative-office-of-united-states&conditions[agencies][]=international-trade-administration&order=newest&per_page=20"},
+    {"id": "electronicsweekly", "kind": "rss", "topic": "industry", "url": "https://www.electronicsweekly.com/feed/"},
+    {"id": "eetimes", "kind": "rss", "topic": "industry", "url": "https://www.eetimes.com/feed/"},
+    {"id": "supplychaindive", "kind": "rss", "topic": "supply chain", "url": "https://www.supplychaindive.com/feeds/news/"},
+    {"id": "digitimes", "kind": "rss", "max_items": 30, "topic": "components", "url": "https://www.digitimes.com/rss/daily.xml"},
+    {"id": "gnews-eol", "kind": "rss", "topic": "end of life", "url": "https://news.google.com/rss/search?q=%22end+of+life%22+semiconductor+component+when:14d&hl=en-US&gl=US&ceid=US:en"},
+    {"id": "gnews-shortage", "kind": "rss", "topic": "shortage and price", "url": "https://news.google.com/rss/search?q=electronic+components+(shortage+OR+%22lead+times%22+OR+%22price+increase%22)+when:7d&hl=en-US&gl=US&ceid=US:en"},
+    {"id": "gnews-ems", "kind": "rss", "topic": "EMS market", "url": "https://news.google.com/rss/search?q=%22electronics+manufacturing+services%22+OR+%22EMS+provider%22+when:7d&hl=en-US&gl=US&ceid=US:en"},
+    {"id": "gnews-compliance", "kind": "rss", "topic": "compliance", "url": "https://news.google.com/rss/search?q=(REACH+OR+RoHS+OR+PFAS)+electronics+when:14d&hl=en-US&gl=US&ceid=US:en"},
+    {"id": "calcuquote-news", "kind": "rss", "topic": "competitor: CalcuQuote", "max_age_days": 90, "url": "https://news.google.com/rss/search?q=CalcuQuote&hl=en-US&gl=US&ceid=US:en"},
+    {"id": "calcuquote-blog", "kind": "links", "topic": "competitor: CalcuQuote", "match": "/blog/", "url": "https://www.calcuquote.com/blog"},
+    {"id": "z2data-news", "kind": "rss", "topic": "competitor: Z2Data", "max_age_days": 90, "url": "https://news.google.com/rss/search?q=Z2Data&hl=en-US&gl=US&ceid=US:en"},
+    {"id": "z2data-insights", "kind": "links", "topic": "competitor: Z2Data", "match": "/insights/", "url": "https://www.z2data.com/insights"}
+  ]
+}
