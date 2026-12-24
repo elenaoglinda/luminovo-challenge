@@ -1,5 +1,7 @@
 # Bold move: The Last Strip (concept, nothing built yet)
 
+> **Dropped on 24 December 2026.** Reasons in [DROPPED.md](DROPPED.md).
+
 Checked on 24 December 2026.
 
 ## The idea
