@@ -1,6 +1,6 @@
 # The Crisis Desk: test before building
 
-Tested on 24 December 2026. Status: passes with three changes. Not built, and not yet chosen as the bold move.
+Tested on 24 December 2026. Status: passes with four changes. The lead example moved from Nexperia to the ceramic capacitor shortage (see "Second test"). Not built, and not yet chosen as the bold move.
 
 **The idea:** when a chip supplier gets into trouble, a manufacturer's customer asks "are you affected?". Luminovo answers for selected companies the same day, with a letter they can forward to that customer.
 
@@ -31,6 +31,34 @@ Answer: the product uses three Nexperia parts. All three were in stock that day,
 1. Promise a clear answer the same day, sorted into "affected", "not affected" and "needs proof from the supplier". Do not promise full proof.
 2. Let selected companies reserve a place before a crisis, so leads do not depend on one.
 3. A person approves every letter.
+4. Do not lead with Nexperia. Use the shortage buyers have now, and keep the desk open to any crisis.
 
-## Limits of this test
+## Second test: ceramic capacitors instead of Nexperia
+**Why change:** Luminovo already has a free Nexperia search, and the three Nexperia parts were easy to buy. With that example the idea looks like a copy, and it is not urgent.
+
+**Why ceramic capacitors:**
+- The shortage is happening now. TrendForce expects AI-related shortages to last through the first half of 2027, and says makers have stopped taking some new orders for standard consumer types too ([I-Connect007](https://iconnect007.com/article/152606/mlcc-contract-prices-to-rise-further-in-1q27-amid-ai-driven-supply-shortages/152603/ein)).
+- Fusion Worldwide, a parts broker that profits from shortages, says AI buyers come first and industrial and automotive manufacturers absorb the cuts ([Fusion](https://info.fusionww.com/blog/the-mlcc-shortage-has-moved-oems-not-cms-now-own-the-risk)).
+- Luminovo writes about the topic, but no capacitor search or check was found on its site.
+
+**Against it:** the shortage is uneven. Altium reports that lead times for standard sizes are [relatively stable](https://resources.altium.com/p/will-component-supply-loosen-up-in-2027). The desk has to say which parts are at risk, not "capacitors are short".
+
+**Same battery controller, new question: "Can you still deliver?"**
+- 9 of its 61 lines are ceramic capacitors, 46 pieces per board. All 9 come from Samsung Electro-Mechanics, and no line names a backup maker.
+- 7 of the 9 had more than 60,000 pieces in stock at the distributor LCSC on 24 December 2026. The other two:
+
+| Capacitor | Per board | Stock at LCSC | Enough for | Same size and rating from another maker, in stock |
+|---|---|---|---|---|
+| [CL31B225KCHSNNE](https://www.lcsc.com/product-detail/C170101.html), 2.2 µF, 100 V | 2 | 110 | 55 boards | [Yageo CC1206KKX7R0BB225](https://www.lcsc.com/product-detail/C577211.html), 1,631,650 |
+| [CL31A476MPHNNNE](https://www.lcsc.com/product-detail/C96123.html), 47 µF, 10 V | 2 | 3,845 | 1,922 boards | [Murata GRM31CR61A476ME15L](https://www.lcsc.com/product-detail/C94034.html), 43,730 |
+
+An engineer has to approve either swap. Samsung's own pages list both parts as in mass production, so they are not being phased out.
+
+**Limits:** stock comes from one distributor. Four others and Octopart refused or did not answer automated lookups. Low stock at one seller does not prove a shortage of that part.
+
+**Other options looked at:**
+- STMicroelectronics: long lead times and a reported price rise on 1 January 2027, not confirmed by ST (search results only). This product has no ST parts.
+- China's rare earth deadline on 10 January: real, but it may be extended again, and a parts list does not show which parts contain rare earths.
+
+## Limits of the first test
 One parts list, one crisis, one day. Octopart may be out of date. Nexperia's product pages could not be read. No buyer has been asked.
