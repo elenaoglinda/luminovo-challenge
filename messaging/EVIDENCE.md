@@ -68,7 +68,9 @@ Buyer: EMS estimator, who knows how long a quote takes.
 - "The Luminovo portion of it is 20 minutes." ([Omega EMS case study](https://luminovo.com/customers/case-studies/omega-ems))
 - "Quote lead time dropped from 3 to 4 weeks to 2 to 3 days." ([Ihlemann case study](https://luminovo.com/customers/case-studies/ihlemann))
 
-They measure different things: matching parts, costing material, answering the customer. No page explains that.
+The customer stories say what they measure: Omega's 20 minutes is "Material costing per BOM", Ihlemann's 2 to 3 days is "Quote turnaround". The three illustrations all say "quote ready" and give three different times without a reason.
+
+*Corrected on 24 December: we first wrote that no page explains the numbers. The case studies do.*
 
 ### 5. The biggest claims have no proof next to them
 Buyer: anyone comparing vendors.

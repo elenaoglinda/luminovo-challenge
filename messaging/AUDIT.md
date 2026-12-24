@@ -28,7 +28,7 @@ The last sentence is a promise. Customer success has to agree to it first.
 - "The Luminovo portion of it is 20 minutes." ([Omega EMS](https://luminovo.com/customers/case-studies/omega-ems))
 - "Quote lead time dropped from 3 to 4 weeks to 2 to 3 days." ([Ihlemann](https://luminovo.com/customers/case-studies/ihlemann))
 
-**Who it puts off:** the estimator, who knows how long a quote takes. The numbers can all be true, because they measure different steps. But no page says so, and the fastest ones come from illustrations. A reader who sees 38 seconds first has a reason to doubt the 20 minutes that a customer confirmed.
+**Who it puts off:** the estimator, who knows how long a quote takes. The customer stories are clear: 20 minutes is Omega's material costing, 2 to 3 days is Ihlemann's full turnaround. The product illustrations are the problem. All three say "quote ready", with 38 seconds, 14 minutes and 2.4 hours, and nothing explains the gap. The one with 412 parts is the fastest, the one with 227 parts takes 14 minutes. A reader who sees 38 seconds first has a reason to doubt the numbers that customers confirmed.
 
 **Fix:** one rule for every page. A time always names the step and the customer, and illustrations carry no times.
 
@@ -41,6 +41,8 @@ The last sentence is a promise. Customer success has to agree to it first.
 
 **Who it puts off:** the head of procurement at a manufacturer. The first customer they meet quotes for a living. Voices from their own side of the table start on slide 2. This buyer needs the proof most: a founder said in 2025 that about 80% of customers were contract manufacturers.
 - "Around 80 % of those are contract manufacturers" ([Altium podcast](https://resources.altium.com/p/ai-powered-pcb-supply-chain-management-luminovos-timon-ruban))
+
+**How serious it is:** the smallest of the three. Nothing on the page is false and the right stories are there. They come too late.
 
 **Fix:** the section below.
 
