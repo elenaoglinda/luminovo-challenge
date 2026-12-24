@@ -14,7 +14,7 @@ The QR code opens a checker. The buyer pastes part numbers and sees which ones a
 
 | Test | Result |
 |---|---|
-| Is it new? | Seven searches in English and German found no campaign like it. This is not proof that none exists. Mailing objects to business buyers is common; the chips and the deadline are the new part. |
+| Is it new? | Six searches in English and German found no campaign like it. This is not proof that none exists. Mailing objects to business buyers is common; the chips and the deadline are the new part. |
 | Can we prove that a company uses the part? | **No.** Searches for two discontinued parts found no named industrial product. The first idea (send a company "its" chip) is dropped because the claim could be false. The strip asks instead of claiming. |
 | Is it under €5,000? | Yes, about €4,575 on the assumptions below. |
 
