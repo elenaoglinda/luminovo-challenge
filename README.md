@@ -29,6 +29,6 @@ Run folders are named by UTC start time and are never edited after the day they 
 
 - The first run treats existing competitor blog posts as a baseline, not as news.
 - Busy feeds are capped. The log shows how many items were cut.
-- The compliance search is noisy, because "REACH" is also an ordinary word.
+- Run 1 missed the EU chemicals agency's final opinions on the PFAS restriction. Its compliance search matched the ordinary word "reach" and filled up with noise. The search was replaced after run 1, and run 1 was left as it was.
 - Some sources show only the first lines without a subscription. We quote only what is public.
 - SiliconExpert blocks automated reading, so the second competitor is Z2Data.
