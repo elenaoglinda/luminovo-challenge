@@ -1,6 +1,34 @@
-# The Crisis Desk: test before building
+# The Crisis Desk
 
-Tested on 24 December 2026. Status: passes with four changes. The lead example moved from Nexperia to the ceramic capacitor shortage (see "Second test"). Not built, and not yet chosen as the bold move.
+Tested on 24 December 2026. Status: passes with four changes. The lead example moved from Nexperia to the ceramic capacitor shortage (see "Second test"). Chosen as the bold move and built as version 1 on 24 December 2026. The two reviewers have not seen it yet.
+
+## Version 1
+
+Put in a parts list and a crisis. The desk sorts every part, looks up live stock, suggests backups and drafts a one-page letter to the customer. Run it with `python3 bold-move/desk/desk.py`. The letter as version 1 wrote it: [letter.pdf](v1/letter.pdf). The desk: [desk.png](v1/desk.png).
+
+**What decides what**
+- Fixed rules sort the parts and write the letter. The same input always gives the same answer. No AI writes to a customer.
+- Claude is used to turn a radar item into a new crisis (`/desk`), and a person decides if the desk opens for it.
+- A part that could not be checked is never called safe.
+
+**Where a person steps in**
+- Every part at risk has to be ticked by a person. Suggested backups need an engineer.
+- The letter stays a draft until someone approves it by name. Any later change turns it back into a draft.
+- A saved stock check cannot be approved, only a live one.
+
+**What building it showed**
+- An index of the same distributor's stock was badly out of date. It listed 114,912 pieces of the capacitor that has 110, and 39,021 of a Texas Instruments chip that is sold out. The desk only trusts the live page.
+- The public parts list asks for an X7R capacitor in one place but names an X5R part. The desk now points this out.
+- Nexperia could become urgent again. A US exemption that protects it runs [only until 10 January 2027](https://www.tradepractitioner.com/2026/11/new-dutch-court-orders-in-the-nexperia-dispute-chinese-proceedings-and-the-us-export-control-deadline/). It is ready as the second crisis.
+
+**Known gaps**
+- Stock comes from one distributor.
+- Backups are searched for ceramic capacitors only. For other parts, a person types one in.
+- The letter is in English only.
+- The safety margin of 5 times the need is our assumption. It can be changed on the page.
+- Reserving a place before a crisis is not built yet. It belongs to the launch plan.
+
+## The test before building
 
 **The idea:** when a chip supplier gets into trouble, a manufacturer's customer asks "are you affected?". Luminovo answers for selected companies the same day, with a letter they can forward to that customer.
 

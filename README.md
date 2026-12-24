@@ -1,6 +1,6 @@
 # Luminovo product marketing challenge
 
-Work in progress. So far: the market radar, the sales tool and the messaging audit.
+Work in progress. So far: the market radar, the sales tool, the messaging audit and version 1 of the bold move, the Crisis Desk.
 
 ## Run the radar
 
@@ -34,6 +34,19 @@ Open `sales/index.html` in a browser. It works offline and needs no install. Ent
 - If the tool does not know an objection, it says so. Then type `/deal` in Claude Code with the industry, contact and objection.
 - The three test deals and where a person steps in: `sales/DEALS.md`.
 
+## Use the Crisis Desk
+
+1. Run `python3 bold-move/desk/desk.py` and open http://127.0.0.1:8791
+2. Pick a crisis, or type any chip maker.
+3. Choose a CSV parts list, or copy the table from Excel and paste it. It needs a header row and a column with the makers' part numbers. English and German headers work.
+4. Check the parts it flags, add your name and approve the letter. Then print it or save it as a PDF.
+
+- Only part numbers leave your computer, to look up stock. Nothing is stored.
+- `python3 bold-move/desk/check.py` tests the rules, the crisis facts, the stock lookup and the server. The rule tests need Node.js or a Mac.
+- To add a crisis, type `/desk` in Claude Code with a radar item or a news link.
+- Just want to read the letter? Open `bold-move/v1/letter.pdf`.
+- Why this idea, how it was tested and what is still open: `bold-move/CRISIS-DESK.md`.
+
 ## Read the messaging audit
 
 Start with `messaging/AUDIT.md`. Open `messaging/section.html` in a browser to see the rewritten website section.
@@ -42,6 +55,8 @@ Start with `messaging/AUDIT.md`. Open `messaging/section.html` in a browser to s
 
 ## Known limits
 
+- The Crisis Desk reads stock at one distributor, LCSC. A part that is sold out there may be available elsewhere. In real use, Luminovo's own supplier data should replace it.
+- It reads CSV files and pasted tables, not Excel files.
 - The sales tool recognizes objections by their wording. An unusual phrase can be missed or misread, so it always shows how it understood the buyer.
 - It uses 17 of the 32 case study pages. The others mostly repeat the same proof about faster quotes.
 

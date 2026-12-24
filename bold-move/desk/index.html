@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Crisis Desk</title>
+<style>
+:root{--ink:#1e0500;--muted:#62504d;--bg:#ece4e0;--paper:#fcfbfa;--line:#d4cbc7;--violet:#a684f8;--violet-soft:#e6dcfd;--lime:#f3ff7a;--idle:#c9bcb6;
+--display:"Rinter","ABC Social","Helvetica Neue",Helvetica,Arial,sans-serif;--body:"ABC Social","Helvetica Neue",Helvetica,Arial,sans-serif}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.45 var(--body)}
+h1,h2,h3{font-family:var(--display);font-weight:400;margin:0;text-wrap:balance}
+p{margin:0}
+a{color:inherit;text-underline-offset:3px}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+
+/* the board: every piece of the product, drawn at its real proportions */
+.top{background:var(--ink);color:var(--paper);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px 64px;padding:44px max(24px,calc((100vw - 1240px)/2)) 40px;border-bottom-right-radius:72px}
+.top :focus-visible{outline-color:var(--paper)}
+.top h1{font-size:clamp(38px,4.6vw,60px);line-height:1.02}
+.top .lead{margin-top:16px;font-size:19px;line-height:1.4;max-width:34ch;color:#e4d9d5}
+.board{display:flex;flex-wrap:wrap;gap:5px;align-items:center;align-content:flex-start}
+.piece{display:block;flex:none;border-radius:1px;background:transparent;box-shadow:inset 0 0 0 1px #7d6963}
+.piece.covered{background:var(--paper);box-shadow:none}
+.piece.short,.piece.thin,.piece.single{background:var(--violet);box-shadow:0 0 0 2px var(--ink),0 0 0 3px var(--violet)}
+.piece.unknown{box-shadow:inset 0 0 0 1px var(--violet);background:repeating-linear-gradient(45deg,var(--violet) 0 1px,transparent 1px 3px)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:20px;font-size:14px;color:#e4d9d5}
+.legend span{display:inline-flex;align-items:center;gap:9px}
+
+.wrap{max-width:1240px;margin:0 auto;padding:40px 0 72px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,640px);gap:56px;align-items:start}
+@media(max-width:1290px){.wrap{padding-left:24px;padding-right:24px}}
+.steps{display:grid;gap:36px}
+.step>h2{font-size:24px;line-height:28px;display:flex;gap:12px;margin-bottom:16px}
+.step>h2 b{font-weight:400;color:var(--muted)}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.wide{grid-column:1/-1}
+label.f{display:grid;gap:6px;font-weight:500;font-size:14px;align-content:start}
+.in{font-weight:400;font-size:16px;line-height:1.4;background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:10px 12px;width:100%}
+textarea.in{min-height:92px;resize:vertical;font-size:14px}
+button{font-weight:500;font-size:14px;line-height:16px;border-radius:6px;border:1px solid #bfb2ac;background:transparent;padding:11px 12px;cursor:pointer}
+button:hover{background:rgba(30,5,0,.05)}
+button.main{background:var(--lime);border-color:var(--lime);font-size:16px;line-height:20px;padding:13px 18px}
+button.main:hover{background:#e9f75f}
+button:disabled{background:transparent;border-color:var(--line);color:var(--muted);cursor:not-allowed}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.small{font-size:14px;line-height:1.45;color:var(--muted)}
+.facts{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:8px;font-size:15px}
+.facts a{color:var(--muted);font-size:14px}
+.note{background:var(--violet-soft);border-radius:8px;padding:11px 14px;font-size:15px;margin-top:14px}
+.note.bad{background:var(--violet)}
+.drop{border-radius:8px;outline:2px dashed transparent;outline-offset:6px}
+.drop.over{outline-color:var(--violet)}
+
+.part{border-top:1px solid #c9bcb6;padding:18px 0 20px;display:grid;gap:12px}
+.part:last-of-type{border-bottom:1px solid #c9bcb6}
+.part header{display:flex;justify-content:space-between;gap:12px;align-items:baseline;flex-wrap:wrap}
+.part h3{font-size:18px;line-height:24px;overflow-wrap:anywhere}
+.chip{font-weight:500;font-size:13px;line-height:16px;border-radius:4px;padding:4px 8px;background:var(--violet);white-space:nowrap}
+.chip.covered{background:var(--paper)}
+.chip.unknown{background:transparent;box-shadow:inset 0 0 0 1px var(--violet)}
+.tick{display:flex;gap:10px;align-items:center;font-weight:500;font-size:15px;cursor:pointer;min-height:28px}
+.tick input{width:20px;height:20px;margin:0;accent-color:var(--ink);flex:none}
+details{margin-top:14px;font-size:15px}
+summary{cursor:pointer;font-weight:500;padding:4px 0}
+details ul{margin:8px 0 0;padding:0;list-style:none;display:grid;gap:6px;font-size:14px}
+.sales{background:var(--paper);border-radius:10px;padding:20px 22px}
+.sales h2{font-size:20px;line-height:24px}
+.sales blockquote{margin:12px 0 16px;font:400 19px/1.4 var(--display)}
+
+/* the letter */
+.side{position:sticky;top:24px;display:grid;gap:12px}
+.letter{background:#fff;border-radius:3px;padding:44px 48px 40px;display:grid;gap:22px;font-size:15px;line-height:1.5;box-shadow:0 1px 0 #cfc3bd,0 18px 40px -28px rgba(30,5,0,.45)}
+.lhead{display:flex;justify-content:space-between;gap:24px;align-items:flex-start}
+.lhead strong{font-weight:500;font-size:17px;display:block}
+.stamp{font-weight:500;font-size:13px;line-height:16px;border-radius:4px;padding:5px 9px;background:var(--violet);white-space:nowrap}
+.stamp.ok{background:var(--lime)}
+.letter h2{font-size:29px;line-height:1.14}
+.answer{font:400 19px/1.42 var(--display)}
+.letter .board{gap:3px}
+.letter .piece{box-shadow:inset 0 0 0 1px #cbbfb9}
+.letter .piece.covered{background:var(--ink);box-shadow:none}
+.letter .piece.short,.letter .piece.thin,.letter .piece.single{background:var(--violet);box-shadow:0 0 0 1.5px #fff,0 0 0 2.5px var(--violet)}
+.letter .piece.unknown{box-shadow:inset 0 0 0 1px var(--violet)}
+.letter figure{margin:0}
+.letter figcaption{margin-top:10px;font-size:13px;color:var(--muted)}
+.letter h3{font-size:17px;line-height:22px;margin-bottom:8px}
+.letter ul{margin:0;padding:0;list-style:none;display:grid;gap:6px}
+.lpart{border-top:1px solid var(--line);padding:11px 0 12px;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:4px 20px}
+.lpart b{font-weight:500;overflow-wrap:anywhere;display:block}
+.lpart span{color:var(--muted);font-size:14px}
+.sign{border-top:1px solid var(--ink);padding-top:12px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px}
+.foot{max-width:1240px;margin:0 auto;padding:0 24px 48px;font-size:14px;color:var(--muted)}
+
+@media(max-width:1020px){.wrap{grid-template-columns:minmax(0,1fr);gap:44px}.side{position:static}.top{grid-template-columns:minmax(0,1fr);border-bottom-right-radius:48px}}
+@media(max-width:560px){.wrap{padding:28px 16px 48px}.top{padding:32px 16px 28px}.letter{padding:26px 20px}.grid{grid-template-columns:minmax(0,1fr)}.lpart{grid-template-columns:minmax(0,1fr)}.letter h2{font-size:24px}.answer{font-size:17px}.foot{padding:0 16px 32px}.lhead{flex-direction:column-reverse;gap:12px}}
+@page{size:A4;margin:14mm 17mm}
+@media print{body{background:#fff;print-color-adjust:exact;-webkit-print-color-adjust:exact}.top,.steps,.foot,.actions{display:none!important}.wrap{display:block;padding:0;max-width:none}.side{position:static;display:block}.letter{box-shadow:none;padding:0;gap:13px;font-size:10pt;line-height:1.38}.letter h2{font-size:20pt}.letter h3{font-size:12pt;margin-bottom:5px}.letter ul{gap:3px}.lpart{padding:8px 0}.answer{font-size:13pt}.lpart,.sign,.letter figure{break-inside:avoid}.lpart{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}.lhead{flex-direction:row}}
+</style>
+</head>
+<body>
+<header class="top">
+ <div>
+  <h1>The Crisis Desk</h1>
+  <p class="lead">A customer asks if you can still deliver. Put in the parts list and send them an answer today.</p>
+ </div>
+ <div>
+  <div class="board" id="board" role="img"></div>
+  <div class="legend" id="legend"></div>
+ </div>
+</header>
+
+<main class="wrap">
+ <div class="steps">
+  <section class="step">
+   <h2><b>1</b>What is the crisis?</h2>
+   <div class="grid">
+    <label class="f">Crisis<select class="in" id="crisis"></select></label>
+    <label class="f" id="makerBox" hidden>Chip maker<input class="in" id="maker" placeholder="Texas Instruments" autocomplete="off"></label>
+   </div>
+   <ul class="facts" id="facts"></ul>
+   <p class="note" id="careful"></p>
+  </section>
+
+  <section class="step">
+   <h2><b>2</b>Which product, and how many?</h2>
+   <div class="grid">
+    <div class="wide drop" id="drop">
+     <div class="row"><button type="button" id="pickFile">Choose a CSV file</button><button type="button" data-list="battery">Battery controller</button><button type="button" data-list="solar">Solar charge controller</button></div>
+     <input type="file" id="file" accept=".csv,.tsv,.txt,text/csv" hidden>
+     <label class="f" style="margin-top:14px">Or copy the table from Excel and paste it here<textarea class="in" id="paste" spellcheck="false" placeholder="With the header row. It needs a column with the makers’ part numbers."></textarea></label>
+     <p class="small" id="listInfo" role="status" style="margin-top:8px"></p>
+    </div>
+    <label class="f">Product<input class="in" id="product" autocomplete="off"></label>
+    <label class="f">Units to deliver<input class="in" id="units" type="number" min="1" step="1"></label>
+    <label class="f">Your company<input class="in" id="sender" autocomplete="off"></label>
+    <label class="f">Your customer<input class="in" id="customer" autocomplete="off"></label>
+    <label class="f">Safety margin (times the need)<input class="in" id="margin" type="number" min="1" step="0.5"></label>
+    <label class="f">Next update to the customer<input class="in" id="next" type="date"></label>
+   </div>
+   <div class="row" style="margin-top:18px"><button type="button" class="main" id="run">Check the parts</button><span class="small" id="status" role="status"></span></div>
+   <p class="small" style="margin-top:12px">Only part numbers are sent out, to look up stock. Company names, quantities and the letter stay on this computer.</p>
+  </section>
+
+  <section class="step" id="review">
+   <h2><b>3</b><span id="reviewTitle">Check each part</span></h2>
+   <p class="note" id="saved" style="margin:0 0 16px" hidden></p>
+   <div id="parts"></div>
+   <p class="note" id="noticed" hidden></p>
+   <details id="fineBox"><summary></summary><ul></ul></details>
+  </section>
+
+  <section class="step">
+   <h2><b>4</b>Approve the letter</h2>
+   <div class="grid">
+    <label class="f">Your name<input class="in" id="name" autocomplete="off"></label>
+    <label class="f">Your role<input class="in" id="role" autocomplete="off"></label>
+   </div>
+   <div class="row" style="margin-top:16px"><button type="button" class="main" id="approve">Approve the letter</button><span class="small" id="todo" role="status"></span></div>
+  </section>
+
+  <section class="sales">
+   <h2>For sales, after the letter</h2>
+   <blockquote id="say"></blockquote>
+   <button type="button" id="copyNote">Copy note for the CRM</button>
+  </section>
+ </div>
+
+ <div class="side">
+  <article class="letter" id="letter" aria-label="The letter"></article>
+  <div class="row actions"><button type="button" id="print">Print or save as PDF</button><button type="button" id="copy">Copy as text</button></div>
+ </div>
+</main>
+<footer class="foot">A working demo for Luminovo’s product marketing challenge, not an official Luminovo service. Example lists: Libre Solar, open hardware under CERN-OHL-W 2.0. Company names in the example are made up.</footer>
+
+<script src="crises.js"></script>
+<script src="engine.js"></script>
+<script src="saved.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+const el = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
+const link = (txt, url) => { const a = el("a", "", txt); a.href = url; a.target = "_blank"; a.rel = "noopener"; return a; };
+const LABEL = { short: "Too little stock", thin: "Low stock", single: "No second maker", unknown: "Not confirmed", covered: "Covered" };
+const day = d => d.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
+const EXAMPLE = {
+  battery: { product: "battery controller", file: "battery-controller.csv" },
+  solar: { product: "solar charge controller", file: "solar-charge-controller.csv" },
+};
+let list = null, stock = {}, options = {}, own = {}, pick = {}, ticked = {}, approved = null, checked = "", fromSave = false, job = 0;
+
+/* ---- the case as the page knows it now ---- */
+const crisisNow = () => $("crisis").value === "other" ? otherMaker($("maker").value.trim() || "this maker") : CRISES.find(c => c.id === $("crisis").value);
+const caseNow = () => ({ lines: list ? list.lines : [], crisis: crisisNow(), units: Math.max(1, Math.floor(+$("units").value) || 1), margin: Math.max(1, +$("margin").value || 1), stock, own, pick, checked, approved,
+  product: $("product").value.trim() || "product", sender: $("sender").value.trim() || "Your company", customer: $("customer").value.trim() || "Your customer",
+  date: day(new Date()), next: $("next").value ? day(new Date($("next").value + "T12:00")) : "" });
+
+/* ---- stock: live from desk.py, or the saved check when the page runs without it ---- */
+async function ask(path, body) {
+  const r = await fetch(path, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+  if (!r.ok) throw new Error(r.status);
+  return r.json();
+}
+async function check() {
+  const me = ++job, c = caseNow();
+  if (!list) return;
+  if (c.crisis.id === "other" && !$("maker").value.trim()) { $("status").textContent = "Type the chip maker first."; $("maker").focus(); return; }
+  stock = {}; options = {}; pick = {}; ticked = {}; approved = null; checked = ""; fromSave = false;
+  const parts = toCheck(list.lines, c.crisis);
+  $("run").disabled = true;
+  $("status").textContent = parts.length ? "Checking " + plural(parts.length, "part", "parts") + "…" : "";
+  draw();
+  let found = [];
+  if (parts.length) {
+    try { for (let i = 0; i < parts.length; i += 50) found.push(...(await ask("api/stock", { parts: parts.slice(i, i + 50) })).parts); }
+    catch { fromSave = true; found = parts.map(p => SAVED.stock[flat(p)] || { part: p, problem: "No saved stock for this part. Start desk.py to check it live." }); }
+  }
+  if (me !== job) return;
+  found.forEach(f => stock[flat(f.part)] = f);
+  const times = found.map(f => f.checked).filter(Boolean).sort();
+  if (times.length) { const t = new Date(times[0]); checked = day(t) + ", " + t.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" }); }
+  draw();
+  await findBackups(me);
+  if (me !== job) return;
+  $("run").disabled = false;
+  $("status").textContent = parts.length ? (fromSave ? "Saved check shown." : "Checked live, " + checked + ".") : "No part in this list is involved.";
+  draw();
+}
+async function findBackups(me) {
+  const c = caseNow();
+  if (c.crisis.scope.kind !== "ceramic") return;
+  const rows = judge(c).risk.filter(r => r.info && !options[r.id]);
+  if (rows.length) $("status").textContent = "Looking for backups…";
+  await Promise.all(rows.map(async r => {
+    let b;
+    try { if (fromSave) throw 0; b = await ask("api/backups", { about: r.info.about, maker: r.info.maker }); }
+    catch { b = { backups: SAVED.backups[r.id] || [] }; }
+    if (me !== job) return;
+    options[r.id] = b.backups;
+    // the best one is suggested; a person still has to tick the part
+    if (!(r.id in pick)) pick[r.id] = b.backups.find(x => x.stock >= r.need) || null;
+  }));
+}
+
+/* ---- drawing ---- */
+const CHIP = { "0201": [.6, .3], "0402": [1, .5], "0603": [1.6, .8], "0805": [2, 1.25], 1206: [3.2, 1.6], 1210: [3.2, 2.5], 1812: [4.5, 3.2], 2220: [5.7, 5], 5931: [15, 7.8] };
+const BODY = [[/SOT-?23/i, 2.9, 2.4], [/SOT-?223/i, 6.5, 7], [/SOD-?123/i, 3.7, 1.6], [/SOD-?323/i, 2.5, 1.25], [/SMC/i, 7.9, 5.9], [/SMB/i, 5.4, 3.6], [/SMA/i, 5, 2.6], [/TO-?220/i, 10, 15], [/TO-?263/i, 10, 15], [/SRN8040/i, 8, 8]];
+function size(l) {
+  let m = /(\d+(?:\.\d+)?)x(\d+(?:\.\d+)?)/.exec(l.size); if (m && +m[1] < 40 && +m[2] < 40) return [+m[1], +m[2]];
+  const chip = ((l.size + " " + (l.info && l.info.about || "")).match(/\b\d{4}\b|_\d{4}/g) || []).map(x => CHIP[x.replace("_", "")]).find(Boolean); if (chip) return chip;
+  const b = BODY.find(x => x[0].test(l.size)); return b ? [b[1], b[2]] : [3.2, 2.5];
+}
+function board(box, j, scale) {
+  box.textContent = "";
+  const total = j.pieces;
+  j.rows.forEach(r => { const [w, h] = size(r); for (let i = 0; i < Math.min(r.qty, 400) && box.childElementCount < 1500; i++) { const p = el("i", "piece " + r.state); p.setAttribute("aria-hidden", "true"); p.style.width = Math.max(3, w * scale) + "px"; p.style.height = Math.max(2, h * scale) + "px"; p.title = (r.part || r.value || r.ref) + (LABEL[r.state] ? ": " + LABEL[r.state].toLowerCase() : ""); box.append(p); } });
+  box.setAttribute("role", "img");
+  box.setAttribute("aria-label", plural(total, "piece", "pieces") + " in the product, " + num(j.riskPieces) + " at risk");
+}
+const count = rows => rows.reduce((n, r) => n + r.qty, 0);
+
+function draw() {
+  const c = caseNow(), j = judge(c);
+  drawCrisis(c); drawTop(j); drawParts(c, j); drawLetter(c, j);
+  const left = groups(j).filter(g => !ticked[g.id]).length, who = $("name").value.trim() && $("role").value.trim(), named = $("product").value.trim(), ready = list && !$("run").disabled && (checked || !j.scope.some(r => r.part));
+  $("approve").disabled = !!approved || !ready || left > 0 || !who || !named || fromSave;
+  $("approve").textContent = approved ? "Approved" : "Approve the letter";
+  $("todo").textContent = approved ? "Any change turns it back into a draft." : !ready ? "Check the parts first." : fromSave ? "A letter needs a live stock check before it can be approved. Start desk.py." : [left ? plural(left, "part", "parts") + " still to check" : "", named ? "" : "name the product", who ? "" : "add your name and role"].filter(Boolean).join(", ").replace(/^./, x => x.toUpperCase()) + (left || !who || !named ? "." : "");
+  $("say").textContent = "“" + handover(c, j).say + "”";
+}
+function drawCrisis(c) {
+  $("makerBox").hidden = $("crisis").value !== "other";
+  const f = $("facts"); f.textContent = "";
+  c.crisis.facts.forEach(x => { const li = el("li", "", x.t + " "); li.append(link(x.by, x.url)); f.append(li); });
+  const k = $("careful"); k.textContent = c.crisis.careful.t + (c.crisis.careful.url ? " " : "");
+  if (c.crisis.careful.url) k.append(link(c.crisis.careful.by, c.crisis.careful.url));
+}
+function drawTop(j) {
+  board($("board"), j, innerWidth < 560 ? 4.4 : 6.5);
+  const g = $("legend"); g.textContent = "";
+  [["short", "at risk", j.risk], ["unknown", "not confirmed", j.unknown], ["covered", "enough stock", j.covered], ["out", "not involved", j.out]].forEach(([s, t, rows]) => { if (!rows.length) return; const x = el("span"), p = el("i", "piece " + s); p.style.cssText = "width:15px;height:7px"; x.append(p, num(count(rows)) + " " + t); g.append(x); });
+}
+/* lines without a part number are checked together */
+function groups(j) {
+  const bare = j.flagged.filter(r => !r.part);
+  // a part covered by the company's own stock stays in the list, so the number can be corrected
+  return [...j.flagged.filter(r => r.part), ...j.covered.filter(r => r.own), ...(bare.length ? [{ id: "bare", bare }] : [])];
+}
+function drawParts(c, j) {
+  const box = $("parts"), gs = groups(j), open = document.activeElement && document.activeElement.id;
+  $("saved").hidden = !fromSave;
+  $("saved").textContent = "Live stock is off, because this page runs without desk.py. You see the check saved on " + checked + ".";
+  $("reviewTitle").textContent = !list ? "Check each part" : gs.length ? "Check " + (gs.length === 1 ? "this part" : "these " + gs.length + " parts") + " yourself" : j.scope.length ? "No part needs checking" : "No part is involved";
+  box.textContent = "";
+  gs.forEach((r, n) => {
+    const s = el("div", "part"), h = el("header"), id = "g" + n;
+    if (r.bare) {
+      h.append(el("h3", "", plural(r.bare.length, "line has", "lines have") + " no part number"), el("span", "chip unknown", LABEL.unknown));
+      s.append(h, el("p", "small", "Positions: " + r.bare.map(b => b.ref || b.value).join(", ")), el("p", "", "They cannot be checked. Add the part numbers to the list, or let the letter say so."));
+    } else {
+      h.append(el("h3", "", r.part), el("span", "chip " + r.state, r.maybe && r.state === "single" ? "Backup not confirmed" : LABEL[r.state]));
+      const about = el("p", "small", [makerOf(r), what(r), r.qty + " per unit"].filter(Boolean).join(", "));
+      const why = el("p", "", r.why + " "); if (r.info && r.info.url) why.append(link("See the stock page", r.info.url));
+      s.append(h, about, why);
+      r.notes2.forEach(t => s.append(el("p", "small", t)));
+      const g = el("div", "grid"), o = el("label", "f", "Your own stock, in pieces"), oi = el("input", "in"); oi.type = "number"; oi.min = 0; oi.id = id + "own"; oi.value = own[r.id] || ""; oi.placeholder = "0";
+      oi.onchange = () => { own[r.id] = Math.max(0, Math.floor(+oi.value) || 0); touch(r.id); };
+      o.append(oi); g.append(o);
+      if (r.state !== "covered") g.append(backupField(c, r, id));
+      s.append(g);
+      const p = r.state !== "covered" && pick[r.id];
+      if (p) { const t = el("p", "small", p.about + ". " + num(p.stock) + " in stock. "); t.append(link("See the stock page", p.url), " An engineer has to approve it" + (c.crisis.scope.kind === "ceramic" ? ", including how much capacitance it keeps at your voltage." : ".")); s.append(t); }
+    }
+    const t = el("label", "tick"), i = el("input"); i.type = "checkbox"; i.id = id + "ok"; i.checked = !!ticked[r.id];
+    i.onchange = () => { ticked[r.id] = i.checked; approved = null; draw(); };
+    t.append(i, r.bare ? "I have seen these lines" : "I have checked this part"); s.append(t); box.append(s);
+  });
+  const odd = j.covered.flatMap(r => r.notes2.filter(t => /asks for/.test(t)).map(t => r.part + ": " + t));
+  $("noticed").hidden = !odd.length; $("noticed").textContent = "Also noticed. " + odd.join(" ");
+  const d = $("fineBox"), ul = d.querySelector("ul"); d.hidden = !j.covered.length; ul.textContent = "";
+  d.querySelector("summary").textContent = plural(j.covered.length, "part has", "parts have") + " enough stock";
+  j.covered.forEach(r => { const li = el("li"); li.append(r.info && r.info.url ? link(r.part, r.info.url) : r.part || r.ref, ", " + [makerOf(r), what(r)].filter(Boolean).join(", ") + ". " + r.why); ul.append(li); });
+  if (open && $(open)) $(open).focus();
+}
+function backupField(c, r, id) {
+  const l = el("label", "f", "Possible backup"), have = options[r.id] || (r.backup ? [r.backup] : []);
+  if (have.length) {
+    const s = el("select", "in"); s.id = id + "alt"; s.add(new Option("No backup yet", ""));
+    have.forEach((b, i) => s.add(new Option(b.maker + " " + b.part, i)));
+    s.value = pick[r.id] ? String(have.indexOf(pick[r.id])) : "";
+    s.onchange = () => { pick[r.id] = s.value === "" ? null : have[+s.value]; touch(r.id); };
+    l.append(s); return l;
+  }
+  const i = el("input", "in"); i.id = id + "alt"; i.placeholder = "Type a part number"; i.value = pick[r.id] ? pick[r.id].part : "";
+  const say = el("span", "small"); say.style.fontWeight = 400;
+  i.onchange = async () => {
+    const p = i.value.trim(); pick[r.id] = null; touch(r.id); if (!p) return;
+    const tell = t => { const now = $(id + "alt"); if (now) now.parentNode.querySelector(".small").textContent = t; };
+    tell("Checking…");
+    let f; try { f = (await ask("api/stock", { parts: [p] })).parts[0]; } catch { f = SAVED.stock[flat(p)] || { problem: "Start desk.py to check it live." }; }
+    if (f.problem) return tell(f.problem);
+    if (c.crisis.scope.kind === "maker" && sameMaker(f.maker, c.crisis.scope.maker)) return tell("Made by " + f.maker + ", the same company.");
+    pick[r.id] = f; touch(r.id);
+  };
+  l.append(i, say); return l;
+}
+/* a changed part has to be checked again, and the letter goes back to draft */
+function touch(id) { ticked[id] = false; approved = null; draw(); }
+
+function drawLetter(c, j) {
+  const L = letter(c, j), a = $("letter"); a.textContent = "";
+  const head = el("div", "lhead"), from = el("div"); from.append(el("strong", "", c.sender), "To " + c.customer, el("br"), c.date);
+  head.append(from, el("span", "stamp" + (c.approved ? " ok" : ""), c.approved ? "Approved" : "Draft, not approved")); a.append(head);
+  a.append(el("h2", "", L.title));
+  if (!list || (j.scope.some(r => r.part) && !checked)) { a.append(el("p", "answer", list ? "The answer appears here once the parts are checked." : "The answer appears here once you put in a parts list.")); return; }
+  a.append(el("p", "answer", L.answer.text));
+  const fig = el("figure"), b = el("div", "board"); board(b, j, 4.2); fig.append(b, el("figcaption", "", "Every piece in one " + c.product + ", drawn roughly to scale: " + num(j.pieces) + " in total" + (j.riskPieces ? ", " + num(j.riskPieces) + " at risk in violet" : "") + (j.covered.length ? ", " + num(count(j.covered)) + " checked and available in black" : "") + "." )); a.append(fig);
+  const part = (t, items) => { if (!items.length) return; const s = el("section"); s.append(el("h3", "", t)); const u = el("ul"); items.forEach(x => u.append(typeof x === "string" ? el("li", "", x) : x)); s.append(u); a.append(s); };
+  if (L.table.length) {
+    const s = el("section"); s.append(el("h3", "", j.unknown.length && !j.risk.length ? "Parts we still have to confirm" : "Parts that need attention"));
+    L.table.forEach(t => { const r = el("div", "lpart"), x = el("div"), y = el("div"); x.append(el("b", "", t.part), el("span", "", t.about)); y.append(t.found + " " + t.doing); r.append(x, y); s.append(r); }); a.append(s);
+  }
+  part("Parts that are fine", L.fine);
+  part("What this check does not cover", L.limits);
+  part("Background", L.facts.map(f => { const li = el("li", "", f.t + " "); li.append(link(f.by, f.url)); return li; }));
+  if (L.next) a.append(el("p", "", L.next));
+  const s = el("div", "sign"); s.append(el("span", "", c.approved ? "Approved by " + c.approved.name + ", " + c.approved.role + ", " + c.approved.date : "Not approved yet"), el("span", "", "Parts checked with Luminovo")); a.append(s);
+}
+
+/* ---- input ---- */
+function load(text, name) {
+  const r = readList(text), info = $("listInfo");
+  if (r.error) { info.textContent = r.error; info.className = "note bad"; return false; }
+  list = r; own = {}; info.className = "small";
+  info.textContent = name + ": " + plural(r.lines.length, "line", "lines") + ", " + plural(count(r.lines), "piece", "pieces") + " per unit. " + r.warn.join(" ");
+  return true;
+}
+function example(k) { $("paste").value = ""; $("product").value = EXAMPLE[k].product; if (load(SAVED.lists[k], EXAMPLE[k].file)) check(); }
+async function readFile(f) {
+  if (!f) return;
+  if (/\.(xlsx?|ods|pdf)$/i.test(f.name)) { $("listInfo").className = "note bad"; $("listInfo").textContent = "This file type cannot be read. Save it as CSV, or copy the table and paste it below."; return; }
+  const raw = await f.arrayBuffer(); let t = new TextDecoder("utf-8").decode(raw);
+  if (t.includes("\uFFFD")) t = new TextDecoder("windows-1252").decode(raw); // older Excel exports
+  $("paste").value = ""; if (load(t, f.name)) { $("product").value = f.name.replace(/\.\w+$/, "").replace(/[-_]+/g, " "); check(); }
+}
+CRISES.forEach(c => $("crisis").add(new Option(c.name, c.id))); $("crisis").add(new Option("Another chip maker", "other"));
+$("units").value = 1000; $("margin").value = 5; $("sender").value = "Example Electronics GmbH"; $("customer").value = "Example Machines AG";
+{ const d = new Date(); d.setDate(d.getDate() + 7); $("next").value = d.toISOString().slice(0, 10); }
+$("crisis").onchange = () => { if ($("crisis").value === "other" && !$("maker").value.trim()) { job++; stock = {}; checked = ""; $("run").disabled = false; $("status").textContent = "Type the chip maker, then check the parts."; draw(); $("maker").focus(); } else check(); };
+$("maker").onchange = check;
+$("maker").onkeydown = e => { if (e.key === "Enter") { e.preventDefault(); $("maker").blur(); } };
+$("run").onclick = check;
+$("pickFile").onclick = () => $("file").click();
+$("file").onchange = e => { readFile(e.target.files[0]); e.target.value = ""; };
+document.querySelectorAll("[data-list]").forEach(b => b.onclick = () => example(b.dataset.list));
+$("paste").onchange = () => { if ($("paste").value.trim() && load($("paste").value, "Pasted list")) { $("product").value = ""; check(); } };
+["dragover", "dragleave", "drop"].forEach(t => $("drop").addEventListener(t, e => { e.preventDefault(); $("drop").classList.toggle("over", t === "dragover"); if (t === "drop") readFile(e.dataTransfer.files[0]); }));
+["units", "margin"].forEach(i => $(i).onchange = async () => { ticked = {}; approved = null; draw(); await findBackups(job); draw(); $("status").textContent = ""; });
+["product", "sender", "customer", "next"].forEach(i => $(i).oninput = () => { approved = null; draw(); });
+["name", "role"].forEach(i => $(i).oninput = () => { approved = null; draw(); });
+$("approve").onclick = () => { approved = { name: $("name").value.trim(), role: $("role").value.trim(), date: day(new Date()) }; draw(); };
+$("print").onclick = () => print();
+async function copyText(b, t) { const was = b.textContent; try { await navigator.clipboard.writeText(t); b.textContent = "Copied"; } catch { b.textContent = "Copy failed"; } setTimeout(() => b.textContent = was, 1800); }
+$("copy").onclick = e => { const c = caseNow(), j = judge(c); copyText(e.currentTarget, plain(c, letter(c, j))); };
+$("copyNote").onclick = e => { const c = caseNow(); copyText(e.currentTarget, handover(c, judge(c)).note); };
+example("battery");
+</script>
+</body>
+</html>
