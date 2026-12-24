@@ -1,0 +1,2856 @@
+{
+ "collected_at": "2026-12-24T08:19:26+00:00",
+ "sources": [
+  {
+   "source": "fedreg",
+   "fetched": 20,
+   "old": 17,
+   "seen": 0,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 0,
+   "new": 3,
+   "seconds": 0.6,
+   "error": null
+  },
+  {
+   "source": "electronicsweekly",
+   "fetched": 10,
+   "old": 0,
+   "seen": 0,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 0,
+   "new": 10,
+   "seconds": 0.4,
+   "error": null
+  },
+  {
+   "source": "eetimes",
+   "fetched": 10,
+   "old": 0,
+   "seen": 0,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 0,
+   "new": 10,
+   "seconds": 0.2,
+   "error": null
+  },
+  {
+   "source": "supplychaindive",
+   "fetched": 10,
+   "old": 0,
+   "seen": 0,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 0,
+   "new": 10,
+   "seconds": 0.1,
+   "error": null
+  },
+  {
+   "source": "digitimes",
+   "fetched": 60,
+   "old": 0,
+   "seen": 0,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 30,
+   "new": 30,
+   "seconds": 1.3,
+   "error": null
+  },
+  {
+   "source": "gnews-eol",
+   "fetched": 17,
+   "old": 0,
+   "seen": 0,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 2,
+   "new": 15,
+   "seconds": 0.2,
+   "error": null
+  },
+  {
+   "source": "gnews-shortage",
+   "fetched": 50,
+   "old": 0,
+   "seen": 0,
+   "duplicate": 1,
+   "baseline": 0,
+   "capped": 34,
+   "new": 15,
+   "seconds": 0.2,
+   "error": null
+  },
+  {
+   "source": "gnews-ems",
+   "fetched": 17,
+   "old": 0,
+   "seen": 0,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 2,
+   "new": 15,
+   "seconds": 0.1,
+   "error": null
+  },
+  {
+   "source": "gnews-compliance",
+   "fetched": 41,
+   "old": 0,
+   "seen": 0,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 26,
+   "new": 15,
+   "seconds": 0.2,
+   "error": null
+  },
+  {
+   "source": "calcuquote-news",
+   "fetched": 6,
+   "old": 4,
+   "seen": 0,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 0,
+   "new": 2,
+   "seconds": 0.1,
+   "error": null
+  },
+  {
+   "source": "calcuquote-blog",
+   "fetched": 152,
+   "old": 0,
+   "seen": 0,
+   "duplicate": 0,
+   "baseline": 152,
+   "capped": 0,
+   "new": 0,
+   "seconds": 2.0,
+   "error": null
+  },
+  {
+   "source": "z2data-news",
+   "fetched": 100,
+   "old": 91,
+   "seen": 0,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 0,
+   "new": 9,
+   "seconds": 0.2,
+   "error": null
+  },
+  {
+   "source": "z2data-insights",
+   "fetched": 13,
+   "old": 0,
+   "seen": 0,
+   "duplicate": 0,
+   "baseline": 13,
+   "capped": 0,
+   "new": 0,
+   "seconds": 0.2,
+   "error": null
+  }
+ ],
+ "items": [
+  {
+   "id": "7c00fa972a",
+   "source": "fedreg",
+   "topic": "trade rules",
+   "title": "Additions and Revisions to the Entity List",
+   "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26009/additions-and-revisions-to-the-entity-list",
+   "date": "2026-12-22",
+   "summary": "In this rule, the Bureau of Industry and Security (BIS) amends the Export Administration Regulations (EAR) by adding 47 entities to the Entity List, under the destinations of Brazil, People's Republic of China (China), France, Indonesia, Japan, Malaysia, Pakistan, Singapore, South Korea, Taiwan, Thailand, and the United Arab Emirates (UAE). These entities have been determined by the U.S. Governmen"
+  },
+  {
+   "id": "1ef7c4cceb",
+   "source": "fedreg",
+   "topic": "trade rules",
+   "title": "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies",
+   "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
+   "date": "2026-12-15",
+   "summary": "The Bureau of Industry and Security (BIS) is implementing a worldwide licensing requirement on certain critical quantum and semiconductor commodities, software, and technologies that are essential to U.S. national security--namely, large-scale helium refrigeration systems, cryogenic electronic computer design automation (Cryo-ECAD) software, ultra stable resonator cavities, and backside power deli"
+  },
+  {
+   "id": "2631416ab6",
+   "source": "fedreg",
+   "topic": "trade rules",
+   "title": "Revisions to Syria's Country Group Status Under the Export Administration Regulations",
+   "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations",
+   "date": "2026-12-10",
+   "summary": "In recognition of changes in the relationship between the United States and Syria, and to facilitate increased U.S. commercial engagement with Syria in support of U.S. economic and strategic interests, the Department of Commerce (Commerce) is issuing this final rule to ease export controls on Syria. This final rule removes Syria from Country Groups E and D:5 and adds Syria to Country Group B. As a"
+  },
+  {
+   "id": "bad2beeb7c",
+   "source": "electronicsweekly",
+   "topic": "industry",
+   "title": "USA confronting electricity shortages",
+   "url": "https://www.electronicsweekly.com/news/business/usa-confronting-electricity-shortages-2026-12/",
+   "date": "2026-12-24",
+   "summary": "PJM Interconnection, which is America’s largest electric grid co-ordinator, and which has been managing the electricity flow across 13 US states and 67 million users for almost 100 years, has […] The post USA confronting electricity shortages appeared first on Electronics Weekly ."
+  },
+  {
+   "id": "a297b85005",
+   "source": "electronicsweekly",
+   "topic": "industry",
+   "title": "The role of MRSS in 6G",
+   "url": "https://www.electronicsweekly.com/news/business/the-role-of-mrss-in-6g-2026-12/",
+   "date": "2026-12-24",
+   "summary": "Multi-Radio Spectrum Sharing (MRSS), with spectrum in the 6.4–8.4 GHz range, is expected to play a similar role in 6G as the C-band did in 5G, says Dell’Oro. “While MRSS […] The post The role of MRSS in 6G appeared first on Electronics Weekly ."
+  },
+  {
+   "id": "664bb5f850",
+   "source": "electronicsweekly",
+   "topic": "industry",
+   "title": "Qubits running on photons",
+   "url": "https://www.electronicsweekly.com/news/business/qubits-running-on-photons-2026-12/",
+   "date": "2026-12-24",
+   "summary": "In the optical world, a single photon can carry one qubit of information, so enabling networks that can operate efficiently at the single photon level is an important research goal. […] The post Qubits running on photons appeared first on Electronics Weekly ."
+  },
+  {
+   "id": "ecebf68a79",
+   "source": "electronicsweekly",
+   "topic": "industry",
+   "title": "EPC in mass production of eGaN FET for power conversion applications",
+   "url": "https://www.electronicsweekly.com/news/business/epc-in-mass-production-for-versatile-egan-fet-for-power-conversion-applications-2026-12/",
+   "date": "2026-12-24",
+   "summary": "Efficient Power Conversion (EPC) has announced the start of mass production of the EPC2375, a 100 V eGaN FET that for high-current power conversion applications, including AI data centre power […] The post EPC in mass production of eGaN FET for power conversion applications appeared first on Electronics Weekly ."
+  },
+  {
+   "id": "4370efc852",
+   "source": "electronicsweekly",
+   "topic": "industry",
+   "title": "Panmesia hooks up with AMD on CXL",
+   "url": "https://www.electronicsweekly.com/news/business/panmesia-hooks-up-with-amd-on-cxl-2026-12/",
+   "date": "2026-12-24",
+   "summary": "Panmnesia, the Korean CXL specialist, is to collaborate with AMD on CXL-based memory expansion for AI datacentres. The two companies will explore various opportunities for collaboration involving Panmnesia’s PCIe 6.4-CXL […] The post Panmesia hooks up with AMD on CXL appeared first on Electronics Weekly ."
+  },
+  {
+   "id": "0db0d20e96",
+   "source": "electronicsweekly",
+   "topic": "industry",
+   "title": "European Tourism Out-Growing the Economy",
+   "url": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/european-tourism-out-growing-the-economy-2026-12/",
+   "date": "2026-12-24",
+   "summary": "In spring 2020, hotels across the world had few guests, fewer bookings and no idea when, or if, business would ever return to the heights of 2019. Six years on, […] The post European Tourism Out-Growing the Economy appeared first on Electronics Weekly ."
+  },
+  {
+   "id": "2eb876b611",
+   "source": "electronicsweekly",
+   "topic": "industry",
+   "title": "Coal Use Rising",
+   "url": "https://www.electronicsweekly.com/blogs/mannerisms/markets/coal-use-rising-2026-12/",
+   "date": "2026-12-23",
+   "summary": "Coal consumption will rise globally in 2026 despite earlier projections to the contrary, says the International Energy Agency Coal 2026 report. At the end of 2025, the IEA had still […] The post Coal Use Rising appeared first on Electronics Weekly ."
+  },
+  {
+   "id": "0b816c1a04",
+   "source": "electronicsweekly",
+   "topic": "industry",
+   "title": "Italy doubtful on backing EU-subsidised datacentre",
+   "url": "https://www.electronicsweekly.com/news/business/italy-doubtful-on-backing-eu-subsidised-datacentre-2026-12/",
+   "date": "2026-12-23",
+   "summary": "The future of an EU-subsidised datacentre in Italy is looking problematic as potential investors question whether it will generate adequate returns. Last July the EU asked for tenders by 31 […] The post Italy doubtful on backing EU-subsidised datacentre appeared first on Electronics Weekly ."
+  },
+  {
+   "id": "713d048d61",
+   "source": "electronicsweekly",
+   "topic": "industry",
+   "title": "Infineon secures 200mm SiC supply",
+   "url": "https://www.electronicsweekly.com/news/business/infineon-secures-200mm-sic-supply-2026-12/",
+   "date": "2026-12-23",
+   "summary": "Infineon and Resonac Corporation have signed a new multi-year supply agreement for 200mm SiC epitaxial materials, supporting Infineon’s transition to 200mm SiC manufacturing. “Silicon carbide is a key technology for […] The post Infineon secures 200mm SiC supply appeared first on Electronics Weekly ."
+  },
+  {
+   "id": "b8b7d6f7d6",
+   "source": "electronicsweekly",
+   "topic": "industry",
+   "title": "Japanese satellite to monitor killer satellites",
+   "url": "https://www.electronicsweekly.com/news/business/japan-to-monitor-killer-satellites-2026-12/",
+   "date": "2026-12-23",
+   "summary": "Japan is to take on the task of keeping an eye on Chinese and Russian killer satellites. Next February, Japan intends to launch a “space domain awareness satellite“ for surveillance […] The post Japanese satellite to monitor killer satellites appeared first on Electronics Weekly ."
+  },
+  {
+   "id": "311c927d16",
+   "source": "eetimes",
+   "topic": "industry",
+   "title": "Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal",
+   "url": "https://www.eetimes.com/siemens-targets-chipmakers-homegrown-verification-burden-with-breker-deal/",
+   "date": "2026-12-23",
+   "summary": "As SoC interactions overwhelm internal test infrastructure, Siemens sees an opportunity to turn specialist expertise into reusable verification products. The post Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal appeared first on EE Times ."
+  },
+  {
+   "id": "30d1938e70",
+   "source": "eetimes",
+   "topic": "industry",
+   "title": "Breaking the 2Mbps Ceiling: Bluetooth HDT & Telink TL753X Unlock Four Major Scenarios",
+   "url": "https://www.eetimes.com/breaking-the-2mbps-ceiling-bluetooth-hdt-telink-tl753x-unlock-four-major-scenarios/",
+   "date": "2026-12-23",
+   "summary": "Ever since Bluetooth® 5.0 introduced the LE 2M PHY, the physical layer rate of Bluetooth Low Energy (Bluetooth® LE) has remained capped at 2 Mbps. After accounting for fixed overhead such as inter-frame space, packet headers, and acknowledgments, actual application throughput has hovered around 1.4 Mbps. Facing demands for lossless spatial audio, color-screen wearables, edge […] The post Breaking "
+  },
+  {
+   "id": "e7b7565fc5",
+   "source": "eetimes",
+   "topic": "industry",
+   "title": "Canada’s FABrIC Funding Pushes Projects from Prototype to Production",
+   "url": "https://www.eetimes.com/canada-fabric-funding-pushes-projects-from-prototype-to-production/",
+   "date": "2026-12-23",
+   "summary": "Canadian semiconductor companies are leveraging federal funding to cut power at the edge and expand nanoscale fabrication. The post Canada’s FABrIC Funding Pushes Projects from Prototype to Production appeared first on EE Times ."
+  },
+  {
+   "id": "e4694aeba1",
+   "source": "eetimes",
+   "topic": "industry",
+   "title": "Four Giants and a Wedding",
+   "url": "https://www.eetimes.com/four-giants-and-a-wedding/",
+   "date": "2026-12-23",
+   "summary": "OpenAI, Anthropic, Synopsys, and Cadence are squeezing AI-EDA startups; defensible data, proofs, and physics may decide winners. The post Four Giants and a Wedding appeared first on EE Times ."
+  },
+  {
+   "id": "92de2d24c0",
+   "source": "eetimes",
+   "topic": "industry",
+   "title": "Vicfuse at electronica 2026: Powering the Future of Circuit Protection",
+   "url": "https://www.eetimes.com/vicfuse-at-electronica-2026-powering-the-future-of-circuit-protection/",
+   "date": "2026-12-22",
+   "summary": "Explore Vicfuse’s certified circuit protection solutions for reliable, low-power electronics at electronica 2026—partner with us today. The post Vicfuse at electronica 2026: Powering the Future of Circuit Protection appeared first on EE Times ."
+  },
+  {
+   "id": "3a4f14552d",
+   "source": "eetimes",
+   "topic": "industry",
+   "title": "Solving Supply Chain Challenges",
+   "url": "https://www.eetimes.com/solving-supply-chain-challenges/",
+   "date": "2026-12-22",
+   "summary": "Learn how Fusion Worldwide helps OEMs, EMS providers, and distributors reduce supply chain risk, manage inventory, and maintain continuity. The post Solving Supply Chain Challenges appeared first on EE Times ."
+  },
+  {
+   "id": "05c3ac49ec",
+   "source": "eetimes",
+   "topic": "industry",
+   "title": "Wolfspeed at Electronica 2026: Powering the Future of AI Data Centers and Grid Infrastructure",
+   "url": "https://www.eetimes.com/wolfspeed-at-electronica-2026-powering-the-future-of-ai-data-centers-and-grid-infrastructure/",
+   "date": "2026-12-22",
+   "summary": "Explore how Wolfspeed’s silicon carbide innovations aim to boost AI data centers and grid infrastructure efficiency—watch the discussion. The post Wolfspeed at Electronica 2026: Powering the Future of AI Data Centers and Grid Infrastructure appeared first on EE Times ."
+  },
+  {
+   "id": "e00ba4fc6c",
+   "source": "eetimes",
+   "topic": "industry",
+   "title": "Mottronix Taps CEA-Leti to Scale Mott-RAM to 1 Mbit",
+   "url": "https://www.eetimes.com/mottronix-taps-cea-leti-to-scale-mott-ram-to-1-mbit/",
+   "date": "2026-12-22",
+   "summary": "Mottronix is positioning its low-power Mott-RAM for in-memory computing at the edge rather than the data center. The post Mottronix Taps CEA-Leti to Scale Mott-RAM to 1 Mbit appeared first on EE Times ."
+  },
+  {
+   "id": "7167a152fc",
+   "source": "eetimes",
+   "topic": "industry",
+   "title": "PCIM Asia New Delhi: AI Data Centers Spur Changes in Rack-Level and GPU Power Delivery",
+   "url": "https://www.eetimes.com/pcim-asia-new-delhi-ai-data-centers-spur-changes-in-rack-level-and-gpu-power-delivery/",
+   "date": "2026-12-22",
+   "summary": "Infineon's Gerald Deboy explains how AI data centers are shifting from 48 V to 800 V DC and pushing power delivery closer to GPUs as rack loads near 1 MW. The post PCIM Asia New Delhi: AI Data Centers Spur Changes in Rack-Level and GPU Power Delivery appeared first on EE Times ."
+  },
+  {
+   "id": "960438a62a",
+   "source": "eetimes",
+   "topic": "industry",
+   "title": "U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds",
+   "url": "https://www.eetimes.com/u-s-canada-semiconductor-corridor-adds-members-as-cross-border-push-meets-tariff-headwinds/",
+   "date": "2026-12-21",
+   "summary": "Thirteen new signatories bring the Northeast Semiconductor Manufacturing Corridor to 27 organizations, as state and provincial leaders pledge to deepen ties in semiconductors, talent, and supply chains despite trade friction. The post U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds appeared first on EE Times ."
+  },
+  {
+   "id": "1bd02d0a81",
+   "source": "supplychaindive",
+   "topic": "supply chain",
+   "title": "US, China extend trade truce by six months as talks continue",
+   "url": "https://www.supplychaindive.com/news/us-china-extend-trade-truce-by-six-months-as-talks-continue/886770/",
+   "date": "2026-12-23",
+   "summary": "The two countries will extend the current trade truce to July 10, 2027, U.S. Treasury Secretary Scott Bessent said in a social media post."
+  },
+  {
+   "id": "ee3eb01d8c",
+   "source": "supplychaindive",
+   "topic": "supply chain",
+   "title": "Tariffs, war and automation: A visual look at 2026 supply chains",
+   "url": "https://www.supplychaindive.com/news/tariffs-war-and-automation-a-visual-look-at-2026-supply-chains/886613/",
+   "date": "2026-12-23",
+   "summary": "Fuel volatility, changes to U.S. trade policy and inventory management tactics were among the topics dominating headlines this year."
+  },
+  {
+   "id": "3b4538c586",
+   "source": "supplychaindive",
+   "topic": "supply chain",
+   "title": "Union Pacific fumbles latest STB directives for Norfolk Southern merger",
+   "url": "https://www.supplychaindive.com/news/union-pacific-fumbles-latest-stb-directives-for-norfolk-southern-merger/886639/",
+   "date": "2026-12-23",
+   "summary": "Union Pacific did not fully abide by an order to look into comments made by its CEO regarding rate increases, according to the Surface Transportation Board."
+  },
+  {
+   "id": "93596ca49c",
+   "source": "supplychaindive",
+   "topic": "supply chain",
+   "title": "Court paves path for $30B of additional tariff refunds",
+   "url": "https://www.supplychaindive.com/news/court-paves-path-for-30b-of-additional-tariff-refunds/886607/",
+   "date": "2026-12-23",
+   "summary": "The Court of International Trade tasked Customs and Border Protection with returning funds to importers that are covered under a class-action lawsuit over unlawful tariffs."
+  },
+  {
+   "id": "c211643b1e",
+   "source": "supplychaindive",
+   "topic": "supply chain",
+   "title": "Walmart touts last-minute holiday delivery options",
+   "url": "https://www.supplychaindive.com/news/walmart-touts-last-minute-holiday-delivery-options/886548/",
+   "date": "2026-12-23",
+   "summary": "The retailer has beefed up its offerings for shoppers with items left on their holiday shopping lists as Christmas fast approaches."
+  },
+  {
+   "id": "ba49565cf0",
+   "source": "supplychaindive",
+   "topic": "supply chain",
+   "title": "Perry Ellis revamps sourcing compliance, risk management through AI",
+   "url": "https://www.supplychaindive.com/news/perry-ellis-revamps-sourcing-compliance-risk-management-through-ai/877268/",
+   "date": "2026-12-22",
+   "summary": "The apparel brand tapped Inspectorio to centralize data on environmental sustainability, regulatory compliance and product traceability."
+  },
+  {
+   "id": "3f46a2870d",
+   "source": "supplychaindive",
+   "topic": "supply chain",
+   "title": "UniUni placed in receivership as brands, 3PLs navigate US pickup halt",
+   "url": "https://www.supplychaindive.com/news/uniuni-placed-in-receivership-as-brands-3pls-navigate-us-pickup-halt/886561/",
+   "date": "2026-12-22",
+   "summary": "The parcel carrier has no liquidity, a lender alleged, while its customers are struggling to recover their packages as Christmas nears."
+  },
+  {
+   "id": "85c91318dc",
+   "source": "supplychaindive",
+   "topic": "supply chain",
+   "title": "CMA CGM wants to up Los Angeles port capacity by 30%",
+   "url": "https://www.supplychaindive.com/news/cma-cgm-wants-to-up-los-angeles-port-capacity-by-30/886445/",
+   "date": "2026-12-22",
+   "summary": "The proposal with Fenix Marine Services would increase annual container capacity by 600,000 TEUs at the Port of Los Angeles if approved."
+  },
+  {
+   "id": "c04489e194",
+   "source": "supplychaindive",
+   "topic": "supply chain",
+   "title": "Senator calls on retailers to keep tariff refunds out of executive pay packages",
+   "url": "https://www.supplychaindive.com/news/senator-calls-on-retailers-to-keep-tariff-refunds-out-of-executive-pay-pack/886190/",
+   "date": "2026-12-22",
+   "summary": "Edward Markey of Massachusetts sent letters to the leadership at companies with the biggest reimbursements, including Amazon, Walmart and Target."
+  },
+  {
+   "id": "39eaaa7c47",
+   "source": "supplychaindive",
+   "topic": "supply chain",
+   "title": "Port of Los Angeles: Cargo momentum expected through February",
+   "url": "https://www.supplychaindive.com/news/port-of-los-angeles-cargo-momentum-expected-through-february/886475/",
+   "date": "2026-12-22",
+   "summary": "Importers have already locked in factory time and vessel capacity ahead of Lunar New Year closures, Executive Director Gene Seroka said."
+  },
+  {
+   "id": "bfde890808",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "G-Tech targets military drones and semiconductor equipment for growth",
+   "url": "https://www.digitimes.com/news/a20261224PD216/military-g-tech-growth-equipment-2027.html",
+   "date": "2026-12-24",
+   "summary": "G-Tech Optoelectronics, a glass-processing company, is transforming its operations around two growth engines for 2027: military drone systems and semiconductor packaging equipment. Together with US strategic partner Aerkomm, G-Tech expects its new US plant to begin shipments in the first quarter of 2027 to markets including the Middle East and Europe, supporting quarter-over-quarter revenue growth"
+  },
+  {
+   "id": "02fed36c48",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "US-China truce buys time for tariffs, not chip export controls",
+   "url": "https://www.digitimes.com/news/a20261224VL222/beijing-wto-2025-equipment.html",
+   "date": "2026-12-24",
+   "summary": "The US and China have bought six more months of tariff peace. They have not bought any for semiconductors."
+  },
+  {
+   "id": "ec0848074f",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Samsung plans 1.4nm pilot line in 2027 to challenge TSMC",
+   "url": "https://www.digitimes.com/news/a20261224VL223/samsung-2027-1.4nm-tsmc-production.html",
+   "date": "2026-12-24",
+   "summary": "Samsung Electronics is reportedly preparing to build a 1.4nm chip pilot line in 2027 as it targets mass production in 2029 and seeks to narrow its technology gap with Taiwan Semiconductor Manufacturing Company (TSMC) amid growing demand for artificial intelligence (AI) chips."
+  },
+  {
+   "id": "82ed48b846",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "AI data centers and EU rules drive new breaker investment",
+   "url": "https://www.digitimes.com/news/a20261224PD227/data-investment-equipment-abb-plant.html",
+   "date": "2026-12-24",
+   "summary": "Demand for circuit breakers and switchgear is rising as AI data centers adopt direct-current (DC) power distribution and European Union regulations phase out fluorinated gases in high-voltage equipment. ABB is investing about US$200 million across Europe to expand production of breakers, low-voltage switchgear and uninterruptible power supply (UPS) systems, while GE Vernova and Hitachi Energy have"
+  },
+  {
+   "id": "1459e5fe45",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "China's rare earth giants close in on the real chokepoint: separation",
+   "url": "https://www.digitimes.com/news/a20261224VL206/supply-chain-2024.html",
+   "date": "2026-12-24",
+   "summary": "China's two dominant rare earth groups are buying their way through the supply chain, taking control of separation plants and the makers of processing chemicals and magnets. The deals would leave fewer hands on the stages that rivals abroad find hardest to replicate."
+  },
+  {
+   "id": "f2fa81df0c",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Interview Part 1: Taiwan project for TSMC-donated chip tools delayed to 2031, says NIAR president",
+   "url": "https://www.digitimes.com/news/a20261224PD214/taiwan-equipment-2024-tsri-tsmc.html",
+   "date": "2026-12-24",
+   "summary": "In January 2024, news spread widely among Taiwan's academic community that TSMC would donate two sets of 12-inch chipmaking equipment to the government—the first such donation in Taiwan's history. The government later accepted the donation and launched the TSRI 2.0 plan. It also proposed the broader Taiwan Chip-based Industrial Innovation Program (Taiwan CbI). However, installing the equipment wil"
+  },
+  {
+   "id": "785aab01c0",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "AWS Trainium 3 supply chain reports normal shipments despite Accton name appearing in BIS listing",
+   "url": "https://www.digitimes.com/news/a20261224PD221/accton-supply-chain-shipments-aws-taiwan.html",
+   "date": "2026-12-24",
+   "summary": "The AI supply chain is facing a turbulent period after the US Bureau of Industry and Security (BIS) named Taiwan networking giant Accton Technology as an alias of a logistics company newly added to its Entity List, a reference Accton says is mistaken. The listing of Accton, a key supplier of Amazon Web Services (AWS) Trainium3, has raised concerns about potential shipment disruptions, but at least"
+  },
+  {
+   "id": "c1c9ecd10b",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Kioxia takes NAND flash into orbit, space-based AI exposes a new hardware bottleneck",
+   "url": "https://www.digitimes.com/news/a20261224VL216/hardware-kioxia-nand-flash-data-technology.html",
+   "date": "2026-12-24",
+   "summary": "Growing constraints on terrestrial AI data centers have prompted the industry to explore orbital computing. While the approach promises abundant solar energy and expanded computing capacity, it presents a new set of engineering challenges in deploying hardware capable of withstanding the space environment."
+  },
+  {
+   "id": "3c0cfbe559",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Injoinic's US$97mn bet on the optical chips China still lacks",
+   "url": "https://www.digitimes.com/news/a20261224VL215/chips-profit-management-revenue-lidar.html",
+   "date": "2026-12-24",
+   "summary": "Injoinic Technology is moving beyond power management chips and into high-speed optical communications. The Chinese chip designer plans to pay CNY648 million (about US$97 million) for a 65% stake in Xiamen Yixinyuan Semiconductor Technology (Eochip), whose receiver chips help convert light signals into usable data."
+  },
+  {
+   "id": "d6bc122470",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Wah Hong Industrial targets 2027 gains from high-speed PCB and AI thermal materials",
+   "url": "https://www.digitimes.com/news/a20261223PD224/materials-2027-wah-hong-pcb-2026.html",
+   "date": "2026-12-24",
+   "summary": "Optoelectronic materials maker Wah Hong Industrial is accelerating its product mix upgrade as rising memory prices and tight supply weigh on consumer electronics demand. The company expects 2027 to show the results of several new product initiatives, including high-speed transmission PCB materials and AI server thermal modules."
+  },
+  {
+   "id": "01f1d68f82",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "OpenAI's 2027 compute bill could reach US$90 billion, adding pressure to IPO",
+   "url": "https://www.digitimes.com/news/a20261224VL219/openai-2027-revenue-ipo-capacity.html",
+   "date": "2026-12-24",
+   "summary": "OpenAI's compute bill for next year could reportedly reach US$90 billion, a figure that may balloon to US$120 billion to US$160 billion by 2028. Investors continue to worry that the AI lab is burning through cash too quickly following stalling third-quarter revenue growth."
+  },
+  {
+   "id": "0030a80282",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Tesla’s Optimus runs into physical AI’s factory problem",
+   "url": "https://www.digitimes.com/news/a20261223VL208/tesla-industrial-competition-optimus-manufacturing.html",
+   "date": "2026-12-24",
+   "summary": "While much of the competition surrounding generative AI has been defined by access to advanced computing infrastructure, a different form of industrial competition is beginning to take shape as AI increasingly extends into the physical world."
+  },
+  {
+   "id": "fc93177431",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "China's US$541mn indium phosphide bet on AI has a 'Beijing problem'",
+   "url": "https://www.digitimes.com/news/a20261224VL213/beijing-capacity-inp-data-2026.html",
+   "date": "2026-12-24",
+   "summary": "Yunnan Lincang Xinyuan Germanium Industry plans to raise up to CNY3.625 billion (about US$541 million) to expand production of indium phosphide (InP), the wafer material behind the high-speed lasers and photodetectors that move data through AI data centers. Demand is not its immediate problem. Making enough good wafers, and getting Beijing's permission to export them, may be harder."
+  },
+  {
+   "id": "68c75e442f",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "MCU lead times stretch out, price pressure persists as AI servers, EVs power 2027 growth",
+   "url": "https://www.digitimes.com/news/a20261224PD218/mcu-2027-price-growth-demand.html",
+   "date": "2026-12-24",
+   "summary": "Microcontroller (MCU) makers that focus on consumer markets were hit in 2026 by the surge in memory prices, which dragged down PCs and gaming devices and, with them, MCU shipments. At the same time, AI servers are driving demand for MCUs in power management, thermal management, and optical communications, and EVs and industrial automation continue to lift demand for 32-bit MCUs. Distributors say M"
+  },
+  {
+   "id": "43247e30b5",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "BOE reportedly wins Apple's approval to supply iPad Air OLED panels",
+   "url": "https://www.digitimes.com/news/a20261224VL214/boe-apple-ipad-air-production-supplier.html",
+   "date": "2026-12-24",
+   "summary": "China's BOE Technology Group has reportedly secured Apple's approval to mass-produce organic light-emitting diode (OLED) panels for the 11-inch iPad Air, giving the US company a second supplier for the model as high memory costs put pressure on device manufacturers."
+  },
+  {
+   "id": "010e469452",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "China tightens its rare earth paper trail from mine to port",
+   "url": "https://www.digitimes.com/news/a20261224VL218/materials-production.html",
+   "date": "2026-12-24",
+   "summary": "China has given regulators a detailed scale for punishing rare earth violations, from exceeding production quotas to failing to record where materials go. The rules do not raise the maximum fines, but they make it clearer when companies should expect to pay them."
+  },
+  {
+   "id": "bd1620dbbb",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Tian Zheng enters SLT testing, eyes 30% 2027 revenue growth",
+   "url": "https://www.digitimes.com/news/a20261224PD219/equipment-revenue-slt-2027-testing.html",
+   "date": "2026-12-24",
+   "summary": "Automation equipment maker Tian Zheng International Precision Machinery said shipments of system level test (SLT) machines co-developed with a domestic company began at the end of the second quarter of 2026, shifting its operational focus from passive components to semiconductors. The move has supported continued revenue growth from the second through fourth quarters, while product mix optimizatio"
+  },
+  {
+   "id": "60288d6087",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "ASML's next China fight is over the machines it has already sold",
+   "url": "https://www.digitimes.com/news/a20261224VL217/asml-duv-sales-dutch.html",
+   "date": "2026-12-24",
+   "summary": "ASML failed to stop Congress from passing the MATCH Act. Now it wants a say in how the legislation is carried out, with one priority above the rest: keeping its engineers inside Chinese chip plants."
+  },
+  {
+   "id": "695ff903f6",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Huahong Grace directs CNY3.86B of share-sale proceeds to Huali technology upgrades and specialty-process development",
+   "url": "https://www.digitimes.com/news/a20261224VL207/huali-technology-shanghai-grace-semiconductor-manufacturing-capacity.html",
+   "date": "2026-12-24",
+   "summary": "Huahong Grace Semiconductor has raised CNY7,556.286 million (US$1.1 billion) through a targeted share issue and plans to use the proceeds to capitalize two wholly owned subsidiaries, with about CNY3,856 million going to Shanghai Huali Microelectronics and about CNY3,645 million to Shanghai Huahong Grace Semiconductor Manufacturing. The Huali injection will fund a technology upgrade project and a s"
+  },
+  {
+   "id": "be3f9aef76",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Samsung, SK Hynix reportedly extend memory supply deals to seven years",
+   "url": "https://www.digitimes.com/news/a20261224VL211/samsung-sk-hynix-2028-demand-technology.html",
+   "date": "2026-12-24",
+   "summary": "Samsung Electronics and SK Hynix have reportedly extended some memory supply agreements from five to seven years as major technology companies seek to secure chips through 2033 for their artificial intelligence (AI) infrastructure projects."
+  },
+  {
+   "id": "5fde777471",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "India keeps laptop, server import permits through 2027 as US trade deal nears",
+   "url": "https://www.digitimes.com/news/a20261224VL202/pc-2027-government-shipments-2026.html",
+   "date": "2026-12-24",
+   "summary": "PC and server suppliers will need Indian government approval to ship into the country for another year, even as New Delhi works to finalize a trade deal with Washington that targets restrictive licensing of technology imports. The extension keeps shipments flowing, but leaves the government free to tighten or drop the rules at any point."
+  },
+  {
+   "id": "589001c5b3",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "LG Innotek validates camera module in orbit as space camera market set to double by 2031",
+   "url": "https://www.digitimes.com/news/a20261224PD211/lg-innotek-camera-module-camera-market-performance.html",
+   "date": "2026-12-24",
+   "summary": "LG Innotek has successfully validated the imaging performance of its five-megapixel space camera module, capturing clear images of Earth from space for the first time using its technology."
+  },
+  {
+   "id": "01a84129f8",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "SK Hynix commits US$10 billion to AI and chip fund",
+   "url": "https://www.digitimes.com/news/a20261224VL212/sk-hynix-investment-2027-manufacturing-demand.html",
+   "date": "2026-12-24",
+   "summary": "SK Hynix has approved a US$10 billion investment in an artificial intelligence (AI) and semiconductor fund for 2027, expanding its investments beyond memory manufacturing as surging demand for AI chips drives record profits."
+  },
+  {
+   "id": "349614f726",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "S-Tech's titanium line runs above full capacity on AI power, aerospace demand",
+   "url": "https://www.digitimes.com/news/a20261224PD207/demand-capacity-2025-2027-equipment.html",
+   "date": "2026-12-24",
+   "summary": "Taiwan-based specialty alloy maker S-Tech Corp. said its titanium alloy vacuum arc remelting (VAR) line is running at more than 100% utilization, with orders visible through the third quarter of 2027, as AI data centers' electricity needs and a shift in Western aerospace sourcing lift demand."
+  },
+  {
+   "id": "fdbc431165",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "US-China truce extension leaves China's January 10 rare earth deadline in place",
+   "url": "https://www.digitimes.com/news/a20261224VL209/beijing-2025-equipment-2027.html",
+   "date": "2026-12-24",
+   "summary": "Washington says its trade truce with Beijing has been extended by six months to July 10, 2027. China's suspension of its broadest rare earth export controls still expires on January 10, and Beijing has yet to publish a notice changing that date."
+  },
+  {
+   "id": "81772a89a6",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "NPUs spread across MCUs as ST calls ecosystem its AI-era moat",
+   "url": "https://www.digitimes.com/news/a20261223PD231/stmicroelectronics-mcu-texas-instruments-renesas-arm.html",
+   "date": "2026-12-24",
+   "summary": "STMicroelectronics (ST) sees its ecosystem, not computing power, as its biggest moat in the AI era, said Remi El-Ouazzane, president of the company's microcontrollers, digital ICs and RF products group. He was responding at a recent Asia-Pacific media briefing to a question on whether the microcontroller (MCU) industry would fall into an AI computing-power arms race like the system-on-chip (SoC) s"
+  },
+  {
+   "id": "0a523aae14",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Doosan Enerbility to boost gas turbine production as AI power demand grows",
+   "url": "https://www.digitimes.com/news/a20261223VL217/doosan-demand-production-2026-financing.html",
+   "date": "2026-12-24",
+   "summary": "South Korea's Doosan Enerbility is set to receive EUR60 million (approx. US$64.1 million) in financing support to upgrade its gas turbine plant in Changwon, as rising electricity demand from artificial intelligence (AI) data centers strains global supplies of power generation equipment."
+  },
+  {
+   "id": "c6ea6fca3d",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Panmnesia, AMD to explore rack-scale CXL memory, with switch still in pre-release",
+   "url": "https://www.digitimes.com/news/a20261224VL205/cxl-switch-amd-production-data-center.html",
+   "date": "2026-12-24",
+   "summary": "South Korean chip designer Panmnesia will work with AMD on expanding AI data center memory over Compute Express Link (CXL). The work centers on Panmnesia's PCIe 6.4-CXL 3.2 Fusion Switch and AMD's EPYC server processors."
+  },
+  {
+   "id": "a5c9952e77",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Foxconn pushes into semi-humanoid robots, backed by subsidiary Pan-International, partner Nvidia",
+   "url": "https://www.digitimes.com/news/a20261224PD210/foxconn-subsidiary-nvidia-automation-robot.html",
+   "date": "2026-12-24",
+   "summary": "Robotics is one of the three future industries in Foxconn's \"3+3+3\" transformation strategy, and the group has been speeding up its push into the field. Foxconn recently said it will exhibit at the US Consumer Electronics Show (CES) for the first time in 2027, showing its combined capabilities in AI, robotics, digital health, and EVs. On December 22 it went further, announcing a Taiwan-based AI ro"
+  },
+  {
+   "id": "f576aa5288",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Tata chairman calls for homegrown chip capabilities as first fab waits until 2028",
+   "url": "https://www.digitimes.com/news/a20261224VL204/fab-chairman-tata-group-2028-chips.html",
+   "date": "2026-12-24",
+   "summary": "Tata Group's drive to develop its own chip technology is entering a more demanding phase. Its chairman has named specialized chips as a pillar of the group's resilience, but its first wafer fab is not due to start production until 2028 and its electronics arm is posting wider losses."
+  },
+  {
+   "id": "572509d816",
+   "source": "gnews-eol",
+   "topic": "end of life",
+   "title": "Prevacuum Sterilization Chambers Market Growth Through 2035 Supported by Replacement of Aging Equipment - IndexBox",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQYWF1RGpvam5oeExSdXMwT01ZQXFtaUFmMlJRYkc1dzJydUxDU0tUd2RBUVZCYjltSlF6ak1jZlB2VG53TU84cG5abC05WktVSTg0UGxZRjhvSkU4ZlpVU1ZoVkl2ZUV3aG5ZVmZMbVpXSVRzZ3FfTDlVeDN4SHJsOVY3OEJzNEcyaWJTUmdkdmlLa3NpU0hmMks5WnpUSzhSRE1vUXE2WnhtYmM5NmVLYU1uTUxfaWVkRWx6ZTZPUEg1dVVsVHg4SWgxZmZ6UQ?oc=5",
+   "date": "2026-12-24",
+   "summary": "Prevacuum Sterilization Chambers Market Growth Through 2035 Supported by Replacement of Aging Equipment IndexBox"
+  },
+  {
+   "id": "fd2d9c49e3",
+   "source": "gnews-eol",
+   "topic": "end of life",
+   "title": "NFC Garment Tracking Tags Market in France: Size, Trends and Forecast to 2035 - IndexBox",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVFAyU3dubi1iMTJQSzZVb1BLeVZ2SDd5WnpXOGEydFdNS0gxc3pBWHNhQkNkNUxfZzc1Z2g2V2pwYm8zZlE3UW1ZdjdXWnNtSC1UTXNHWk1ETDZBSTJWR2ZfWkd6bktzajZrQnBYQUJMLUZ4UWpULVA0OHBUUFRzQkNpOFYzRWsxWHB1cEQ0UGlWV3VWWHlJVTdLVVVmZEJpVlUwVFlaV2FXMXRBV1Y4QjNmUQ?oc=5",
+   "date": "2026-12-22",
+   "summary": "NFC Garment Tracking Tags Market in France: Size, Trends and Forecast to 2035 IndexBox"
+  },
+  {
+   "id": "876403a329",
+   "source": "gnews-eol",
+   "topic": "end of life",
+   "title": "AI demand tightens memory market as OEMs brace for challenging year - Electronic Products & Technology",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRXZTMDFWWnlpOERVaXI3UDMwS2NQN0JEUW54Z0RGRmN2c0h5NkhEMURhNDRBdkxNZDlpMzI1alMzMm0waTY4UE5oU2UyZV9SN05CelNwZEtEMFFlNTNsV1I1MVp1RVo2Y2NBa291UXE5MTVQaC1DTXdjNVBlOXBCLWFyRl93cEZYa0pRWXJkUDg?oc=5",
+   "date": "2026-12-21",
+   "summary": "AI demand tightens memory market as OEMs brace for challenging year Electronic Products & Technology"
+  },
+  {
+   "id": "d71a638980",
+   "source": "gnews-eol",
+   "topic": "end of life",
+   "title": "MABS Resin Market Size, Share & Forecast 2036 - FactMR",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLM3dnOHJEdGc5cXVNMWpHa1hWUlNLVER4MGhzeXhBa2RGeVZPbG9Qd3I5N2g0R0k5YWpuMWRHWnZERUZaM1FETndlUXpwcFdDUmlfM2xhNzR1eWM?oc=5",
+   "date": "2026-12-21",
+   "summary": "MABS Resin Market Size, Share & Forecast 2036 FactMR"
+  },
+  {
+   "id": "e725300de7",
+   "source": "gnews-eol",
+   "topic": "end of life",
+   "title": "EV battery supply chains need stronger safety standards, localisation and industry collaboration, say expert.. - ET Auto",
+   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNczI5TnlKRFNHbGw0WTBoeWRHMElHVnZYcEk0QUF0ellpc0NNZ1FYUVFDdklabkI0eDRmc1YxZGpqNWN1UWtuTk0yY04yUVlvdkhiLWFIa2IxR3Y1bnA1czdmY0dLNzlBV0tad0x6LXBMNW5kN2ViQUVKdnVSbzkzanRQWkdic3ktWXlUWUFYMmtUOGJLdEx6X1g3UHRNekZOWW4zM0YyS1NUaXlSdHN1dmN3dGhqb2tGdDQ5VTZtX0NPckdqTTh4VnhGckdOVUZQRDlKNVlkV20xZkF3cW1mSVhYRUlmcGEyS3hkQS0xdzItUjU1RmNuc2lJbUhwemRUU1ZGUlE4YXd0a0xXcExzZGE0U3FXdDhoNTZDRXJPQ1DSAaYCQVVfeXFMTzVfOGVraUk4NUdvVkt1dWJza3BxSXIycEJDY01xQzk1akw4UXQtYnRCVmttTF9PTDMxb2VBMmVtb1Q4Y1BaY1lQMlFON2tlSlFhdkNyNDBlOGNFZ1pJTFNUR3dZb3UtWjBBemJ6UUtZZVdDRXlQNWRtQU4yZGV3Vnh4V1VvXzJXOGhRSlNGWUZrTUVDWjVrTXlOQjVrRVRkRUduOTZBdWFSYmhsSnZLRjBjZU90OTZPSkd5aGVqT1pkX0MwNklfS1RJTzFnckdoMWs3OVY3QWk2TWdRSjFDTlllb1RRUFZmWXI0UkJyNGNaWkRxZlVZOEpnLUdtZG9FQWE5Z0RLRDgwekRhN19VX21jM2VEd2ZsTnNGRTI3ZDh1RWFSSmNR?oc=5",
+   "date": "2026-12-18",
+   "summary": "EV battery supply chains need stronger safety standards, localisation and industry collaboration, say expert.. ET Auto"
+  },
+  {
+   "id": "f74a735c4c",
+   "source": "gnews-eol",
+   "topic": "end of life",
+   "title": "Australian Red Cross taps Data#3 for device-as-a-service - iTnews",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQS2xMLW5DMm5QTnp1NGlSS2dVLWFrUXRIMDBQYk9sMlkyRl9iQjlRNWROZms2dmtkc2dfNnRFajhRd2MtWjg3eVNsdjF3UUdSNzJfV0dzRy1IV3A2WnJpX2c0ZUZMb251al9HRUgyR2xSYTFkcWpoSkpOLXdQVi1GNjNxUUYzZDVEMEE1X1E0QVZVS1R2VndxZQ?oc=5",
+   "date": "2026-12-17",
+   "summary": "Australian Red Cross taps Data#3 for device-as-a-service iTnews"
+  },
+  {
+   "id": "de7b5722b5",
+   "source": "gnews-eol",
+   "topic": "end of life",
+   "title": "AI Demand, Accelerating Obsolescence and Supply Chain Pressures to Shape Component Availability in 2027 - Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObV9Edmd4eGd3UG9rUWJTSEJPRjhyR3hrbW9uT1VreDAxYl9ZbXZEVzZCZmJDYTRHOWRtX3RlZS1BNlktZkpmZE1PWVVsREpNeGRTbzYzUjcySm9hYnE3MWpOYTZmREFmQTNSdUJZbjVZQ3RVU0RxbHh3VU5DVWs3NzdCd1R2RTNMWXRjRUlQQ2tyWjRWLU1HbzhYSnBvU2JfbDc0WWs3ZEQtQQ?oc=5",
+   "date": "2026-12-15",
+   "summary": "AI Demand, Accelerating Obsolescence and Supply Chain Pressures to Shape Component Availability in 2027 Yahoo Finance"
+  },
+  {
+   "id": "aaffdec1d2",
+   "source": "gnews-eol",
+   "topic": "end of life",
+   "title": "Gallium Market - MarketsandMarkets",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaGtrSHpIRm9aOGZ3cXdka2JNQ1g0WkVsWmZ5TjVkcDA5azJrUDQ1cmVfekU5Y0xKU2VRVDhBTVhUOHMyeUxSSTlMeDRPcF9jQVpxUjllT2ZNYUtLOEZrRnB0clVnS0ZhZ2JOUk5oS0RoZHZGNnB2UUZMaWRmMHNzN1BzTU4?oc=5",
+   "date": "2026-12-15",
+   "summary": "Gallium Market MarketsandMarkets"
+  },
+  {
+   "id": "5641a0485d",
+   "source": "gnews-eol",
+   "topic": "end of life",
+   "title": "BYD and the New Geopolitics of Automotive Power: Vertical Integration - Industrial Ecosystems and the Struggle for Global Technological Sovereignty - https://debuglies.com",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNd0VoV2p5Y0tRUzhCbHFwUkpObUZZcGN1WTctYU5uMkIzb3pfVm1zWDZhZzFuNEFLbUE3ZlNYUnBhNEpkMERVOVlWYkNRa19CSUR5eU9rSldwZV9JMHJ1TUw3ZEk3b21fNFVOSzIxZGgyMmZld3hMYU9Ud09fTktEMXpMVm41aFVXNFNWazlZYXdQc1NiSWZGeXdUbWhrUXpiY1BiM1E4QXZIQUY1VkROdEdSQkc5b1lqWHVLZTV2d3hWQVdFQXZCMTFfaGpocTRmdE0yeEcwTFRQbXhweExURnU1d0lNUzk1X3V6RVFPWUNzYnQ2R2pGZHgwQU5Cb2pOOVlGWHZSZENRQQ?oc=5",
+   "date": "2026-12-15",
+   "summary": "BYD and the New Geopolitics of Automotive Power: Vertical Integration - Industrial Ecosystems and the Struggle for Global Technological Sovereignty https://debuglies.com"
+  },
+  {
+   "id": "714ddab8a5",
+   "source": "gnews-eol",
+   "topic": "end of life",
+   "title": "How to Pick the Most Common Supply Chain Redundancies for Your Business - Z2Data",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRHpTaGNMY2VlMlZDcnFSU0xNUk5SWHEtaDNVdXVCT0oxTk90eDN1WUxvQlhJcnU4SHV2NncxeVdqLUFpTTFCaFFIc2ZWdVNyUnQ5eEU5SFhqQnI1WXIzUVpIeGZTSDRsNnp4QmpYYWROY3NQWFhoNEVDNFhZNkdBNDJRamw5SzNTV3RDSEpGMkF5ak1QQmN3bzNVTzFVX3dkUy04SWNoRQ?oc=5",
+   "date": "2026-12-14",
+   "summary": "How to Pick the Most Common Supply Chain Redundancies for Your Business Z2Data"
+  },
+  {
+   "id": "ff801076d9",
+   "source": "gnews-eol",
+   "topic": "end of life",
+   "title": "LED Packaging Market in France: Size, Trends and Forecast to 2035 - IndexBox",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNb3Q5cFRjdmthUVdnZnBSM19kNjg5Sl9RbEwyWENSTGJidlk0SXN1cXhHNFktMVh1U0N6ektVUTdUM0JrZ0hLaldpM21NejBFYVlTYmNlSGdxeG9UU0Q2c3djb2c3Q0lkcUhqLXNlbDk4VnlqQ0N1SXhjWVZfLUctU1FmbXlvejgyWFJlRlBCcDRDMTRHc1E3dDM5Y2JMY1FZTmJJ?oc=5",
+   "date": "2026-12-14",
+   "summary": "LED Packaging Market in France: Size, Trends and Forecast to 2035 IndexBox"
+  },
+  {
+   "id": "0976f58262",
+   "source": "gnews-eol",
+   "topic": "end of life",
+   "title": "Level-Shifting Gate Drivers Market in Brazil: Size, Trends and Forecast to 2035 - IndexBox",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMTY3cGdMcEw0WDNiVXF3eHBhaXFYVlBXRlc5QUc5V0huNHpIaG5GaTg5dXBpRmIyUTBJVFg0bnlnbTZFcEI3T3N2N25fSGxQeTBUekRSZk9hSUxZbW1VZkpEODUzaEpRZUZkVTFJSGg5T0p4eXlUQk9jcDQ4YmlzaEJBTzZDemdOMjY0eWVvN256SDNiZk91Mm1YUkNnVWVjbzdZTWpUTkRwN2JNeS1ITFc1ZlZJUQ?oc=5",
+   "date": "2026-12-13",
+   "summary": "Level-Shifting Gate Drivers Market in Brazil: Size, Trends and Forecast to 2035 IndexBox"
+  },
+  {
+   "id": "6cda5742e5",
+   "source": "gnews-eol",
+   "topic": "end of life",
+   "title": "Smart Card Materials Market in Mexico: Size, Trends and Forecast to 2035 - IndexBox",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR05VNklFdDBYVklpdUdrYVI5LVk3amJHUUdBSHh5cXZrYmVHSlhlYllFT193NlRfZGJnYTQybE9pRmRhSXJ0X0J3TGs3WkRBVVRMOHVVZ1oyRnBwcDBXQnRHcGZQR3RnYlllaW5nOXNfcGRySnlpRXlpTVM1eFctRE5uRTc1OC1oQVFCQ0VsVDJ5MGhoTS1GVFJHNFhjaGNhSE0yWmtjSGdRYTk3?oc=5",
+   "date": "2026-12-12",
+   "summary": "Smart Card Materials Market in Mexico: Size, Trends and Forecast to 2035 IndexBox"
+  },
+  {
+   "id": "d6540c5109",
+   "source": "gnews-eol",
+   "topic": "end of life",
+   "title": "Supply chain resilience in a semiconductor-powered world - McKinsey & Company",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ21qcm1vcVNoOW5zYnhXaUlhaDd5RVBmck9adDV4Und3TnFRM0tPNGhkOVZ3REhINlRsY3VXYWVXejNfNFZaRzR3aWxiV3ZYd0Itd3dkZVZTWEdKOHZBSVNRYzdoSTBIb1d3Z3Mtd2hYei1iUFZ5MkxhWmxTT3dNVU9XbFhjNTdSb1ZzRFFOR0pjVnNabXVpSkg3V2JwNGo2VVR3TmExemlJdFZjYTNfV3BKQXRhNVdfSVRSUQ?oc=5",
+   "date": "2026-12-11",
+   "summary": "Supply chain resilience in a semiconductor-powered world McKinsey & Company"
+  },
+  {
+   "id": "cd09cc89a2",
+   "source": "gnews-eol",
+   "topic": "end of life",
+   "title": "India’s Electric Revolution Has an Imported Heart - Open Magazine",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU2YwSGpXd2ZXenBYNlUxcXhsRjhiSGtGWV9JMTBodEF5SGhOQXVjdmdrWFphYzV4c1VNaVpLNFh1ZG51LVQwRHVQWFRoOVZzeDdKU1dkb3dBM2FZQjZGSWh1U21RcnhPa1V6UktCeUM0MXg5U0NiVDYyVGFlR0pTRDRDNC0ybm5ZZG1uWm1R?oc=5",
+   "date": "2026-12-11",
+   "summary": "India’s Electric Revolution Has an Imported Heart Open Magazine"
+  },
+  {
+   "id": "1a8eee3df1",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "Market Sees DRAM Surplus Next Year, Industry Warns of Years-Long Shortage - 조선일보",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb1NEU0F3OVIwU1NSdGJsLTVKUk82QUl3eXRpYkhvTkd6cHFPVmJXNEN5MW1rVnRRYUlPNFRzS3FzOFpsRC1NX2hIV0l2cVViZ1UxbVBTSjB3V2lqaXZfek5US3E3NTZuZTE1OWptb2Z4MmJKcmZyRGFYQndqVzdvckR2LU9lZVZl?oc=5",
+   "date": "2026-12-24",
+   "summary": "Market Sees DRAM Surplus Next Year, Industry Warns of Years-Long Shortage 조선일보"
+  },
+  {
+   "id": "2f4aea44fd",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "Even as Memory Prices Cool, Component Costs Soar: Samsung, LG Face Next Year's Launch Price Dilemma - BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1zR3NiZWF4RjNkRDdQNUwxQnJETVQ0Z01DblFLY1ZCNWNTMDhraHhMUGxNS3BQVlVQVTNNNjY1QUoxOHNzbDQ4Ui1VZ3lxcXNqdHk5RTN1V0lZMEpMSGJkZmNkSFdPYmVlbDhBemt0TU5NN19sY1E?oc=5",
+   "date": "2026-12-24",
+   "summary": "Even as Memory Prices Cool, Component Costs Soar: Samsung, LG Face Next Year's Launch Price Dilemma BigGo Finance"
+  },
+  {
+   "id": "d6d3e4e2a1",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "Aging equipment could drive blow molding machinery sales in 2027 - Plastics News",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNldxbWZCSW5ENFFILXFaQjEzT21SLVFXUHc3MDdveWcwQmRVX01wT0oyWVhVeW5ESEFUdC1fZlkzWHBjMlg1X29XcTZNeVlWTmxuOFp4aXZIUkYtWmFmUUFoVXNjZkRLcFBvdlY1RktSNUFKbWRUNGJoNHZOQjFOYnVhcVBPcUJ0WlVVTGFSWFc4QQ?oc=5",
+   "date": "2026-12-23",
+   "summary": "Aging equipment could drive blow molding machinery sales in 2027 Plastics News"
+  },
+  {
+   "id": "f82c4b475f",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "DRAM Outlook Divides as Supply Glut Fears Clash With Chipmakers' Shortage Warnings - 조선일보",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcDZnZUZGenFzdzBVOXVPNjJNUEJUd0dQY0hVRGhteTVMMEE3Q0c4VmI3QkJiQjZ2azA4UHpzUzR1elNIaVZoTW13VDE1QmhkS1VLNTg4dmIwRTVNek1FcnVremRVck85YjIxSFc3YTZDMzh0d09FX3hjalJhbHlYUm5NeHVMUmgx?oc=5",
+   "date": "2026-12-23",
+   "summary": "DRAM Outlook Divides as Supply Glut Fears Clash With Chipmakers' Shortage Warnings 조선일보"
+  },
+  {
+   "id": "8b8c8bbd52",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "One Year Into the AI Investment Boom: Memory Faces Supply Shortage, Big Tech Faces Cash Flow Test - BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DcDBGdVhncTU3a1h0UnRFN2x4cFhBWGtOdFNmd19Nekx3N2w1dmhyci1JNmE0MHJRdXhIcEVldG9fMWFYT19taEs4T1FSQ29kQUh6VVZkamw3d01RV1RlQWVDWjZOLUJGUTZHcktyWF9HUXB2S2c?oc=5",
+   "date": "2026-12-23",
+   "summary": "One Year Into the AI Investment Boom: Memory Faces Supply Shortage, Big Tech Faces Cash Flow Test BigGo Finance"
+  },
+  {
+   "id": "335fcab4fb",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "LG Electronics Adds Heat Pump Production Line in Poland - THE ELEC, Korea Electronics Industry Media",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE53c2EteU01UjBaeHExdW04eXRDSnB2cVJGTlhzeWNxbndpZWpuSHJrRGt6eVFYc09tRjg4UXdTRXA5Vi1zQnB3WnRKVlkwdDE4QjdQNWNLZTNfR1U2ZG5HdlZnYzhHY2s?oc=5",
+   "date": "2026-12-23",
+   "summary": "LG Electronics Adds Heat Pump Production Line in Poland THE ELEC, Korea Electronics Industry Media"
+  },
+  {
+   "id": "a631c01ed3",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "STMicroelectronics launches third price hike of the year as power device lead times stretch to 52 weeks - BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBINm1HOFl2dDJTTXR1R1dKazNoUVdya0tYR2tQWmgwRnVsdVoxZGZuNkhQUG4tcFo3OE1lWWRfZm1XM2lxLTFOZ0lodGcwMFRsTWJmSjdNQWJvdmZKc3U5ZGhfamxpd0RLSmZNcE5UZTA3Wmxnd2c?oc=5",
+   "date": "2026-12-23",
+   "summary": "STMicroelectronics launches third price hike of the year as power device lead times stretch to 52 weeks BigGo Finance"
+  },
+  {
+   "id": "eb23c57dda",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "Samsung, SK hynix Extend Memory Supply Deals to Seven Years - Seoul Economic Daily",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcTh4WVYtQVd5YVRmQkhNQVo4b3pQWjh0a2NIUDE5TkpqV3RyZEFydUtuZEkwa1daeTlFVDhhZWlsb0EyN3htOXdGeHY1bGJad1p5bVppQm5zV0RHakdkU0RFVjFWN3U3NUFlNWJISGdiNUtYaUlXZWdkN3AtQUY3akFNVDY4bGozRVV4MUhPbHAyU1FIUnF6dVB3c1NCeXlOTWZn?oc=5",
+   "date": "2026-12-23",
+   "summary": "Samsung, SK hynix Extend Memory Supply Deals to Seven Years Seoul Economic Daily"
+  },
+  {
+   "id": "628ed3c8bf",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "Capacity Testers Market Demand Advances Toward 2035 as Electrification Raises Battery Validation Needs - IndexBox",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYVR1Q2hUTjhBLXZMc2paMXAyaU1QSmpyM2xEOFl4anRYSXVYQ0tZRmttTmxGa29RaTcyMFFpbGxDcWdnOUFrSWNQWjB5RWtLVG1ka2JycUl1X2tLUzRKcjJyT2c0WjJCYWRIdlRvS0NObFIyMW1iakRkS3Y4c3NNMUQ2TEJNWTNwQmo2M25RT1NvOGQzOGZvZ01Vd0NLdk01S01lR0dIMnZqY2QxcC0yQnFLVF8wM0ItRld2WGtIWGtWUERReUNIeWIyLU0?oc=5",
+   "date": "2026-12-23",
+   "summary": "Capacity Testers Market Demand Advances Toward 2035 as Electrification Raises Battery Validation Needs IndexBox"
+  },
+  {
+   "id": "dc2b2c817f",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "World Cement Kiln Waste Gas Treatment - Market Analysis, Forecast, Size, Trends and Insights - IndexBox",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSGpfQ0tVZTFnRlRYanBFcGRRb0xDWF9zbTJVQlJINHJzald0d0otNmpYcHNib2U1TmpVc2l5eXk5OEZhTEFyN3NDaDRLYUhXQUQzNEFVRnZTdGFXTU9VUTNrRzdBUGppMU9ZcjZqcHpSOEUzNldWVzhydUc1OUFLZ0ViV3FwS2ZJRXprSFdGNExhdnhhZG1PX3hYazlkU3FzN1NwS1hwVk5vRUtkSHNZZmNqS1VmTklnbnBSeWJ4Vlp5QQ?oc=5",
+   "date": "2026-12-23",
+   "summary": "World Cement Kiln Waste Gas Treatment - Market Analysis, Forecast, Size, Trends and Insights IndexBox"
+  },
+  {
+   "id": "0670abe8f9",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "IBK Investment & Securities Keeps Samsung Electronics Target Price at ₩350,000, Citing \"Undervalued Memory\" - BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBScHFBWFpMdEx1RWNkdHA5c280cDZpcExhR1VHaXc3Zi03b25FUGNRWF81RnpsUVp1YndxYXlySjNWWTV0Z3hvV1U5VnV6RWkxQ1RDUXB6aWJMYmRxd1pYMFRkY1M1XzdVTENmNFFnbHlmODlXZWc?oc=5",
+   "date": "2026-12-23",
+   "summary": "IBK Investment & Securities Keeps Samsung Electronics Target Price at ₩350,000, Citing \"Undervalued Memory\" BigGo Finance"
+  },
+  {
+   "id": "a475fcea68",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "We’re tracking Xbox Series X restocks – here’s where to buy - The Independent",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMVNxWjRCRXZEbE1oejJzTmFzZ1BvTEZWNWwyYWxMRUtZeEJ1VUZLNGhmTjJ0RkFZUDdTdG1wb2ZQbXdpeHltTGZNdFNrUHgyOGRsWWpUM2U2SFNZcTFWYzAwLU1pWmZQX0dMWlNhcVBER2dwdFQwajdfSjZQZ1Q1OThBMWFEc1pITVJtdUM3UEFEQWlJWnJUd2MyQUN5VXdQb2xSNVpVbV9Dd2RmWjZMNnBSREZpdWF5aHc?oc=5",
+   "date": "2026-12-23",
+   "summary": "We’re tracking Xbox Series X restocks – here’s where to buy The Independent"
+  },
+  {
+   "id": "d31d4ea610",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "\"Hana Micron to Benefit from Samsung's Expanded Outsourcing... Structural Growth Opportunity\" [Click e-Stock] - 아시아경제",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1sRWNMa2JiTjRkQzc2bWtNZnBDTzdmZ3NOZXJWeUFTNk95aW5VQUJuUWJXRGJiM2lNT1R5UFZVZXlsTzVpQ1FpYWVDQXo0MHJGREE0V1BfRWZLYVNvWW1KWnNHTDg2aTM0Mlo3SC0wNnBDQQ?oc=5",
+   "date": "2026-12-23",
+   "summary": "\"Hana Micron to Benefit from Samsung's Expanded Outsourcing... Structural Growth Opportunity\" [Click e-Stock] 아시아경제"
+  },
+  {
+   "id": "bf429e294a",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "Korean chip parts makers rush to Japan for scarce components as lead times stretch to a year - KED Global",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1rSksySHp5V3BseGNaWU9fMzdfU3ROZUdXMUV0dlo4eUcxbmwzMUFOZVlvZ1Fpd3NqYm9aNlJ3Zjg3Z2VLYUhybGFGVEtHR3B3em9odDM3RGV0U0RUaGhYT0luWWRWWDN0ZGM5TGNlWUxmTDktYnRV?oc=5",
+   "date": "2026-12-22",
+   "summary": "Korean chip parts makers rush to Japan for scarce components as lead times stretch to a year KED Global"
+  },
+  {
+   "id": "7015faebea",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "2027 Memory Outlook: BIS Rules Ease Memory Shortage - TrendForce",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JT2VXNklqOVVWMVdhdUg2aHpYbkhGQ3FPTEctVzJkdkhQdEVmUi11ckg1ZnI2M05BbmpQWl9fUDhmV3BUYkg0b2tveUpJdlZ2dThEX2VzN1V6YW9oWFVDbFVxSS01dw?oc=5",
+   "date": "2026-12-22",
+   "summary": "2027 Memory Outlook: BIS Rules Ease Memory Shortage TrendForce"
+  },
+  {
+   "id": "ddf046697d",
+   "source": "gnews-ems",
+   "topic": "EMS market",
+   "title": "Kaynes, Dixon, Avalon: Motilal Oswal’s 6 EMS stock picks with 23-35% upside - The Financial Express",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYWE2TWtSQlR4aTMxVHdHLXZhVTlTbkF3MjlpQlVvdmpXTVNuOVZFSTBXWnp0VmQ3MXg5RDFqSXpaZzlzd1FRSy1sVlBISXZzN0gxUVpyTXF4YjRNYmNXb0w2ZVBINThNc3RIM3oweFlMellPeGY2bGtuQi1kQ2VpYm11WG1McXM0VXhyZHZTSjhqakFNaTJnWVgzUl9zbnZHUzB4QXhBY1ZrWlJvQkhSTk1EMGFzWFRZdG1j0gHCAUFVX3lxTE1ScFBnY0VfQUZHWEV4cTBwb0NaTEFWTTVuTk9TT1d4eU9PWDQ4TmFGMkQ0N2tpSUF2R0xHZTgtSFg3Vlotb1VHaGJQM1Z0elBIbmhuVVRPVTFDdEoxeEtoQU1mVHh2MWdtYWhoSS1mREVwV1d0TkJKZVNlXzl3bVdSaHUxWEMyTFZtZzllVnUya3VET3h4UzdfZ1Z3YTQyT2JlM253Z1VhVW0tUzBtSnh1QjI3RVZ1VXcwVUtGaEUycmFB?oc=5",
+   "date": "2026-12-23",
+   "summary": "Kaynes, Dixon, Avalon: Motilal Oswal’s 6 EMS stock picks with 23-35% upside The Financial Express"
+  },
+  {
+   "id": "840d2e6a69",
+   "source": "gnews-ems",
+   "topic": "EMS market",
+   "title": "Saraf and Partners advises TR Capital on investment in VVDN Technologies - Bar and Bench",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYmxoVEtkNnRqNkQ0QXJoSjhyc2ZpMEJuNVQyQ0hySUNiODJ1bllHdEg5YXpzS2NwY1oyOFBqc0h0QmI3dzdCaElpWDlRamZkZHM5SnJZNTJwN2FNaU5SWkZYZFdLRUJGV0l0NmRwaURoaDZZMV9tSjBIWmJGRzUtQndzdGNQQ1l2ZVI4RXZ0X2ZXZ0tTekZJS3FITTFiS3pjREthclhMNkdyNFlmUlFiczRrOWdlQVJMd2RqeXJMeXNsQldvdGFMalpuONIBywFBVV95cUxNYmxoVEtkNnRqNkQ0QXJoSjhyc2ZpMEJuNVQyQ0hySUNiODJ1bllHdEg5YXpzS2NwY1oyOFBqc0h0QmI3dzdCaElpWDlRamZkZHM5SnJZNTJwN2FNaU5SWkZYZFdLRUJGV0l0NmRwaURoaDZZMV9tSjBIWmJGRzUtQndzdGNQQ1l2ZVI4RXZ0X2ZXZ0tTekZJS3FITTFiS3pjREthclhMNkdyNFlmUlFiczRrOWdlQVJMd2RqeXJMeXNsQldvdGFMalpuOA?oc=5",
+   "date": "2026-12-23",
+   "summary": "Saraf and Partners advises TR Capital on investment in VVDN Technologies Bar and Bench"
+  },
+  {
+   "id": "8847c1b645",
+   "source": "gnews-ems",
+   "topic": "EMS market",
+   "title": "News by CNBC TV18 on TradingView, 2026-12-23 — cnbctv:219059b76094b:0 - TradingView",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92Vm1GSWs5QTlDWGlpd2F3MS1yRm9qMnlYYUlFUUZKMjJVQXdUN1ctQXdrQkxISlAzT3FDRC1uTmtrMjRQRlI4clBhT045TFAtR0dUZGFkRElDWVduanRjRG01RUlDa2s?oc=5",
+   "date": "2026-12-23",
+   "summary": "News by CNBC TV18 on TradingView, 2026-12-23 — cnbctv:219059b76094b:0 TradingView"
+  },
+  {
+   "id": "7a0813cb00",
+   "source": "gnews-ems",
+   "topic": "EMS market",
+   "title": "News by CNBC TV18 on TradingView, 2026-12-23 — cnbctv:a7770e152094b:0 - TradingView",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RYndFQlhBZUxlZW5GU2xlVU16X3RkaUIweGtGYS1zd0VmNkJHa0wxMEptWlBhMGRmZGZLMmtSSkxNM1ZJTDJEekJKdWlZZElqd1ZjNGxOVGpmdjh1M012ZEx6d3BsUzg?oc=5",
+   "date": "2026-12-23",
+   "summary": "News by CNBC TV18 on TradingView, 2026-12-23 — cnbctv:a7770e152094b:0 TradingView"
+  },
+  {
+   "id": "b80ca973b2",
+   "source": "gnews-ems",
+   "topic": "EMS market",
+   "title": "News by CNBC TV18 on TradingView, 2026-12-23 — cnbctv:2dd092dcf094b:0 - TradingView",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9EYk9WZUt2LWVteE90bzBlakM3SlE4RWFkNWlJS2NyTkd5VzN4VElDelJrNGxDOEFzaVlXVXU4d0F2Y2M4dzB4NV9HSmVsbkFxT09SVHhiVmdGYzNPLU9fbEROQkY5VGM?oc=5",
+   "date": "2026-12-23",
+   "summary": "News by CNBC TV18 on TradingView, 2026-12-23 — cnbctv:2dd092dcf094b:0 TradingView"
+  },
+  {
+   "id": "aa168fc2cc",
+   "source": "gnews-ems",
+   "topic": "EMS market",
+   "title": "Flex vs. Sanmina: Which Electronics Stock is the Better Buy? - TradingView",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOckNpS3YyXy1jLWdnNkNEN2U3bmlvSHNnbFdLLW8xeVp5SzFKdzZXcHpVRVJST0hfX1k0WklGLVFNNEtnQUpId1ZLT1dZOWEzTHUySEtRTzlXUWtIX3ZkTkZUOFNWaXNyTTY1dWxXZy15ZlR2V0stTE5HZUtnZExjUHdaOGh6RE5CeWpvdGFEaFBFM1hOand6UG44SWo4dWpMZGRvdHBRTnViSU1kMkMyLTUxQQ?oc=5",
+   "date": "2026-12-22",
+   "summary": "Flex vs. Sanmina: Which Electronics Stock is the Better Buy? TradingView"
+  },
+  {
+   "id": "91efb1ddfe",
+   "source": "gnews-ems",
+   "topic": "EMS market",
+   "title": "Samvardhana Motherson Expands Global Electronics Manufacturing Footprint with Proposed Acquisition of Philippines-Based IMI. - CXO Digitalpulse",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPLVVjQUc5Y0dUV244eFI0UjFTM1dybWE5WG93SW8xb1dGZ19seWxsdVRqWVVVNURDa1dQZTlGdnQ2emFxUEtBdS1kdFUwUkFCWV9VR0Q0bzkzbUlMR0tPSnNLOXBZYVdMMHphcHE5RUZYdWpnMEw5TFh0M0hMYmhYVmdTbnN5Y0ZEdU1iUm1aWmpEV2h2eS1uUndaY2h1dXN3a0lpM3NzVDA5WkF4eXUtVXVVUWo3X1BoZGhtbW9pVEpUblVaemJsaVVrb2tkUXVzQWgtQ0QydHhmRnV2Zzc0dkdKUmExeWN3aUNibg?oc=5",
+   "date": "2026-12-22",
+   "summary": "Samvardhana Motherson Expands Global Electronics Manufacturing Footprint with Proposed Acquisition of Philippines-Based IMI. CXO Digitalpulse"
+  },
+  {
+   "id": "6fdfa7167b",
+   "source": "gnews-ems",
+   "topic": "EMS market",
+   "title": "Merritronix FY26 Results: Net profit nearly doubles, revenue up 37% - scanx.trade",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNS1dzYkVrLURud2pnWjBQTUQ2bE5XSVR5OHR2dXc0NVVIcnZDekYzUGVHMGZVVmZuYjdOYThqcUp2cFJXcS1qTG01U1JyRkNLX1NyS2V3OURXVFBpRVlfRFR5d2pKS2oyRDBmUXhVbHJPajhpR3h3b05FYTFTc0RnNzVPcFJkMENvcnJOZDZhMl9CY1VmV2JTYkhuN2hzREJ4am5GOEJPQkZmRlFENlp5RTF5aDRxZVFXRHluWE5B?oc=5",
+   "date": "2026-12-22",
+   "summary": "Merritronix FY26 Results: Net profit nearly doubles, revenue up 37% scanx.trade"
+  },
+  {
+   "id": "a5b0c7fedd",
+   "source": "gnews-ems",
+   "topic": "EMS market",
+   "title": "BCC Fuba FY26 net profit rises 54.3% to ₹58.84 crore - scanx.trade",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcXB2RENGcm55Mll4Z3k3RXdiSEU5SXJZb2FzUUd2VXZabUxuSUZQUVh5dUdLUWRwVTlsZTRPMGQtTnY1Q1BCTUltWjZpVTJwT1FCR2YzVGRPSXp2SlJlRF84R19fdWpFbFRoR2JBWUwwVEktR2NXU1dXTHdieHp0Z3NLUFZVLXF5YkZnOFhnTjY5d01kTkc2X1ByTUNuOVdzdzFYYjlNamRtVXM?oc=5",
+   "date": "2026-12-22",
+   "summary": "BCC Fuba FY26 net profit rises 54.3% to ₹58.84 crore scanx.trade"
+  },
+  {
+   "id": "207f087770",
+   "source": "gnews-ems",
+   "topic": "EMS market",
+   "title": "Syrma SGS shares rise 1.5% after Rs 711 crore block deal; 2.3% equity changes hands - TradingView",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdGhJS3JOQ2UxRWg5d3VMZEdKeFVKalBBME5ncHVMWkl3TW9YeEdnZ1hhQjJ0WXhyOFlRX3d4dE1tcHNERjF3VG02M25NZXJmTGxxdVJmMWVDcHdLR3dsSFZ2TW5NNHdtWjlNSHpDWVNPWkZTNElyNWNhTTJNMk9tclJpMHpDeF9zVUp2RHVOQjRsLVdwaFBZV3BpX2haTkRCVmpvMnFNenJzVkc3MnVTRVRvWll0U0pkcVJLYU9meHdST2JFWS1Mb1Vtbl80SGtWUHB2dXhOdGs1aTg?oc=5",
+   "date": "2026-12-22",
+   "summary": "Syrma SGS shares rise 1.5% after Rs 711 crore block deal; 2.3% equity changes hands TradingView"
+  },
+  {
+   "id": "99af400b8d",
+   "source": "gnews-ems",
+   "topic": "EMS market",
+   "title": "AiRob takes on the robotics giants - Evertiq",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0wZDNxSTFZeFpfdUhzeVFZVVR5dzJ1dDJTVUN0XzJrR0YxTGctVzBkQ1BlZHREaFVRYXY5cVBBdGkxR2FQQS1OWERVNEpoSXdaNzVTVzhTWHZZb01jaVR0U3h3ZWJTUGsxTzZ0cWFHY1NwNmR3aFBCT3pR?oc=5",
+   "date": "2026-12-21",
+   "summary": "AiRob takes on the robotics giants Evertiq"
+  },
+  {
+   "id": "93d7bef674",
+   "source": "gnews-ems",
+   "topic": "EMS market",
+   "title": "Philippines' electronics maker Ayala-owned IMI sold to India's Motherson for up to ₱9.23 billion - Gulf News",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUkpvT1NINmFjdU5LZ0lrQTQzeDF0d0RTNTJ6Sm1sYWRLc0NWTjdVd2w1UE9EdlN5YmIzSVFvUFBaWjhkZjJ3Q1BxODBVdjhxUG5UMTJwVWIyNFhzWDhaSXVQQXpxcGViUFNmSjRfQXgzRnhGeG41d0R0Q1AycWdNckxHM2VuQ2ZrZjMtYzhEbXlYZC1KUVNOMTN5QW1IenVuUzBESURNQmdKNDJ6VGJxMURaZmRsTExOZE9mYk5ZTDZXVjllQnREX29GVHNVRUHSAd8BQVVfeXFMUHJ4bzFoRTIyak9tWTcwUHhsYzFlbE91ZjkyR2s0NnlKY0dNVU94MTB6cUNMYjkzY21xUHhFRWhTdkt4OHNPa2hfeUllaGNmdHg0bU5NTEdZWXJrSE5tbkkwc3BGSDRvWVhCQzJ5UmZ2SXA4a3NwSnhJWlpjdGN1ZmNOZnlMbXVXdXd0S1R0SU1KclpvdVpIOWI2VFZ6WGVyX0h2cHFTaFdZOWNyOUZFX1ZKd05aZTRVelRPUHI0QzlLVmNNRXVneVpnMjlmYk9KcmVQc2RFZ204aldiY3RDOA?oc=5",
+   "date": "2026-12-21",
+   "summary": "Philippines' electronics maker Ayala-owned IMI sold to India's Motherson for up to ₱9.23 billion Gulf News"
+  },
+  {
+   "id": "b0a292ee80",
+   "source": "gnews-ems",
+   "topic": "EMS market",
+   "title": "Scanfil Establishes Strategic Partnership with Dräger's Medical and Safety Divisions | Scanfil Oyj - STT Info",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPN1dTdmJNVDdvOW8wT0lPVlh5VHp3SzNNaFRrdzhZUnVNdTk0WDNnWi0zTW5Nd3ZBbVZySnZ4dzE4anY1Zzlod2pLaGJJUS1KVEplNm9pVjhFMFdDWGdhU1JzU01FZU4wRTczSGVQUV9VQXlabmhaUkJPQXJZWjNuUlVqZ2M1LVZfMlI3anpsWExoOHFWQS0tLUIxV202elhQTTdqdThBN2kteng2NzBVN1hBbklQWnVhVTNJU056VG1PeTJyZUdPY1c4OFVDYlhDVEhERFlpcnE5TC15cG9jTzd6SHNla1k?oc=5",
+   "date": "2026-12-21",
+   "summary": "Scanfil Establishes Strategic Partnership with Dräger's Medical and Safety Divisions | Scanfil Oyj STT Info"
+  },
+  {
+   "id": "77c1e27c72",
+   "source": "gnews-ems",
+   "topic": "EMS market",
+   "title": "Incap Corporation: Share repurchase during week 51 - TradingView",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMmtMbnRVWEhLSDhTZlJuY2w0WFJ5Y29obHVkY2NMVUVRT3ZFZmxhZFZMR25hX0tMMzFySDlxOWRwXy10eUhDWTJ3U0pKVVJzMWVPN3pUM0RDR00tbEE4MnIwU1pSSVlqV0FSaUN3anJVVG5uSTBZSmRqUlAyNjZlTFk4QXdjYTRiWGZsVlR3TzF1cmtOdXViNXNoMm4tLTljLUoyNTRNcUVNVm9aTjRydmdDclRTQQ?oc=5",
+   "date": "2026-12-21",
+   "summary": "Incap Corporation: Share repurchase during week 51 TradingView"
+  },
+  {
+   "id": "02bf84bd49",
+   "source": "gnews-ems",
+   "topic": "EMS market",
+   "title": "Jabil Rises 16.2% in a Month: Can Its Earnings Growth Fuel More Gains? - The Globe and Mail",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdzdyV3g5VEpQcTJBenFZTUdYc05laTRDSDBib3h3bHNWWmZ1Nk5vSnNKSGZsNVJBTFpscEhLRVliZ3pMQ2UzVmV2T2k1a0JWSENwY2xGMFNJVzJqaDdpNVNMUzg0V0NvWmp3NTZ0S2RTSlhTWF8tUkRoaUppeHNzSG11MVFqVVJRYVBCVVhBVEd2NGlVQ2RtQjZ3eVlQYUNiMGphS3N0anFmN2FfeTA4NUFRX3F3YmRZSGNXd0VPbHBxM2ZwRUNOUG1rcTBxOFBvY09KWXBMQXZtRWRnMEZFbHdLb0pub2Vz?oc=5",
+   "date": "2026-12-18",
+   "summary": "Jabil Rises 16.2% in a Month: Can Its Earnings Growth Fuel More Gains? The Globe and Mail"
+  },
+  {
+   "id": "de6042d9ef",
+   "source": "gnews-compliance",
+   "topic": "compliance",
+   "title": "Five Chip Units Now Producing as India’s Electronics Exports Reach ₹4.24 Lakh Crore - The Policy Edge",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTXhYTXhkTDAwc3U0bWZUa1Y5NFI3TVgxRnRWUm4zMk43S016ZWpvOVBZUFg2TjdxOUJsQW5NSjVNRnJtQnl0SGpsRUFvVXpVYTBSckQxQThZY25zWnk1dURFb0VMeUNQZDlNcXVIQVhIQkdFWElnOGJINTA1dUhRdGJ0XzFWVG5hazFlSW0xSC15QVpjY3NhSEtVMzE4cHpTUk00S3hOWXFZU0tI?oc=5",
+   "date": "2026-12-23",
+   "summary": "Five Chip Units Now Producing as India’s Electronics Exports Reach ₹4.24 Lakh Crore The Policy Edge"
+  },
+  {
+   "id": "6fc0c59efd",
+   "source": "gnews-compliance",
+   "topic": "compliance",
+   "title": "Counterpoint Forecasts Samsung Electronics to Lead Global HBM Shipment Share at 40% in Coming Yr - AASTOCKS.com",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15bnBtUXg4YlR1NXZLUkMyU1EtNnUtMTBZUDdHWnYyYmFzTnQwN21QdF9PMEdjTlJLcUlRMW9jLTN4OFRsZV8xZW9UX3V0eFhxVUh0RkdGa191aWlNZG9HT0pEUzRkNG5lWkphckt1M0g?oc=5",
+   "date": "2026-12-23",
+   "summary": "Counterpoint Forecasts Samsung Electronics to Lead Global HBM Shipment Share at 40% in Coming Yr AASTOCKS.com"
+  },
+  {
+   "id": "6c08a42c04",
+   "source": "gnews-compliance",
+   "topic": "compliance",
+   "title": "Automotive Zonal Architecture Market | Vantage Matrix 2026 - SNS Insider",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sTk9SbVV0cWhJWHd5eGVpYnQxTE5NaU1OSzRickNzWFBsVFg2RVlzbko2WjRTelRIanpHS0lzSGFhbExpVkh4VU5NclNVTGdDLXNXTHFpOWNZc3djeGpSRzhqd2dfS2RDSEx5Q2dvaHdUdFZGWDA4Mzl4TQ?oc=5",
+   "date": "2026-12-23",
+   "summary": "Automotive Zonal Architecture Market | Vantage Matrix 2026 SNS Insider"
+  },
+  {
+   "id": "fcc63d7111",
+   "source": "gnews-compliance",
+   "topic": "compliance",
+   "title": "Niche Electronics, Global Reach: discoverIE Group (LSE:DSCV) Slips Slightly - kalkine.co.uk",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQm03MWRaNWZtSWxfenJiZzRGVk9BVzJXdkZYRUhoVFBDMUNzWXo5T3VfV19jVGhmRXpIR2h1M1NiaThfRHhETG9LNEpDLVk4aU9tcFhxT21tUjEzenZSVi1xT0wxak9kY01la282amg1Wmc0SzNzVlpHQWd4b0Vyb3d5Wm9kOEM1ZFFIX1k3UEVMbmJjNjdaUnhIcE9PdjZOMW1QTlVCcVNhOG9H?oc=5",
+   "date": "2026-12-23",
+   "summary": "Niche Electronics, Global Reach: discoverIE Group (LSE:DSCV) Slips Slightly kalkine.co.uk"
+  },
+  {
+   "id": "de9a9b3345",
+   "source": "gnews-compliance",
+   "topic": "compliance",
+   "title": "Consumer Electronics Repair Maintenance Market to Reach USD - openPR.com",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSm1fQ3UtUnNKenVMVlgyb3JuZHJJZWoyZlpWaTAyNkRHdGZmNm9wSGxIZHBKUmgxOTlTcHJPOXpVaGFLNlBZQ1NvbTVDZHNONVpFQ0dCcWVoZEhIQWhqR21DX2duZm1ZOGVOblFoaVhhMXRrOXhWQXhkUjdhUFlCbnJuZENXMFNIOHZnS0ZRdXA1b1J4UzJZUG9rMA?oc=5",
+   "date": "2026-12-23",
+   "summary": "Consumer Electronics Repair Maintenance Market to Reach USD openPR.com"
+  },
+  {
+   "id": "1e041144d4",
+   "source": "gnews-compliance",
+   "topic": "compliance",
+   "title": "Gujarat Semiconductor Exports Reach ₹49,237 Crore in 2026, Record 1,118 Shipments - Electronics Media",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZmhBckdjRW8yNkdJRHVmQTRURlRReHJDQThrUlduQzM3Qi1pUC1ESVhJbWdjbXNZVDc0ZDc3anZCd1VyTHJaYld1cHJkN19Dak0tbURXY2o5ckFEZUwwaUswYmJHdHNGajIwcUJJV295RXdCYUdvUmw4bjYxanBSXw?oc=5",
+   "date": "2026-12-22",
+   "summary": "Gujarat Semiconductor Exports Reach ₹49,237 Crore in 2026, Record 1,118 Shipments Electronics Media"
+  },
+  {
+   "id": "2119c45659",
+   "source": "gnews-compliance",
+   "topic": "compliance",
+   "title": "India electronics production reaches ₹13.11 lakh crore, exports hit ₹4.24 lakh crore in FY26 - BusinessLine",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMEpzUjU2cGdBN0ZSSXZSVnNBSlJRNTFZUm5wSmxjVXF5LWNPNHlwbnpSWllrR2F3Nk5TWDRXYlEzanVfTzRXMG13aDlzaVZHeFU1LVhOT3hJSTdSRV94MmQyeFVCaFJMSjhpcFRGQ21FV0NCbF9YRVgyYkVIeGcySHllb3lCMGFGSHpxLVU1TzlTV0FGeVc4YV9GVDlvY1ZqdERyeUVWaUI2TmNONDJXZTJBbHZuQ201c1cyRUxlNnBEUTZaZXdQV1BaekVrYjZialgzeTlBLWkwbUlFQUhvNUV6NNIB6gFBVV95cUxOWThkZjd0eDlZOE1CamJGZkZ0NFBzU3JVNHdxUnlZUW9OV2p6ZS0wUTVTcXJmTzdiODFzWlZzcVNMajVZWW55bGZrdUc5WllORXJUN2dxMHB4MFI5OXREZWptMFAwN0w0R0ttUDdVeU9Ud0VWb01UaC1fMkcxZkU0azlORmhocXlfWi1YX3hnNkQ4Smx5c1E1cXFTNDQ5blRWU1p6b01SSDV3UW9oY0JmM3JuVlBmUFRia2V1SXZ4UHZuV3N5R3lJU3V4UEpwWHBGN3g4a2FRbEFTcGI2UTh1TUd4RjNKWjA5M3c?oc=5",
+   "date": "2026-12-22",
+   "summary": "India electronics production reaches ₹13.11 lakh crore, exports hit ₹4.24 lakh crore in FY26 BusinessLine"
+  },
+  {
+   "id": "4350dbd301",
+   "source": "gnews-compliance",
+   "topic": "compliance",
+   "title": "How Long Will the Samsung Electronics and SK hynix Boom Last? DRAM Market Seen Growing Through 2030 - 파이낸셜뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9YTFFwbm04dTRCLTlvS1NXQjVzSUpfa0tFR0dOU3NDNTVoRzd3TndtNjlHWE5TTTEtVmZBVVZpNmdMcnkyWW1lci15WUloc1dITEhOMXlReHk?oc=5",
+   "date": "2026-12-22",
+   "summary": "How Long Will the Samsung Electronics and SK hynix Boom Last? DRAM Market Seen Growing Through 2030 파이낸셜뉴스"
+  },
+  {
+   "id": "03448793e8",
+   "source": "gnews-compliance",
+   "topic": "compliance",
+   "title": "Renesas buys Aras for $2.25bn - Electronics Weekly",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNlBpR2Q2QTliNC1rT2gxaVhWNUdLWXZkVEd4UmJ2ODJ6V21lbnVudVI2T0NWd3h1RU0tNUl2Q3FKOXk5MnZqOUVBSkdaY21PM1Y0UThna3hkZEVwZTZKUWVTcjZsRmpaa1pfdWZOS3lIZ0xiaXpETC1LQ3ppQTdKV3YxcGNRZTVoR0xCd01R?oc=5",
+   "date": "2026-12-21",
+   "summary": "Renesas buys Aras for $2.25bn Electronics Weekly"
+  },
+  {
+   "id": "c590885274",
+   "source": "gnews-compliance",
+   "topic": "compliance",
+   "title": "Copper Foil Market to Reach US$13.82 Billion by 2034 at - GlobeNewswire",
+   "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNOFRUVHg3MDN3cFo2eFU2Z2pOVjRES1hfMWd3bVJfRjFERUg5dHVROW5iUGpWZmFCZ0pWczI4a0h0SV95V2dXaFNwUHQ2T1BpbDl0emR5NlVPejNaTWFBZmgwTWNNMDlmdkQ4SjBIaGdubU9SUGNSaHNObHNPdk5FWUJZUm5ISXJieGpJcU0yWFFkRlF4Zlh6NGROZTMwdHJqNUFuczVtb2NjYlVTUGdIUlRjSU04NjVHMTVWeGYxUVN2Z2pfX2ViNjNRSHFOQWdVdkNKaW1sWkxiRDZOMWh6cVVyZE9HbWtBekpuSXAtbC1INTF4ZFF1TXp0OGVIRV9NZ01uSi1YeGhaNDByY3J6NUNXMEpSdEhFQ3ZhUmVkLVBwNUVULWJBUkpXNXh5ZFRaQUFIWWstc1lqQVd5QWFBbDlHbDhpaTc4NENvSkFNeTBjR3RKOVFnRGZTSDlBUHZ5cEE?oc=5",
+   "date": "2026-12-21",
+   "summary": "Copper Foil Market to Reach US$13.82 Billion by 2034 at GlobeNewswire"
+  },
+  {
+   "id": "35f880d32d",
+   "source": "gnews-compliance",
+   "topic": "compliance",
+   "title": "Namma Metro: Bengaluru Pink Line to connect airport, Electronic City, Sarjapur; check routes and interchange stations - Livemint",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOcHJCSkhQT1lnbjdVSWJUQ2R2ajFtaENQN0k0NGdScm5KMWlCQ25BU202QmlxZGNuSWFEdUlpajlFa2NMTnhINGM2TXcwNVR5QWlfeFJ4RjRRa0hJMVdWNnNzS1k1bk9xdEJkU0lsQ1dTTEwzMXAwVmFwY1dkVHR4Mm1NRTRZdHppaHQzWTZjLXE5WHNmM0dVb1VVTzZIU0RIVGo0LWVfNGxwXzlVRXJMODcyLVJGZUVzT2ptczN0YmNMNmRDV0ptT3k0Ti1hd0xQcnloN1RyRHlUMGIxdDhlLUhZWTdGYlJRd3ctR1F4dmRJQXV6b0NwYktieHJyUXlRSlpub0ZaU1h0UzJHRFdN0gGUAkFVX3lxTE9kOHU5V0M5NURFNlVZN1o1Vzl1dkFxN2JydG9EYk5oXy1Qb1EzVUJqQWZSallkaGZrYXJCdFNIWGZlQngxdWljWXB3dGFBOVFGTGNSR3YxZEtoa3VtZjJsWU92QW9HVkttdGM3TGd0NFItRmRNb3ZmdVVid3luN05jdjhQWnhwM2lyVjRoYk8tai01Q0YwSHdNbDJDenpxZjV1UGExMGF4anpRcHUzdEM2RlpTNTVvVE90cHhkaVplQjc3S1NuWXJreXJzc3ZSUUZKMXZTSk5GU2JZTFVXMjVrRURURVN0Umpmemluajk3NDEzNXY2dnFPd1NhUVFCMzR1MjV4a1lsWDlxUWFETTdnaEliTw?oc=5",
+   "date": "2026-12-21",
+   "summary": "Namma Metro: Bengaluru Pink Line to connect airport, Electronic City, Sarjapur; check routes and interchange stations Livemint"
+  },
+  {
+   "id": "75c231ad12",
+   "source": "gnews-compliance",
+   "topic": "compliance",
+   "title": "LG Electronics Commissions 19th Solar-Powered Borehole in Nigeria - Techeconomy",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSU9uWVIxaW9tbGhFV3NuaGVldE1Wems1T0ZQRFpYazJ6c0doMVhETGF5bm1XWkhhYU9VZm53eWRBZDRJaV9oQ2dpdFRnZFYxTHhNSW9mOWM0Sk1jM3pwOWlTTDBsN1MzOXdacVpFa1VIMkxQcjlmUnVRT2hncV90NVpyYw?oc=5",
+   "date": "2026-12-21",
+   "summary": "LG Electronics Commissions 19th Solar-Powered Borehole in Nigeria Techeconomy"
+  },
+  {
+   "id": "1ae3bf1ebb",
+   "source": "gnews-compliance",
+   "topic": "compliance",
+   "title": "Electronics Retailing Market to Reach USD 1,921.17 Billion - openPR.com",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZ3FCU3N6TEFsem1NcW1RQ2c2X0ZKRjJ5NUNFVFZBUW14Tk14LURSWVJNUVdFM0M2aEllRVo2UkNLeEJGbjNDVVZVamU2cFJCeEk4ZEFRcWZZbGJoX1J4N19ib2RXS0diVUhlZUJTa2RXNXJKWEhfRVItak4xSnJEcjV0c1dwNjZsWWNaTHh1S0JUTHNRbHpJTDRB?oc=5",
+   "date": "2026-12-21",
+   "summary": "Electronics Retailing Market to Reach USD 1,921.17 Billion openPR.com"
+  },
+  {
+   "id": "be37761f90",
+   "source": "gnews-compliance",
+   "topic": "compliance",
+   "title": "Sodium Hypophosphite Market to Reach USD 2.9 Billion by 2036 - openPR.com",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSm9KOElOY0VabWlGcTFObDRTNEpNZmVYc2t4UEVXc1RPZlFpXzF0YjBTS0lObWZadkc0eE1vbmhRRE9HRzRNSkJQZnBsOHppb2RpRnZxMkxkZG9zbVA2cFpSR0V1TlJFRS1YdmZ6T1hUb0ZZQlVTNnBoRVdsdmlIRzNSclNMekI5VFdGaGlWSnpOSjdKZWZ4b0Rnck8?oc=5",
+   "date": "2026-12-21",
+   "summary": "Sodium Hypophosphite Market to Reach USD 2.9 Billion by 2036 openPR.com"
+  },
+  {
+   "id": "6c180fcf48",
+   "source": "gnews-compliance",
+   "topic": "compliance",
+   "title": "Active Electrical Cable Market to Reach USD 3,976.0 Million - openPR.com",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdG5YNGYxSjdSak56M1IzMldTZTZaWVlWYlQxNTNDU0p2cjlMRUh6dDdDYnFybC1ZLXJuYTZFam94Vlo3UHVSVXVJa0ZEdW1yUkVtSktqWFpWVlVNUzZROWd5OXVMdmc4aG9yUkhmWlNac2VmNEt4aDlOdFVVaHRDeDdiU1g5RmVmQnZXNlZnRUJmYUZzZlZ0dHQ5WQ?oc=5",
+   "date": "2026-12-21",
+   "summary": "Active Electrical Cable Market to Reach USD 3,976.0 Million openPR.com"
+  },
+  {
+   "id": "06ab3369e7",
+   "source": "calcuquote-news",
+   "topic": "competitor: CalcuQuote",
+   "title": "Six Software Companies Demonstrate Connected Electronics Manufacturing Workflow - Assembly Magazine",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSUx3RkpvQ3ZRZDdqMUl3WlNXMUNYQkliTFRob0lLblRRbE1WRE1PbkpsTGlmLTloQWJjdks0NFAxN19UN1Q5X1k2b0l5Nk5yOUQ5MUhUQy0xakl6cUtCNU5xWmdSVFhzYy00ZlFZS0tkMVdNdlAyNE9IWTZJQy1EakE5SThLdWtHS080V2NiSTY2dW5laFJzREN1SXFvWnlYWktZaktZTjR2SzV6TnFEeUI5UU9FX3Y5ZVJ5bE0xZHk?oc=5",
+   "date": "2026-11-13",
+   "summary": "Six Software Companies Demonstrate Connected Electronics Manufacturing Workflow Assembly Magazine"
+  },
+  {
+   "id": "4d6f761362",
+   "source": "calcuquote-news",
+   "topic": "competitor: CalcuQuote",
+   "title": "CalcuQuote Strengthens Support for European EMS Manufacturers Through ECOMAL Integration - Electronics Media",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPR0poMEZyeFdET0NRYVNtMnVIN19LNUV2dGU2M0JnODhNeGUzTHVkTWdpUTAybmQ3WVdJdUtxdmk0NC1pdU9SMS1QeXg2UTA1dlNwNUtGV296M0pEQ2JpM0lST2lIMXItemhuQm1fRldFMHczRnhpeTJvX1R4TC1SVEt3?oc=5",
+   "date": "2026-11-10",
+   "summary": "CalcuQuote Strengthens Support for European EMS Manufacturers Through ECOMAL Integration Electronics Media"
+  },
+  {
+   "id": "3650b24ad4",
+   "source": "z2data-news",
+   "topic": "competitor: Z2Data",
+   "title": "7 Capabilities Critical to Geopolitical Risk Monitoring - Z2Data",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONndqX25ORHNuQ3h4SWhiRVV4d3p3emtrd1lmTEgwc1pKY3c3Z0pmNkROdUFPNmVSTE53SS0wSGYyeS01R25fc2ZkdURLMFZ0b1I2bDYwNUlhZVEyUURXSUwwcDIxNnk3YjdlU2g0SGhJUDhQUnBWOW1FSlhlNkRPVWEyLUdBTWhteWxEOWhMd0xPZw?oc=5",
+   "date": "2026-12-22",
+   "summary": "7 Capabilities Critical to Geopolitical Risk Monitoring Z2Data"
+  },
+  {
+   "id": "2803b08bb6",
+   "source": "z2data-news",
+   "topic": "competitor: Z2Data",
+   "title": "Why Companies Are Replacing Power BI for Supply Chain Management - Z2Data",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONXlUZ1hFOEJ4eFdVdjZfRy1MYVZRTGZ4RTJlOW0temduUXFVdi1QRzBDblRUdEJ4S3psQW1BRXFVRktYWkhxSUJMb2NNOE5mN2JadU9uSmxDT2o5VGVXQ1Q3elY4RUNVaFpNbzNUeThEbjFiQ0JSa2ItbzU2ZFkzMUk4OEY3am4wM0xzRmV3c1NrajRWOXF1WjF2NmEwZw?oc=5",
+   "date": "2026-12-15",
+   "summary": "Why Companies Are Replacing Power BI for Supply Chain Management Z2Data"
+  },
+  {
+   "id": "0f687917be",
+   "source": "z2data-news",
+   "topic": "competitor: Z2Data",
+   "title": "How PCN Software Makes Risk Management More Proactive - Z2Data",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZll2YkxkNlB4VGRvRjY4R1VMR3lCZlpqNnZsX3VhMm5lbU1wejdJUXZQRU51RV9uSkRITl8yUXpBcjQ2Z09YcUw1dE81V29MWkRiRHZRWnM0UVBPdlRrdmhwbmNJbk5xY1ZNSkx4NHo3T01xc2VIN2dmNXhEU0stLVd4MUdXUzc2SEJvcjFBRQ?oc=5",
+   "date": "2026-12-07",
+   "summary": "How PCN Software Makes Risk Management More Proactive Z2Data"
+  },
+  {
+   "id": "046df9850b",
+   "source": "z2data-news",
+   "topic": "competitor: Z2Data",
+   "title": "Why Software Beats Part Search for Electronic Component Procurement - Z2Data",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcjVTdjNVTVUzTGllTENWRE12Y29LUVNwYzlMWWJjNDl6MGhVQ3BybHlIZXlsODhxTHZibWpHa2Vobkl1dDhQMzQycXp4TlhEdTYtZUV1dkh4VllwTEhEb1JHak5hb1JTT0M5ZUdaMHBDQnByYXRfaFAxazRNZkI0UlRVWV9MaGFSWXlrYmJJTERLaHFEVmo4R3ZUdm1BVUtBaFE?oc=5",
+   "date": "2026-12-04",
+   "summary": "Why Software Beats Part Search for Electronic Component Procurement Z2Data"
+  },
+  {
+   "id": "9e6d5243f1",
+   "source": "z2data-news",
+   "topic": "competitor: Z2Data",
+   "title": "How AI Is Accelerating Part Obsolescence—and How Companies Can Adapt - Z2Data",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUE5CTWJNdndPck0wZGhDcGJoVzZaUGJJbGxBVHRpbTI3RWE4QXNUa0dLTXlsaTlUQVFfOUVCdkR6VUVEWlR4V1M4YXY5NHVNVThiRk5xdmQtRE1FaWNBTVdxbno4WXJ3cGdkZzBQdGs5eHhwdEJQbE9BSFZwUGs0Q2dhQklWUVpxSFRMN0tic3hueko5TWxhRFZDdHBJeDlNZEE?oc=5",
+   "date": "2026-11-17",
+   "summary": "How AI Is Accelerating Part Obsolescence—and How Companies Can Adapt Z2Data"
+  },
+  {
+   "id": "7081529d62",
+   "source": "z2data-news",
+   "topic": "competitor: Z2Data",
+   "title": "The Top 7 Supply Chain Optimization Software Solutions for 2027 - Z2Data",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWmhZOVloQWRWS3pCSkROQ0hSVzFpZkZ0a1UtclRTdFFOdjYyME5mV0hXMGJJb0p0cnZoRHNlemZ5LVBITWEzMjhrQkRpTnNiV3g5RkJ2ZWtUY0I2cFBJT09CanU0b0dhVk9EelVUdGlZWDhTVFZnM3c2VXA5MkFpVFlYdWM3ZFRRRk9GZy1iUnFzem5lSEFjaHI0d3g?oc=5",
+   "date": "2026-11-11",
+   "summary": "The Top 7 Supply Chain Optimization Software Solutions for 2027 Z2Data"
+  },
+  {
+   "id": "5e16bae41b",
+   "source": "z2data-news",
+   "topic": "competitor: Z2Data",
+   "title": "5 Surprising Examples of How Supply Chain Monitoring Strengthens Risk Management - Z2Data",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYkNWWmd1cGhVZVhxN1NpRHhIS0oxZlFzeE9HRm55SjRzYXZsWE9TN2J1VDFrSm1ZTHAzYUNHN3ZlSFJQZXhvLVlJUERwMWhSRFp0S0YxenBHTWV3TnpoWFFwV2FBZTVpOWQ4c1dENzc4NHNOR2hwZ1VwNDZxNXNqZUczVVIyb0p5QURBNEVqcUhfbnJza2hTZ29xalZaMENlYmlyNzgyVGNNbjN6VW04b25HWQ?oc=5",
+   "date": "2026-10-27",
+   "summary": "5 Surprising Examples of How Supply Chain Monitoring Strengthens Risk Management Z2Data"
+  },
+  {
+   "id": "52f37758f9",
+   "source": "z2data-news",
+   "topic": "competitor: Z2Data",
+   "title": "How the Top U.S. Manufacturers Are Preparing for DFARS 252.225-7052 - Z2Data",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSnNDVUg1S29IQWFOV2VpWDZKZXF5ZGxhSVUwT250M2x4cjdjblpZNk52U0cwTmlUWm9vVHNBN2pmQldyOVJmNnRSeV9QTmxpcm5XcV8tXzhfWGU2X2QwbTJXeGJPOTdBUG5xVGF3cWFIRldKeTJJSnBWVFJGQnRsbGFpVlN1N0p6NkljcURPTXkySFlNcUhOSE8yN3BtVFVo?oc=5",
+   "date": "2026-10-16",
+   "summary": "How the Top U.S. Manufacturers Are Preparing for DFARS 252.225-7052 Z2Data"
+  },
+  {
+   "id": "81556d3910",
+   "source": "z2data-news",
+   "topic": "competitor: Z2Data",
+   "title": "What Data Do You Need for a Supply Chain Risk Matrix? - Z2Data",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOX2Y4eUZEbDRSZWY3WnhIc2pTMlI0QkhISDBtMUdNZ1o5U3VXdGlCMl94aDhqdk0tdmIxVTBwOTE4cHdyU2JfTjNzMWpIUWNpN2tqcUVzUnVVX0NteXdNR2pmcERUSERHZ0g1b3oxbGpBSENINXpUVGZkVWNWUmRLdzJNM01HOHM4bHVrQzN6MA?oc=5",
+   "date": "2026-10-09",
+   "summary": "What Data Do You Need for a Supply Chain Risk Matrix? Z2Data"
+  }
+ ],
+ "baseline": [
+  {
+   "id": "5af8cdf3f4",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "How to Estimate PCBA Cost From a BOM: A Worked Example",
+   "url": "https://www.elisaindustriq.com/resources/blog/how-to-estimate-pcba-cost-from-a-bom",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "7cb6503256",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more How to Estimate PCBA Cost From a BOM: A Worked Example",
+   "url": "https://www.elisaindustriq.com/resources/blog/how-to-estimate-pcba-cost-from-a-bom",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "0ec8cd6f41",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Why Bad BOMs Cost EMS Companies Millions",
+   "url": "https://www.elisaindustriq.com/resources/blog/why-bad-boms-cost-ems-companies-millions",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "2618e051aa",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more Why Bad BOMs Cost EMS Companies Millions",
+   "url": "https://www.elisaindustriq.com/resources/blog/why-bad-boms-cost-ems-companies-millions",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "e2e5a75a0d",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "The 6 Best EMS Quoting Software Platforms to Evaluate in 2027",
+   "url": "https://www.elisaindustriq.com/resources/blog/best-ems-quoting-software",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "9d4d2b9065",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more The 6 Best EMS Quoting Software Platforms to Evaluate in 2027",
+   "url": "https://www.elisaindustriq.com/resources/blog/best-ems-quoting-software",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "ca12ac5c88",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Electronic Component Outlook 2027: Lead Times, Prices, and a Planning Checklist for EMS Teams",
+   "url": "https://www.elisaindustriq.com/resources/blog/electronic-component-outlook-2027",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "632dfd1a5d",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more Electronic Component Outlook 2027: Lead Times, Prices, and a Planning Checklist for EMS Teams",
+   "url": "https://www.elisaindustriq.com/resources/blog/electronic-component-outlook-2027",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "f2bd4932fd",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Why EMS Procurement Teams Lose Weeks Every Quarter (and How Smart Purchasing Fixes It)",
+   "url": "https://www.elisaindustriq.com/resources/blog/ems-procurement-pain-points-smart-purchasing",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "136700f087",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more Why EMS Procurement Teams Lose Weeks Every Quarter (and How Smart Purchasing Fixes It)",
+   "url": "https://www.elisaindustriq.com/resources/blog/ems-procurement-pain-points-smart-purchasing",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "efb95e0f36",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "How Long Should an EMS Quote Be Valid When Component Prices Keep Rising",
+   "url": "https://www.elisaindustriq.com/resources/blog/how-long-should-an-ems-quote-be-valid-when-component-prices-keep-rising",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "4fe6adc570",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more How Long Should an EMS Quote Be Valid When Component Prices Keep Rising",
+   "url": "https://www.elisaindustriq.com/resources/blog/how-long-should-an-ems-quote-be-valid-when-component-prices-keep-rising",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "9dbe926413",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "What Is Electronic Component Lifecycle and How to Manage It",
+   "url": "https://www.elisaindustriq.com/resources/blog/what-is-electronic-component-lifecycle-and-how-to-manage-it",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "17ec77ffd3",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more What Is Electronic Component Lifecycle and How to Manage It",
+   "url": "https://www.elisaindustriq.com/resources/blog/what-is-electronic-component-lifecycle-and-how-to-manage-it",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "af323fefe3",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Why Procurement Cycle Time Kills Margins in Electronics Manufacturing",
+   "url": "https://www.elisaindustriq.com/resources/blog/why-procurement-cycle-time-kills-margins",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "81f2887b0c",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more Why Procurement Cycle Time Kills Margins in Electronics Manufacturing",
+   "url": "https://www.elisaindustriq.com/resources/blog/why-procurement-cycle-time-kills-margins",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "4298f996ca",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "How to Evaluate Quoting Software for Electronics Manufacturing",
+   "url": "https://www.elisaindustriq.com/resources/blog/how-to-evaluate-quoting-software-electronics-manufacturing",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "c2f9dcb5c8",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more How to Evaluate Quoting Software for Electronics Manufacturing",
+   "url": "https://www.elisaindustriq.com/resources/blog/how-to-evaluate-quoting-software-electronics-manufacturing",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "57344319d1",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "What Is NCNR in Electronics? Excess and Material Liability",
+   "url": "https://www.elisaindustriq.com/resources/blog/ncnr-electronic-components-material-liability",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "1127f85dd0",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more What Is NCNR in Electronics? Excess and Material Liability",
+   "url": "https://www.elisaindustriq.com/resources/blog/ncnr-electronic-components-material-liability",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "7a10ecce29",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "How to Quote Tariffs and Landed Cost in a PCBA Quote (2027)",
+   "url": "https://www.elisaindustriq.com/resources/blog/tariffs-landed-cost-pcba-quote",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "97dd98a5a0",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more How to Quote Tariffs and Landed Cost in a PCBA Quote (2027)",
+   "url": "https://www.elisaindustriq.com/resources/blog/tariffs-landed-cost-pcba-quote",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "72d7dc9334",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "How EMS Teams Should Revalidate an Expired Quote Before Accepting an Order",
+   "url": "https://www.elisaindustriq.com/resources/blog/how-ems-teams-should-revalidate-an-expired-quote-before-accepting-an-order",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "f82eb034d6",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more How EMS Teams Should Revalidate an Expired Quote Before Accepting an Order",
+   "url": "https://www.elisaindustriq.com/resources/blog/how-ems-teams-should-revalidate-an-expired-quote-before-accepting-an-order",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "1982145923",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Defense Contract Quoting: Why Manual Spreadsheets Are a Compliance Risk",
+   "url": "https://www.elisaindustriq.com/resources/blog/defense-contract-quoting-why-manual-spreadsheets-are-a-compliance-risk",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "15877052cd",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more Defense Contract Quoting: Why Manual Spreadsheets Are a Compliance Risk",
+   "url": "https://www.elisaindustriq.com/resources/blog/defense-contract-quoting-why-manual-spreadsheets-are-a-compliance-risk",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "40fb13da8a",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Costed BOM vs Quoted BOM vs Purchased BOM: Why the Numbers Drift",
+   "url": "https://www.elisaindustriq.com/resources/blog/costed-bom-vs-quoted-bom-vs-purchased-bom-why-the-numbers-drift",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "991a4a69ee",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more Costed BOM vs Quoted BOM vs Purchased BOM: Why the Numbers Drift",
+   "url": "https://www.elisaindustriq.com/resources/blog/costed-bom-vs-quoted-bom-vs-purchased-bom-why-the-numbers-drift",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "40626f897a",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "6 ERP Platforms Electronics Manufacturers Should Evaluate in 2026",
+   "url": "https://www.elisaindustriq.com/resources/blog/6-erp-platforms-electronics-manufacturers-should-evaluate-in-2026",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "765ef257ec",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more 6 ERP Platforms Electronics Manufacturers Should Evaluate in 2026",
+   "url": "https://www.elisaindustriq.com/resources/blog/6-erp-platforms-electronics-manufacturers-should-evaluate-in-2026",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "63ea20c4ba",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "What Are the Monthly Running Costs for Electronic Component Manufacturing",
+   "url": "https://www.elisaindustriq.com/resources/blog/what-are-the-monthly-running-costs-for-electronic-component-manufacturing",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "cd8af76f14",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more What Are the Monthly Running Costs for Electronic Component Manufacturing",
+   "url": "https://www.elisaindustriq.com/resources/blog/what-are-the-monthly-running-costs-for-electronic-component-manufacturing",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "c4c674b9ee",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "How VPAs Reduce Quoting Time for EMS Companies",
+   "url": "https://www.elisaindustriq.com/resources/blog/how-vpas-reduce-quoting-time-for-ems-companies",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "4cc13a0ac2",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more How VPAs Reduce Quoting Time for EMS Companies",
+   "url": "https://www.elisaindustriq.com/resources/blog/how-vpas-reduce-quoting-time-for-ems-companies",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "9fd9650d07",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Aerospace Quoting Software | Everything AS9100 Shops Need in 2026",
+   "url": "https://www.elisaindustriq.com/resources/blog/aerospace-quoting-software-everything-as9100-shops-need-in-2027",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "ca373257fd",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more Aerospace Quoting Software | Everything AS9100 Shops Need in 2026",
+   "url": "https://www.elisaindustriq.com/resources/blog/aerospace-quoting-software-everything-as9100-shops-need-in-2027",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "b8d35bc60b",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "How Much Does It Cost to Manufacture Electronic Parts and PCB Assemblies?",
+   "url": "https://www.elisaindustriq.com/resources/blog/how-much-does-it-cost-to-manufacture-electronic-parts-and-pcb-assemblies",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "44c5f3cb2b",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more How Much Does It Cost to Manufacture Electronic Parts and PCB Assemblies?",
+   "url": "https://www.elisaindustriq.com/resources/blog/how-much-does-it-cost-to-manufacture-electronic-parts-and-pcb-assemblies",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "7147ae102b",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "The Aerospace Quote Checklist: What Mil-Aero Buyers Expect to See",
+   "url": "https://www.elisaindustriq.com/resources/blog/the-aerospace-quote-checklist-what-mil-aero-buyers-expect-to-see",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "f7387dfb7e",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more The Aerospace Quote Checklist: What Mil-Aero Buyers Expect to See",
+   "url": "https://www.elisaindustriq.com/resources/blog/the-aerospace-quote-checklist-what-mil-aero-buyers-expect-to-see",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "1e6354bb1f",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "What Europe's Leading EMS Companies Are Telling Us About the Future",
+   "url": "https://www.elisaindustriq.com/resources/blog/what-europes-leading-ems-companies-are-telling-us-about-the-future-calcuquote",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "856bf37df9",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more What Europe's Leading EMS Companies Are Telling Us About the Future",
+   "url": "https://www.elisaindustriq.com/resources/blog/what-europes-leading-ems-companies-are-telling-us-about-the-future-calcuquote",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "7137d68073",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "The Hidden Labor Costs EMS Providers Miss in Quoting",
+   "url": "https://www.elisaindustriq.com/resources/blog/the-hidden-labor-costs-ems-providers-miss-in-quoting",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "b49e9345d8",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more The Hidden Labor Costs EMS Providers Miss in Quoting",
+   "url": "https://www.elisaindustriq.com/resources/blog/the-hidden-labor-costs-ems-providers-miss-in-quoting",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "56f4989739",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "How Real-Time BOM Costing Improves Quote Accuracy",
+   "url": "https://www.elisaindustriq.com/resources/blog/how-real-time-bom-costing-improves-quote-accuracy",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "082943d989",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more How Real-Time BOM Costing Improves Quote Accuracy",
+   "url": "https://www.elisaindustriq.com/resources/blog/how-real-time-bom-costing-improves-quote-accuracy",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "55f5088630",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "ITAR Compliance in Your Quoting Workflow | CalcuQuote",
+   "url": "https://www.elisaindustriq.com/resources/blog/itar-compliance-in-your-quoting-workflow-calcuquote",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "ec32668d67",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more ITAR Compliance in Your Quoting Workflow | CalcuQuote",
+   "url": "https://www.elisaindustriq.com/resources/blog/itar-compliance-in-your-quoting-workflow-calcuquote",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "94b266b643",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Connected Data in Electronics Manufacturing: The Complete Guide",
+   "url": "https://www.elisaindustriq.com/resources/blog/connected-data-in-electronics-manufacturing-the-complete-guide",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "945e35d889",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more Connected Data in Electronics Manufacturing: The Complete Guide",
+   "url": "https://www.elisaindustriq.com/resources/blog/connected-data-in-electronics-manufacturing-the-complete-guide",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "e3b82d9406",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "How to Improve Labor Costing in Electronics Manufacturing",
+   "url": "https://www.elisaindustriq.com/resources/blog/how-to-improve-labor-costing-in-electronics-manufacturing",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "3ebd63a8c7",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more How to Improve Labor Costing in Electronics Manufacturing",
+   "url": "https://www.elisaindustriq.com/resources/blog/how-to-improve-labor-costing-in-electronics-manufacturing",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "8191cdad6f",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "How to Choose RFQ and Quoting Software for Aerospace Electronics Manufacturers",
+   "url": "https://www.elisaindustriq.com/resources/blog/how-to-choose-rfq-and-quoting-software-for-aerospace-electronics-manufacturers-1",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "09d6458172",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more How to Choose RFQ and Quoting Software for Aerospace Electronics Manufacturers",
+   "url": "https://www.elisaindustriq.com/resources/blog/how-to-choose-rfq-and-quoting-software-for-aerospace-electronics-manufacturers-1",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "83fd81aa3a",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "How to Simplify Annual Price List Agreements in Electronics Manufacturing",
+   "url": "https://www.elisaindustriq.com/resources/blog/how-to-simplify-annual-price-list-agreements-in-electronics-manufacturing",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "bec48c8cc2",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more How to Simplify Annual Price List Agreements in Electronics Manufacturing",
+   "url": "https://www.elisaindustriq.com/resources/blog/how-to-simplify-annual-price-list-agreements-in-electronics-manufacturing",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "0ca1d24afa",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "How to Track Product Changes in Electronics Sourcing: A 2026 Guide",
+   "url": "https://www.elisaindustriq.com/resources/blog/how-to-track-product-changes-in-electronics-sourcing-a-2026-guide",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "1b28c7e797",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more How to Track Product Changes in Electronics Sourcing: A 2026 Guide",
+   "url": "https://www.elisaindustriq.com/resources/blog/how-to-track-product-changes-in-electronics-sourcing-a-2026-guide",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "a739edc237",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "6 BOM Management and Quoting Software Platforms for EMS Providers in 2026",
+   "url": "https://www.elisaindustriq.com/resources/blog/6-bom-management-and-quoting-software-platforms-for-ems-providers-in-2026",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "982ffef784",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more 6 BOM Management and Quoting Software Platforms for EMS Providers in 2026",
+   "url": "https://www.elisaindustriq.com/resources/blog/6-bom-management-and-quoting-software-platforms-for-ems-providers-in-2026",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "a39b97123d",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Why Is Manual PCB Costing Not Efficient?",
+   "url": "https://www.elisaindustriq.com/resources/blog/why-is-manual-pcb-costing-not-efficient",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "5d8a530de6",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more Why Is Manual PCB Costing Not Efficient?",
+   "url": "https://www.elisaindustriq.com/resources/blog/why-is-manual-pcb-costing-not-efficient",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "cdacd3446e",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Approve Part Alternates Faster and Safer With CalcuQuote",
+   "url": "https://www.elisaindustriq.com/resources/blog/approve-part-alternates-faster-and-safer-with-calcuquote",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "112895554b",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more Approve Part Alternates Faster and Safer With CalcuQuote",
+   "url": "https://www.elisaindustriq.com/resources/blog/approve-part-alternates-faster-and-safer-with-calcuquote",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "fa12023999",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Maximize Sales Margin With Quoting Scenarios",
+   "url": "https://www.elisaindustriq.com/resources/blog/maximize-sales-margin-with-quoting-scenarios",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "e2ce48a59d",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more Maximize Sales Margin With Quoting Scenarios",
+   "url": "https://www.elisaindustriq.com/resources/blog/maximize-sales-margin-with-quoting-scenarios",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "9b8b46ebc6",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Sustainable Component Sourcing in Electronics (2026 Guide)",
+   "url": "https://www.elisaindustriq.com/resources/blog/sustainable-component-sourcing-in-electronics",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "7ec8a5be82",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more Sustainable Component Sourcing in Electronics (2026 Guide)",
+   "url": "https://www.elisaindustriq.com/resources/blog/sustainable-component-sourcing-in-electronics",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "cc009e9dbd",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Product Costing in Electronics Manufacturing (2026)",
+   "url": "https://www.elisaindustriq.com/resources/blog/product-costing-in-electronics-manufacturing",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "c210ad5137",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more Product Costing in Electronics Manufacturing (2026)",
+   "url": "https://www.elisaindustriq.com/resources/blog/product-costing-in-electronics-manufacturing",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "de5328defb",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Electronics Manufacturing: Automate Ordering From ERP",
+   "url": "https://www.elisaindustriq.com/resources/blog/electronics-manufacturing-automate-ordering-from-erp",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "69ad161a13",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more Electronics Manufacturing: Automate Ordering From ERP",
+   "url": "https://www.elisaindustriq.com/resources/blog/electronics-manufacturing-automate-ordering-from-erp",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "2d6717a52f",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "How to Audit Electronic Manufacturers in 10 Steps",
+   "url": "https://www.elisaindustriq.com/resources/blog/how-to-audit-electronic-manufacturers",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "975405bd54",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more How to Audit Electronic Manufacturers in 10 Steps",
+   "url": "https://www.elisaindustriq.com/resources/blog/how-to-audit-electronic-manufacturers",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "b6e4bd219b",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Supply Chain Collaboration: How to Optimize in 2026",
+   "url": "https://www.elisaindustriq.com/resources/blog/supply-chain-collaboration-how-to-optimize",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "6ab9092249",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more Supply Chain Collaboration: How to Optimize in 2026",
+   "url": "https://www.elisaindustriq.com/resources/blog/supply-chain-collaboration-how-to-optimize",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "1534ea5060",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Transparency in OEM Electronics Supply Chain (2026 Guide)",
+   "url": "https://www.elisaindustriq.com/resources/blog/transparency-in-oem-electronics-supply-chain",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "17cf50448f",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more Transparency in OEM Electronics Supply Chain (2026 Guide)",
+   "url": "https://www.elisaindustriq.com/resources/blog/transparency-in-oem-electronics-supply-chain",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "6c7a78c733",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Why are Manual RFQ Processes Inefficient in Procurement",
+   "url": "https://www.elisaindustriq.com/resources/blog/why-are-manual-rfq-processes-inefficient-in-procurement",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "654d6fe95e",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more Why are Manual RFQ Processes Inefficient in Procurement",
+   "url": "https://www.elisaindustriq.com/resources/blog/why-are-manual-rfq-processes-inefficient-in-procurement",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "f172ff24b7",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Estimating Software for Electronics Manufacturing 2026",
+   "url": "https://www.elisaindustriq.com/resources/blog/estimating-software-for-electronics-manufacturing",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "afdf743424",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more Estimating Software for Electronics Manufacturing 2026",
+   "url": "https://www.elisaindustriq.com/resources/blog/estimating-software-for-electronics-manufacturing",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "dd282bc6c0",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Electronic Component Procurement Guide for Real Buyers 2026",
+   "url": "https://www.elisaindustriq.com/resources/blog/electronic-component-procurement",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "9f7dfbf036",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more Electronic Component Procurement Guide for Real Buyers 2026",
+   "url": "https://www.elisaindustriq.com/resources/blog/electronic-component-procurement",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "0d81c63c1f",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "OEM Procurement Strategy: Managing Custom Parts and Direct Materials",
+   "url": "https://www.elisaindustriq.com/resources/blog/oem-procurement-strategy",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "495edb20ed",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more OEM Procurement Strategy: Managing Custom Parts and Direct Materials",
+   "url": "https://www.elisaindustriq.com/resources/blog/oem-procurement-strategy",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "b22902d2e9",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "DIY Software: Which Costs Should You Consider?",
+   "url": "https://www.elisaindustriq.com/resources/blog/diy-software-which-costs-should-you-consider",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "5b1a1b548c",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more DIY Software: Which Costs Should You Consider?",
+   "url": "https://www.elisaindustriq.com/resources/blog/diy-software-which-costs-should-you-consider",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "2fb93ca39e",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "How to Mitigate Supply Chain Risk in Electronics -2026 Guide",
+   "url": "https://www.elisaindustriq.com/resources/blog/how-to-mitigate-supply-chain-risk-in-electronics",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "e9ab3ed2cd",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more How to Mitigate Supply Chain Risk in Electronics -2026 Guide",
+   "url": "https://www.elisaindustriq.com/resources/blog/how-to-mitigate-supply-chain-risk-in-electronics",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "c4ac147232",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Connected Supply Chain Ecosystem by CalcuQuote | IPC Day EMS Europe 2025",
+   "url": "https://www.elisaindustriq.com/resources/blog/connected-supply-chain-ecosystem-by-calcuquote-ipc-day-ems-europe-2025",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "6201a53dc9",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more Connected Supply Chain Ecosystem by CalcuQuote | IPC Day EMS Europe 2025",
+   "url": "https://www.elisaindustriq.com/resources/blog/connected-supply-chain-ecosystem-by-calcuquote-ipc-day-ems-europe-2025",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "2d46024509",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "What Is the PCBA Supply Chain? Sourcing, Fabrication, and Resilience",
+   "url": "https://www.elisaindustriq.com/resources/blog/what-is-the-pcba-supply-chain",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "647de3fd2a",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more What Is the PCBA Supply Chain? Sourcing, Fabrication, and Resilience",
+   "url": "https://www.elisaindustriq.com/resources/blog/what-is-the-pcba-supply-chain",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "5d9e79d636",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Electronics Supply Chain Management: Solutions for Volatile Component Markets",
+   "url": "https://www.elisaindustriq.com/resources/blog/supply-chain-management-in-electronics-industry",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "be7bd9526b",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more Electronics Supply Chain Management: Solutions for Volatile Component Markets",
+   "url": "https://www.elisaindustriq.com/resources/blog/supply-chain-management-in-electronics-industry",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "ce3035cf58",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "RFQ Process: What Happens After a BOM Hits Your Inbox",
+   "url": "https://www.elisaindustriq.com/resources/blog/rfq-process",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "9e5c05ea7c",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more RFQ Process: What Happens After a BOM Hits Your Inbox",
+   "url": "https://www.elisaindustriq.com/resources/blog/rfq-process",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "bed768abb3",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "What is Strategic Sourcing and Why Should You Care About It?",
+   "url": "https://www.elisaindustriq.com/resources/blog/procurement-strategic-sourcing",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "770083c83a",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more What is Strategic Sourcing and Why Should You Care About It?",
+   "url": "https://www.elisaindustriq.com/resources/blog/procurement-strategic-sourcing",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "c3c99372a0",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "8 Electronics Manufacturing Process Challenges [+Solutions]",
+   "url": "https://www.elisaindustriq.com/resources/blog/electronics-manufacturing-process-challenges",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "6b504021e9",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more 8 Electronics Manufacturing Process Challenges [+Solutions]",
+   "url": "https://www.elisaindustriq.com/resources/blog/electronics-manufacturing-process-challenges",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "249d672edb",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Calculate Labor Cost in Electronics Manufacturing With Ease",
+   "url": "https://www.elisaindustriq.com/resources/blog/how-to-calculate-labor-cost-in-electronics-manufacturing",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "f3db6c7274",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more Calculate Labor Cost in Electronics Manufacturing With Ease",
+   "url": "https://www.elisaindustriq.com/resources/blog/how-to-calculate-labor-cost-in-electronics-manufacturing",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "0dc7423f08",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "What Is a BOM in Electronics and PCBA? Structure, Formats, and Guide",
+   "url": "https://www.elisaindustriq.com/resources/blog/what-is-a-bom-in-electronics-and-pcba",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "92246e4f27",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more What Is a BOM in Electronics and PCBA? Structure, Formats, and Guide",
+   "url": "https://www.elisaindustriq.com/resources/blog/what-is-a-bom-in-electronics-and-pcba",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "8c6f5e011a",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "How to Make a Bill of Materials (BOM): Step-by-Step Guide and Template",
+   "url": "https://www.elisaindustriq.com/resources/blog/how-to-make-a-bill-of-materials",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "1b40381351",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more How to Make a Bill of Materials (BOM): Step-by-Step Guide and Template",
+   "url": "https://www.elisaindustriq.com/resources/blog/how-to-make-a-bill-of-materials",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "002425a592",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Simplify Your Supply Chain with Smart BOM Import",
+   "url": "https://www.elisaindustriq.com/resources/blog/simplify-your-supply-chain-with-smart-bom-import",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "4e53a68d3a",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more Simplify Your Supply Chain with Smart BOM Import",
+   "url": "https://www.elisaindustriq.com/resources/blog/simplify-your-supply-chain-with-smart-bom-import",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "e4ae809a95",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "What is BOM Scrubbing and How to do it? A Practical Guide",
+   "url": "https://www.elisaindustriq.com/resources/blog/what-is-bom-scrubbing-and-how-to-do-it",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "dd9f0dd799",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more What is BOM Scrubbing and How to do it? A Practical Guide",
+   "url": "https://www.elisaindustriq.com/resources/blog/what-is-bom-scrubbing-and-how-to-do-it",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "fb1f5671ad",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "How CalcuQuote Shaped the Electronics Manufacturing Industry",
+   "url": "https://www.elisaindustriq.com/resources/blog/how-calcuquote-shaped-the-electronics-manufacturing-industry",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "49fd7077b2",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more How CalcuQuote Shaped the Electronics Manufacturing Industry",
+   "url": "https://www.elisaindustriq.com/resources/blog/how-calcuquote-shaped-the-electronics-manufacturing-industry",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "02ae08ca84",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "The Future Of Electronics Supply Chain In 2026 & Beyond",
+   "url": "https://www.elisaindustriq.com/resources/blog/the-future-of-electronics-supply-chain",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "08201ee9be",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more The Future Of Electronics Supply Chain In 2026 & Beyond",
+   "url": "https://www.elisaindustriq.com/resources/blog/the-future-of-electronics-supply-chain",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "a4897a9a23",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "From Excel to Competitive Edge: How Phase Electronics Transformed Quoting in 3 days",
+   "url": "https://www.elisaindustriq.com/resources/blog/from-excel-to-competitive-edge-how-phase-electronics-transformed-quoting-in-3-days",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "0bcadac742",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more From Excel to Competitive Edge: How Phase Electronics Transformed Quoting in 3 days",
+   "url": "https://www.elisaindustriq.com/resources/blog/from-excel-to-competitive-edge-how-phase-electronics-transformed-quoting-in-3-days",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "1059f32049",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "CalcuQuote enables MEA Tec to build long-term growth with fast quoting",
+   "url": "https://www.elisaindustriq.com/resources/blog/how-m.e.a.tec-inc.-wins-with-customer-first-services-and-fast-quoting",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "77d0b03b24",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more CalcuQuote enables MEA Tec to build long-term growth with fast quoting",
+   "url": "https://www.elisaindustriq.com/resources/blog/how-m.e.a.tec-inc.-wins-with-customer-first-services-and-fast-quoting",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "0691d45f34",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "6 Smart Ways Your EMS Company Can Stand Out",
+   "url": "https://www.elisaindustriq.com/resources/blog/6-tactics-to-help-your-ems-company-stand-out",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "d89881a65f",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more 6 Smart Ways Your EMS Company Can Stand Out",
+   "url": "https://www.elisaindustriq.com/resources/blog/6-tactics-to-help-your-ems-company-stand-out",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "dae77543f7",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Libra Industries Speeds Up Quoting with CalcuQuote",
+   "url": "https://www.elisaindustriq.com/resources/blog/libra-industries-achieves-faster-more-efficient-quoting-with-calcuquote-partnership",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "eeac76afce",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more Libra Industries Speeds Up Quoting with CalcuQuote",
+   "url": "https://www.elisaindustriq.com/resources/blog/libra-industries-achieves-faster-more-efficient-quoting-with-calcuquote-partnership",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "e03723fa75",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Moving from IPN to MPN for Part Number Strategy: Why and How",
+   "url": "https://www.elisaindustriq.com/resources/blog/moving-from-ipn-to-mpn-for-part-number",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "691ed95ef1",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more Moving from IPN to MPN for Part Number Strategy: Why and How",
+   "url": "https://www.elisaindustriq.com/resources/blog/moving-from-ipn-to-mpn-for-part-number",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "e20e8849ae",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Simplify Volume Pricing Agreements and Control Savings",
+   "url": "https://www.elisaindustriq.com/resources/blog/volume-pricing-agreements-made-easy-stop-shuffling-start-saving",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "c0d1d89943",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more Simplify Volume Pricing Agreements and Control Savings",
+   "url": "https://www.elisaindustriq.com/resources/blog/volume-pricing-agreements-made-easy-stop-shuffling-start-saving",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "ba76dc7efc",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Exploring Penang’s Vibrant Semiconductor Industry",
+   "url": "https://www.elisaindustriq.com/resources/blog/exploring-penangs-semiconductor-scene-unveiling-a-vibrant-industry",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "b37bf31bcf",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more Exploring Penang’s Vibrant Semiconductor Industry",
+   "url": "https://www.elisaindustriq.com/resources/blog/exploring-penangs-semiconductor-scene-unveiling-a-vibrant-industry",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "8320c15340",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "From Demand to Delivery: How APIs Transform Digital Ordering",
+   "url": "https://www.elisaindustriq.com/resources/blog/from-demand-to-delivery-navigating-the-digital-ordering-process",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "d6f9102175",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more From Demand to Delivery: How APIs Transform Digital Ordering",
+   "url": "https://www.elisaindustriq.com/resources/blog/from-demand-to-delivery-navigating-the-digital-ordering-process",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "1cc8f98f56",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "What's the Secret to an Accurate Labor Model?",
+   "url": "https://www.elisaindustriq.com/resources/blog/whats-the-secret-to-an-accurate-labor-model",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "7037e36c77",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more What's the Secret to an Accurate Labor Model?",
+   "url": "https://www.elisaindustriq.com/resources/blog/whats-the-secret-to-an-accurate-labor-model",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "8fa3de763e",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "CalcuQuote & Banyan.eco Simplify Carbon Footprint for EMS",
+   "url": "https://www.elisaindustriq.com/resources/blog/calcuquote-and-banyan.eco",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "a250cb2018",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more CalcuQuote & Banyan.eco Simplify Carbon Footprint for EMS",
+   "url": "https://www.elisaindustriq.com/resources/blog/calcuquote-and-banyan.eco",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "381c8176c6",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Boost Supply Chain Efficiency with Order APIs in Electronics",
+   "url": "https://www.elisaindustriq.com/resources/blog/enhancing-efficiency-with-order-apis-for-the-electronic-supply-chain",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "f3f290699b",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more Boost Supply Chain Efficiency with Order APIs in Electronics",
+   "url": "https://www.elisaindustriq.com/resources/blog/enhancing-efficiency-with-order-apis-for-the-electronic-supply-chain",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "69592b0beb",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "From Googling \"EMS\" to Global Tech Leader: CalcuQuote Story",
+   "url": "https://www.elisaindustriq.com/resources/blog/from-googling-ems-to-leading-a-global-tech-team-at-calcuquote",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "09c71e8710",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more From Googling \"EMS\" to Global Tech Leader: CalcuQuote Story",
+   "url": "https://www.elisaindustriq.com/resources/blog/from-googling-ems-to-leading-a-global-tech-team-at-calcuquote",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "7288a8c961",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "How EMS Companies Select the Right Quoting Solution",
+   "url": "https://www.elisaindustriq.com/resources/blog/how-ems-choose-the-right-quoting-solution",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "3b4d248bc2",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more How EMS Companies Select the Right Quoting Solution",
+   "url": "https://www.elisaindustriq.com/resources/blog/how-ems-choose-the-right-quoting-solution",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "750f9daae8",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "How to Run a Successful Supply Chain Process Workshop",
+   "url": "https://www.elisaindustriq.com/resources/blog/how-to-organize-a-successful-supply-chain-process-improvement-workshop",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "894978ed7d",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more How to Run a Successful Supply Chain Process Workshop",
+   "url": "https://www.elisaindustriq.com/resources/blog/how-to-organize-a-successful-supply-chain-process-improvement-workshop",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "e67312fbf7",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Utilizing Real-Time Data for Smart Sourcing of Components",
+   "url": "https://www.elisaindustriq.com/resources/blog/how-to-utilize-real-time-data-for-smart-sourcing-in-electronics-manufacturing",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "e7888019d9",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more Utilizing Real-Time Data for Smart Sourcing of Components",
+   "url": "https://www.elisaindustriq.com/resources/blog/how-to-utilize-real-time-data-for-smart-sourcing-in-electronics-manufacturing",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "739cf07465",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "CalcuQuote Receives Investment for Global Growth from Elisa",
+   "url": "https://www.elisaindustriq.com/resources/blog/calcuquote-receives-investment-for-global-growth-from-elisa",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "a473645008",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more CalcuQuote Receives Investment for Global Growth from Elisa",
+   "url": "https://www.elisaindustriq.com/resources/blog/calcuquote-receives-investment-for-global-growth-from-elisa",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "e3877d611d",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "How to Address a Messy Bill of Material",
+   "url": "https://www.elisaindustriq.com/resources/blog/how-to-address-messy-bom",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "b03e555f33",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more How to Address a Messy Bill of Material",
+   "url": "https://www.elisaindustriq.com/resources/blog/how-to-address-messy-bom",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "8c770aaafe",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Revolutionising EMS: AI-Enhanced BOM Optimisation with MILP",
+   "url": "https://www.elisaindustriq.com/resources/blog/revolutionising-the-ems-industry-ai-enhanced-bom-optimisation-with-milp",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "a47ae28539",
+   "source": "calcuquote-blog",
+   "topic": "competitor: CalcuQuote",
+   "title": "Read more Revolutionising EMS: AI-Enhanced BOM Optimisation with MILP",
+   "url": "https://www.elisaindustriq.com/resources/blog/revolutionising-the-ems-industry-ai-enhanced-bom-optimisation-with-milp",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "c5e2e1c799",
+   "source": "z2data-insights",
+   "topic": "competitor: Z2Data",
+   "title": "Featured 7 Capabilities Critical to Geopolitical Risk Monitoring Dec 22, 2026 Read article",
+   "url": "https://www.z2data.com/insights/7-capabilities-critical-to-geopolitical-risk-monitoring",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "5be940e08a",
+   "source": "z2data-insights",
+   "topic": "competitor: Z2Data",
+   "title": "Dec 22, 2026 What Suppliers and Market Data Tell Us About a Hyper-Competitive 2027 Chip Landscape Read article",
+   "url": "https://www.z2data.com/insights/what-suppliers-and-market-data-tell-us-about-a-hyper-competitive-2027-chip-landscape",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "545f400475",
+   "source": "z2data-insights",
+   "topic": "competitor: Z2Data",
+   "title": "Dec 18, 2026 Everything You Need to Include in a RoHS Checklist Read article",
+   "url": "https://www.z2data.com/insights/everything-you-need-to-include-in-a-rohs-checklist",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "8ee0f59674",
+   "source": "z2data-insights",
+   "topic": "competitor: Z2Data",
+   "title": "Dec 16, 2026 The 8 Most Effective Supply Chain Due Diligence Software Tools Read article",
+   "url": "https://www.z2data.com/insights/the-8-most-effective-supply-chain-due-diligence-software-tools",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "8794186d1f",
+   "source": "z2data-insights",
+   "topic": "competitor: Z2Data",
+   "title": "Dec 15, 2026 Why Companies Are Replacing Power BI for Supply Chain Management Read article",
+   "url": "https://www.z2data.com/insights/why-companies-are-replacing-power-bi-for-supply-chain-management",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "4e2c38b093",
+   "source": "z2data-insights",
+   "topic": "competitor: Z2Data",
+   "title": "Dec 14, 2026 How to Pick the Most Common Supply Chain Redundancies for Your Business Read article",
+   "url": "https://www.z2data.com/insights/how-to-pick-the-most-common-supply-chain-redundancies-for-your-business",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "f7a997782f",
+   "source": "z2data-insights",
+   "topic": "competitor: Z2Data",
+   "title": "Dec 11, 2026 What Are PFAS Declarations, and Does Your Business Need Them? Read article",
+   "url": "https://www.z2data.com/insights/what-are-pfas-declarations-and-does-your-business-need-them-",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "47c7cf0992",
+   "source": "z2data-insights",
+   "topic": "competitor: Z2Data",
+   "title": "Dec 10, 2026 The 7 Most Effective Supplier Evaluation Software Tools Read article",
+   "url": "https://www.z2data.com/insights/the-7-most-effective-supplier-evaluation-software-tools",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "67caf3ed4e",
+   "source": "z2data-insights",
+   "topic": "competitor: Z2Data",
+   "title": "Dec 7, 2026 How PCN Software Makes Risk Management More Proactive Read article",
+   "url": "https://www.z2data.com/insights/how-pcn-software-makes-risk-management-more-proactive",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "cf23ac7b60",
+   "source": "z2data-insights",
+   "topic": "competitor: Z2Data",
+   "title": "Dec 4, 2026 Why Software Beats Part Search for Electronic Component Procurement Read article",
+   "url": "https://www.z2data.com/insights/why-software-beats-part-search-for-electronic-component-procurement",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "fa78f05479",
+   "source": "z2data-insights",
+   "topic": "competitor: Z2Data",
+   "title": "Dec 3, 2026 How the Right Data Can Make Your Supplier Risk Scoring More Actionable Read article",
+   "url": "https://www.z2data.com/insights/how-the-right-data-can-make-your-supplier-risk-scoring-actionable",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "ea56d87910",
+   "source": "z2data-insights",
+   "topic": "competitor: Z2Data",
+   "title": "Dec 2, 2026 6 Capabilities Supply Chain Event Monitoring Needs to Outperform News Feeds Read article",
+   "url": "https://www.z2data.com/insights/6-capabilities-supply-chain-event-monitoring-needs-to-outperform-news-feeds",
+   "date": null,
+   "summary": ""
+  },
+  {
+   "id": "47c6a17835",
+   "source": "z2data-insights",
+   "topic": "competitor: Z2Data",
+   "title": "Nov 30, 2026 Declarations of Conformity: What They Are, Why They Matter, and Their Legal Obligations Read article",
+   "url": "https://www.z2data.com/insights/declarations-of-conformity-what-they-are-why-they-matter-and-their-legal-obligations",
+   "date": null,
+   "summary": ""
+  }
+ ]
+}

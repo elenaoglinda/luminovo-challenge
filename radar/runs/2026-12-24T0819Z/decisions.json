@@ -1,0 +1,693 @@
+{
+ "judge": "Claude Opus 5.6 in Claude Code",
+ "decisions": [
+  {
+   "id": "7c00fa972a",
+   "verdict": "watch",
+   "why": "47 new entities. Act if any of them makes or distributes components found in ordinary BOMs. Not checked name by name yet."
+  },
+  {
+   "id": "1ef7c4cceb",
+   "verdict": "ignore",
+   "why": "Export rule for quantum and advanced chipmaking. Not on our buyers' BOMs."
+  },
+  {
+   "id": "2631416ab6",
+   "verdict": "ignore",
+   "why": "Country rule without a link to component buying."
+  },
+  {
+   "id": "bad2beeb7c",
+   "verdict": "ignore",
+   "why": "Technology, industry or general news without an effect on component buying or quoting in the next months."
+  },
+  {
+   "id": "a297b85005",
+   "verdict": "ignore",
+   "why": "Technology, industry or general news without an effect on component buying or quoting in the next months."
+  },
+  {
+   "id": "664bb5f850",
+   "verdict": "ignore",
+   "why": "Technology, industry or general news without an effect on component buying or quoting in the next months."
+  },
+  {
+   "id": "ecebf68a79",
+   "verdict": "ignore",
+   "why": "Technology, industry or general news without an effect on component buying or quoting in the next months."
+  },
+  {
+   "id": "4370efc852",
+   "verdict": "ignore",
+   "why": "Technology, industry or general news without an effect on component buying or quoting in the next months."
+  },
+  {
+   "id": "0db0d20e96",
+   "verdict": "ignore",
+   "why": "Technology, industry or general news without an effect on component buying or quoting in the next months."
+  },
+  {
+   "id": "2eb876b611",
+   "verdict": "ignore",
+   "why": "Technology, industry or general news without an effect on component buying or quoting in the next months."
+  },
+  {
+   "id": "0b816c1a04",
+   "verdict": "ignore",
+   "why": "Technology, industry or general news without an effect on component buying or quoting in the next months."
+  },
+  {
+   "id": "713d048d61",
+   "verdict": "ignore",
+   "why": "Technology, industry or general news without an effect on component buying or quoting in the next months."
+  },
+  {
+   "id": "b8b7d6f7d6",
+   "verdict": "ignore",
+   "why": "Technology, industry or general news without an effect on component buying or quoting in the next months."
+  },
+  {
+   "id": "311c927d16",
+   "verdict": "ignore",
+   "why": "Technology, industry or general news without an effect on component buying or quoting in the next months."
+  },
+  {
+   "id": "30d1938e70",
+   "verdict": "ignore",
+   "why": "Sponsored or vendor content."
+  },
+  {
+   "id": "e7b7565fc5",
+   "verdict": "ignore",
+   "why": "Technology, industry or general news without an effect on component buying or quoting in the next months."
+  },
+  {
+   "id": "e4694aeba1",
+   "verdict": "ignore",
+   "why": "Technology, industry or general news without an effect on component buying or quoting in the next months."
+  },
+  {
+   "id": "92de2d24c0",
+   "verdict": "ignore",
+   "why": "Sponsored or vendor content."
+  },
+  {
+   "id": "3a4f14552d",
+   "verdict": "ignore",
+   "why": "Sponsored or vendor content."
+  },
+  {
+   "id": "05c3ac49ec",
+   "verdict": "ignore",
+   "why": "Sponsored or vendor content."
+  },
+  {
+   "id": "e00ba4fc6c",
+   "verdict": "ignore",
+   "why": "Technology, industry or general news without an effect on component buying or quoting in the next months."
+  },
+  {
+   "id": "7167a152fc",
+   "verdict": "ignore",
+   "why": "Technology, industry or general news without an effect on component buying or quoting in the next months."
+  },
+  {
+   "id": "960438a62a",
+   "verdict": "ignore",
+   "why": "Technology, industry or general news without an effect on component buying or quoting in the next months."
+  },
+  {
+   "id": "1bd02d0a81",
+   "verdict": "watch",
+   "why": "Background for the 10 January rare earth item. Act if tariffs or export rules change again."
+  },
+  {
+   "id": "ee3eb01d8c",
+   "verdict": "ignore",
+   "why": "Year-end overview without anything new."
+  },
+  {
+   "id": "3b4538c586",
+   "verdict": "ignore",
+   "why": "Retail, parcel or port logistics. Our buyers do not act on it."
+  },
+  {
+   "id": "93596ca49c",
+   "verdict": "watch",
+   "why": "Refunds free up cash at US importers. Act if customers bring it up in budget talks."
+  },
+  {
+   "id": "c211643b1e",
+   "verdict": "ignore",
+   "why": "Retail, parcel or port logistics. Our buyers do not act on it."
+  },
+  {
+   "id": "ba49565cf0",
+   "verdict": "ignore",
+   "why": "Retail, parcel or port logistics. Our buyers do not act on it."
+  },
+  {
+   "id": "3f46a2870d",
+   "verdict": "ignore",
+   "why": "Retail, parcel or port logistics. Our buyers do not act on it."
+  },
+  {
+   "id": "85c91318dc",
+   "verdict": "ignore",
+   "why": "Retail, parcel or port logistics. Our buyers do not act on it."
+  },
+  {
+   "id": "c04489e194",
+   "verdict": "ignore",
+   "why": "Retail, parcel or port logistics. Our buyers do not act on it."
+  },
+  {
+   "id": "39eaaa7c47",
+   "verdict": "ignore",
+   "why": "Retail, parcel or port logistics. Our buyers do not act on it."
+  },
+  {
+   "id": "bfde890808",
+   "verdict": "ignore",
+   "why": "Technology, industry or general news without an effect on component buying or quoting in the next months."
+  },
+  {
+   "id": "02fed36c48",
+   "verdict": "watch",
+   "why": "Background for the 10 January rare earth item. Act if tariffs or export rules change again."
+  },
+  {
+   "id": "ec0848074f",
+   "verdict": "ignore",
+   "why": "Technology, industry or general news without an effect on component buying or quoting in the next months."
+  },
+  {
+   "id": "82ed48b846",
+   "verdict": "ignore",
+   "why": "Technology, industry or general news without an effect on component buying or quoting in the next months."
+  },
+  {
+   "id": "1459e5fe45",
+   "verdict": "ignore",
+   "why": "Technology, industry or general news without an effect on component buying or quoting in the next months."
+  },
+  {
+   "id": "f2fa81df0c",
+   "verdict": "ignore",
+   "why": "Technology, industry or general news without an effect on component buying or quoting in the next months."
+  },
+  {
+   "id": "785aab01c0",
+   "verdict": "watch",
+   "why": "Reports a component buyer's name in the BIS listing. Check together with the entity list item."
+  },
+  {
+   "id": "c1c9ecd10b",
+   "verdict": "ignore",
+   "why": "Technology, industry or general news without an effect on component buying or quoting in the next months."
+  },
+  {
+   "id": "3c0cfbe559",
+   "verdict": "ignore",
+   "why": "Technology, industry or general news without an effect on component buying or quoting in the next months."
+  },
+  {
+   "id": "d6bc122470",
+   "verdict": "ignore",
+   "why": "Stock market or company results, no buying signal."
+  },
+  {
+   "id": "01f1d68f82",
+   "verdict": "ignore",
+   "why": "Stock market or company results, no buying signal."
+  },
+  {
+   "id": "0030a80282",
+   "verdict": "ignore",
+   "why": "Technology, industry or general news without an effect on component buying or quoting in the next months."
+  },
+  {
+   "id": "fc93177431",
+   "verdict": "ignore",
+   "why": "Technology, industry or general news without an effect on component buying or quoting in the next months."
+  },
+  {
+   "id": "68c75e442f",
+   "verdict": "watch",
+   "why": "Strong topic for buyers, but one paywalled source. Act when a second source confirms longer MCU lead times."
+  },
+  {
+   "id": "43247e30b5",
+   "verdict": "ignore",
+   "why": "Technology, industry or general news without an effect on component buying or quoting in the next months."
+  },
+  {
+   "id": "010e469452",
+   "verdict": "watch",
+   "why": "Background for the 10 January rare earth item. Act if tariffs or export rules change again."
+  },
+  {
+   "id": "bd1620dbbb",
+   "verdict": "ignore",
+   "why": "Stock market or company results, no buying signal."
+  },
+  {
+   "id": "60288d6087",
+   "verdict": "ignore",
+   "why": "Technology, industry or general news without an effect on component buying or quoting in the next months."
+  },
+  {
+   "id": "695ff903f6",
+   "verdict": "ignore",
+   "why": "Technology, industry or general news without an effect on component buying or quoting in the next months."
+  },
+  {
+   "id": "be3f9aef76",
+   "verdict": "watch",
+   "why": "Memory reports contradict each other: shortage in some, surplus in others. Act when contract prices or lead times settle in one direction."
+  },
+  {
+   "id": "5fde777471",
+   "verdict": "ignore",
+   "why": "Technology, industry or general news without an effect on component buying or quoting in the next months."
+  },
+  {
+   "id": "589001c5b3",
+   "verdict": "ignore",
+   "why": "Technology, industry or general news without an effect on component buying or quoting in the next months."
+  },
+  {
+   "id": "01a84129f8",
+   "verdict": "ignore",
+   "why": "Technology, industry or general news without an effect on component buying or quoting in the next months."
+  },
+  {
+   "id": "349614f726",
+   "verdict": "ignore",
+   "why": "Technology, industry or general news without an effect on component buying or quoting in the next months."
+  },
+  {
+   "id": "fdbc431165",
+   "verdict": "act",
+   "why": "A dated risk that most readers will miss, because the headline news is that the truce was extended. Sensor, motor and magnet buyers have about two weeks.",
+   "action": "Send OEM accounts a short note: the truce moved to July, the rare earth date did not. Offer to check their BOMs for exposed parts. Recheck for a notice from Beijing on the day it goes out.",
+   "owner": "Product marketing writes, sales sends",
+   "buyer": "Head of procurement at industrial, automotive and medical OEMs",
+   "pipeline_effect": "Could reopen stalled Procurement Intelligence conversations with a dated reason to meet before 10 January. Worthless after that date, or if Beijing extends.",
+   "evidence_url": "https://www.digitimes.com/news/a20261224VL209/beijing-2025-equipment-2027.html",
+   "quote": "China's suspension of its broadest rare earth export controls still expires on January 10"
+  },
+  {
+   "id": "81772a89a6",
+   "verdict": "ignore",
+   "why": "Technology, industry or general news without an effect on component buying or quoting in the next months."
+  },
+  {
+   "id": "0a523aae14",
+   "verdict": "ignore",
+   "why": "Technology, industry or general news without an effect on component buying or quoting in the next months."
+  },
+  {
+   "id": "c6ea6fca3d",
+   "verdict": "ignore",
+   "why": "Technology, industry or general news without an effect on component buying or quoting in the next months."
+  },
+  {
+   "id": "a5c9952e77",
+   "verdict": "ignore",
+   "why": "Technology, industry or general news without an effect on component buying or quoting in the next months."
+  },
+  {
+   "id": "f576aa5288",
+   "verdict": "ignore",
+   "why": "Technology, industry or general news without an effect on component buying or quoting in the next months."
+  },
+  {
+   "id": "572509d816",
+   "verdict": "ignore",
+   "why": "Generic market-size report."
+  },
+  {
+   "id": "fd2d9c49e3",
+   "verdict": "ignore",
+   "why": "Generic market-size report."
+  },
+  {
+   "id": "876403a329",
+   "verdict": "watch",
+   "why": "Memory reports contradict each other: shortage in some, surplus in others. Act when contract prices or lead times settle in one direction."
+  },
+  {
+   "id": "d71a638980",
+   "verdict": "ignore",
+   "why": "Generic market-size report."
+  },
+  {
+   "id": "e725300de7",
+   "verdict": "ignore",
+   "why": "Technology, industry or general news without an effect on component buying or quoting in the next months."
+  },
+  {
+   "id": "f74a735c4c",
+   "verdict": "ignore",
+   "why": "Technology, industry or general news without an effect on component buying or quoting in the next months."
+  },
+  {
+   "id": "de7b5722b5",
+   "verdict": "watch",
+   "why": "Obsolescence outlook for 2027 fits the end-of-life story. Act if it names parts or gives numbers we can check at the source."
+  },
+  {
+   "id": "aaffdec1d2",
+   "verdict": "ignore",
+   "why": "Generic market-size report."
+  },
+  {
+   "id": "5641a0485d",
+   "verdict": "ignore",
+   "why": "Technology, industry or general news without an effect on component buying or quoting in the next months."
+  },
+  {
+   "id": "714ddab8a5",
+   "verdict": "ignore",
+   "why": "Z2Data search content without news."
+  },
+  {
+   "id": "ff801076d9",
+   "verdict": "ignore",
+   "why": "Generic market-size report."
+  },
+  {
+   "id": "0976f58262",
+   "verdict": "ignore",
+   "why": "Generic market-size report."
+  },
+  {
+   "id": "6cda5742e5",
+   "verdict": "ignore",
+   "why": "Generic market-size report."
+  },
+  {
+   "id": "d6540c5109",
+   "verdict": "ignore",
+   "why": "Technology, industry or general news without an effect on component buying or quoting in the next months."
+  },
+  {
+   "id": "cd09cc89a2",
+   "verdict": "ignore",
+   "why": "Technology, industry or general news without an effect on component buying or quoting in the next months."
+  },
+  {
+   "id": "1a8eee3df1",
+   "verdict": "watch",
+   "why": "Memory reports contradict each other: shortage in some, surplus in others. Act when contract prices or lead times settle in one direction."
+  },
+  {
+   "id": "2f4aea44fd",
+   "verdict": "watch",
+   "why": "Memory reports contradict each other: shortage in some, surplus in others. Act when contract prices or lead times settle in one direction."
+  },
+  {
+   "id": "d6d3e4e2a1",
+   "verdict": "ignore",
+   "why": "Technology, industry or general news without an effect on component buying or quoting in the next months."
+  },
+  {
+   "id": "f82c4b475f",
+   "verdict": "watch",
+   "why": "Memory reports contradict each other: shortage in some, surplus in others. Act when contract prices or lead times settle in one direction."
+  },
+  {
+   "id": "8b8c8bbd52",
+   "verdict": "ignore",
+   "why": "Stock market or company results, no buying signal."
+  },
+  {
+   "id": "335fcab4fb",
+   "verdict": "ignore",
+   "why": "Technology, industry or general news without an effect on component buying or quoting in the next months."
+  },
+  {
+   "id": "a631c01ed3",
+   "verdict": "watch",
+   "why": "The feed says 23 December, but the price rise took effect on 23 August. Old news with a new date. Act only if a new ST notice appears."
+  },
+  {
+   "id": "eb23c57dda",
+   "verdict": "watch",
+   "why": "Memory reports contradict each other: shortage in some, surplus in others. Act when contract prices or lead times settle in one direction."
+  },
+  {
+   "id": "628ed3c8bf",
+   "verdict": "ignore",
+   "why": "Generic market-size report."
+  },
+  {
+   "id": "dc2b2c817f",
+   "verdict": "ignore",
+   "why": "Generic market-size report."
+  },
+  {
+   "id": "0670abe8f9",
+   "verdict": "ignore",
+   "why": "Stock market or company results, no buying signal."
+  },
+  {
+   "id": "a475fcea68",
+   "verdict": "ignore",
+   "why": "Technology, industry or general news without an effect on component buying or quoting in the next months."
+  },
+  {
+   "id": "d31d4ea610",
+   "verdict": "ignore",
+   "why": "Stock market or company results, no buying signal."
+  },
+  {
+   "id": "bf429e294a",
+   "verdict": "ignore",
+   "why": "Technology, industry or general news without an effect on component buying or quoting in the next months."
+  },
+  {
+   "id": "7015faebea",
+   "verdict": "watch",
+   "why": "Memory reports contradict each other: shortage in some, surplus in others. Act when contract prices or lead times settle in one direction."
+  },
+  {
+   "id": "ddf046697d",
+   "verdict": "ignore",
+   "why": "Stock market or company results, no buying signal."
+  },
+  {
+   "id": "840d2e6a69",
+   "verdict": "ignore",
+   "why": "Stock market or company results, no buying signal."
+  },
+  {
+   "id": "8847c1b645",
+   "verdict": "ignore",
+   "why": "Stock market or company results, no buying signal."
+  },
+  {
+   "id": "7a0813cb00",
+   "verdict": "ignore",
+   "why": "Stock market or company results, no buying signal."
+  },
+  {
+   "id": "b80ca973b2",
+   "verdict": "ignore",
+   "why": "Stock market or company results, no buying signal."
+  },
+  {
+   "id": "aa168fc2cc",
+   "verdict": "ignore",
+   "why": "Stock market or company results, no buying signal."
+  },
+  {
+   "id": "91efb1ddfe",
+   "verdict": "watch",
+   "why": "EMS ownership change. New owners often review systems. Act if a tool review or new site is announced."
+  },
+  {
+   "id": "6fdfa7167b",
+   "verdict": "ignore",
+   "why": "Stock market or company results, no buying signal."
+  },
+  {
+   "id": "a5b0c7fedd",
+   "verdict": "ignore",
+   "why": "Stock market or company results, no buying signal."
+  },
+  {
+   "id": "207f087770",
+   "verdict": "ignore",
+   "why": "Stock market or company results, no buying signal."
+  },
+  {
+   "id": "99af400b8d",
+   "verdict": "ignore",
+   "why": "Technology, industry or general news without an effect on component buying or quoting in the next months."
+  },
+  {
+   "id": "93d7bef674",
+   "verdict": "watch",
+   "why": "EMS ownership change. New owners often review systems. Act if a tool review or new site is announced."
+  },
+  {
+   "id": "b0a292ee80",
+   "verdict": "act",
+   "why": "A named EMS provider is taking on more work for a medical device maker, including rapid prototyping. More prototypes mean more quotes under time pressure.",
+   "action": "Check in the CRM whether Scanfil is a customer or an open account. If it is open, reach out about prototype quoting in Malmö. If it is a customer, ask about a medical case study.",
+   "owner": "Account executive for the Nordics",
+   "buyer": "Head of quoting or site manager at Scanfil",
+   "pipeline_effect": "Could open one named EMS account, or a route to the medical proof that is missing from the case studies.",
+   "evidence_url": "https://www.scanfil.com/newsroom/press_release/scanfil-establishes-strategic-partnership-with-dragers-medical-and-safety-divisions",
+   "quote": "providing rapid prototyping and support for special projects from Malmö, Sweden"
+  },
+  {
+   "id": "77c1e27c72",
+   "verdict": "ignore",
+   "why": "Stock market or company results, no buying signal."
+  },
+  {
+   "id": "02bf84bd49",
+   "verdict": "ignore",
+   "why": "Stock market or company results, no buying signal."
+  },
+  {
+   "id": "de6042d9ef",
+   "verdict": "ignore",
+   "why": "Technology, industry or general news without an effect on component buying or quoting in the next months."
+  },
+  {
+   "id": "6fc0c59efd",
+   "verdict": "ignore",
+   "why": "Stock market or company results, no buying signal."
+  },
+  {
+   "id": "6c08a42c04",
+   "verdict": "ignore",
+   "why": "Generic market-size report."
+  },
+  {
+   "id": "fcc63d7111",
+   "verdict": "ignore",
+   "why": "Stock market or company results, no buying signal."
+  },
+  {
+   "id": "de9a9b3345",
+   "verdict": "ignore",
+   "why": "Generic market-size report."
+  },
+  {
+   "id": "1e041144d4",
+   "verdict": "ignore",
+   "why": "Technology, industry or general news without an effect on component buying or quoting in the next months."
+  },
+  {
+   "id": "2119c45659",
+   "verdict": "ignore",
+   "why": "Technology, industry or general news without an effect on component buying or quoting in the next months."
+  },
+  {
+   "id": "4350dbd301",
+   "verdict": "ignore",
+   "why": "Stock market or company results, no buying signal."
+  },
+  {
+   "id": "03448793e8",
+   "verdict": "watch",
+   "why": "Renesas moves into product lifecycle software. Act if Aras gets part data or sourcing features that overlap with Luminovo."
+  },
+  {
+   "id": "c590885274",
+   "verdict": "ignore",
+   "why": "Generic market-size report."
+  },
+  {
+   "id": "35f880d32d",
+   "verdict": "ignore",
+   "why": "Technology, industry or general news without an effect on component buying or quoting in the next months."
+  },
+  {
+   "id": "75c231ad12",
+   "verdict": "ignore",
+   "why": "Technology, industry or general news without an effect on component buying or quoting in the next months."
+  },
+  {
+   "id": "1ae3bf1ebb",
+   "verdict": "ignore",
+   "why": "Generic market-size report."
+  },
+  {
+   "id": "be37761f90",
+   "verdict": "ignore",
+   "why": "Generic market-size report."
+  },
+  {
+   "id": "6c180fcf48",
+   "verdict": "ignore",
+   "why": "Generic market-size report."
+  },
+  {
+   "id": "06ab3369e7",
+   "verdict": "watch",
+   "why": "Competitor workflow demo with five other vendors. Act if it turns into a shipped integration."
+  },
+  {
+   "id": "4d6f761362",
+   "verdict": "act",
+   "why": "CalcuQuote is adding a European distributor and says openly that it wants European EMS providers, Luminovo's home market. The announcement is from November, but this is the radar's first run and reps need the answer.",
+   "action": "Put it on the battlecard. Check which European distributors Luminovo connects to and give reps one factual sentence.",
+   "owner": "Product marketing",
+   "buyer": "EMS quoting and operations leads in Europe",
+   "pipeline_effect": "Could protect open Quoting Intelligence deals in Europe where CalcuQuote is also on the shortlist. It creates no new leads by itself.",
+   "evidence_url": "https://www.elisaindustriq.com/resources/news/calcuquote-strengthens-support-for-european-ems-manufacturers-through-ecomal-integration",
+   "quote": "strengthens its support for electronics manufacturing services (EMS) providers across Europe"
+  },
+  {
+   "id": "3650b24ad4",
+   "verdict": "watch",
+   "why": "Z2Data content aimed at the same OEM buyers. Shows which topics they bet on. Act if they announce a product, price or customer."
+  },
+  {
+   "id": "2803b08bb6",
+   "verdict": "ignore",
+   "why": "Z2Data search content without news."
+  },
+  {
+   "id": "0f687917be",
+   "verdict": "watch",
+   "why": "Z2Data content aimed at the same OEM buyers. Shows which topics they bet on. Act if they announce a product, price or customer."
+  },
+  {
+   "id": "046df9850b",
+   "verdict": "watch",
+   "why": "Z2Data content aimed at the same OEM buyers. Shows which topics they bet on. Act if they announce a product, price or customer."
+  },
+  {
+   "id": "9e6d5243f1",
+   "verdict": "watch",
+   "why": "Z2Data content aimed at the same OEM buyers. Shows which topics they bet on. Act if they announce a product, price or customer."
+  },
+  {
+   "id": "7081529d62",
+   "verdict": "watch",
+   "why": "Z2Data content aimed at the same OEM buyers. Shows which topics they bet on. Act if they announce a product, price or customer."
+  },
+  {
+   "id": "5e16bae41b",
+   "verdict": "ignore",
+   "why": "Z2Data search content without news."
+  },
+  {
+   "id": "52f37758f9",
+   "verdict": "ignore",
+   "why": "Z2Data search content without news."
+  },
+  {
+   "id": "81556d3910",
+   "verdict": "ignore",
+   "why": "Z2Data search content without news."
+  }
+ ]
+}
