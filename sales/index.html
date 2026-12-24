@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Story finder for sales calls</title>
+<style>
+:root{--ink:#1e0500;--muted:#62504d;--bg:#ece4e0;--paper:#fcfbfa;--line:#d4cbc7;--violet:#a684f8;--violet-soft:#e6dcfd;--lime:#f3ff7a;
+--display:"Rinter","ABC Social","Helvetica Neue",Helvetica,Arial,sans-serif;--body:"ABC Social","Helvetica Neue",Helvetica,Arial,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.4 var(--body)}
+h1,h2{font-family:var(--display);font-weight:400;margin:0;text-wrap:balance}
+h1{font-size:clamp(30px,4.2vw,46px);line-height:1.08}
+h2{font-size:24px;line-height:28px}
+a{color:inherit;text-underline-offset:3px}
+.wrap{max-width:1160px;margin:0 auto;padding:40px 24px 80px;display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:48px;align-items:start}
+form{position:sticky;top:32px;display:grid;gap:18px}
+form>p{margin:0;color:var(--muted)}
+label{display:grid;gap:6px;font-weight:500;font-size:14px}
+select,input,textarea{font:400 16px/1.4 var(--body);color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:11px 12px;width:100%}
+textarea{min-height:112px;resize:vertical}
+button{font:500 14px/16px var(--body);border-radius:6px;border:1px solid var(--line);background:transparent;color:var(--ink);padding:11px 12px;cursor:pointer}
+button:hover{background:rgba(30,5,0,.05)}
+button.main{background:var(--lime);border-color:var(--lime);font-size:16px;line-height:20px;padding:13px 16px}
+button.main:hover{background:#e9f75f}
+:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.deals{display:flex;gap:8px;flex-wrap:wrap}
+.deals button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.out{display:grid;gap:16px;min-width:0}
+.card{background:var(--paper);border-radius:10px;padding:24px}
+.first{background:var(--ink);color:var(--paper);border-radius:10px 72px 10px 10px;padding:28px 72px 28px 28px}
+.first ol{margin:18px 0 0;padding:0;list-style:none;display:grid;gap:16px;font:400 21px/1.4 var(--display)}
+.state{display:inline-block;font-weight:500;font-size:14px;border-radius:4px;padding:5px 9px;margin-bottom:16px;background:var(--lime);color:var(--ink)}
+.state.person,.state.stop{background:var(--violet);color:var(--ink)}
+.src{font:400 14px/1.4 var(--body);display:block;margin-top:5px;color:var(--muted)}
+.first .src{color:#cdbfba}
+.card p{margin:10px 0 0;max-width:66ch}
+.note{border-left:0;background:var(--violet-soft);border-radius:8px;padding:12px 14px;margin-top:14px;font-size:15px}
+.card ul{margin:12px 0 0;padding-left:20px;display:grid;gap:8px;max-width:66ch}
+.mailhead{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
+.mailhead div{display:flex;gap:8px}
+.mailhead button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.mail p{white-space:pre-line}
+.small{color:var(--muted);font-size:14px}
+@media(max-width:820px){.wrap{grid-template-columns:minmax(0,1fr);gap:32px;padding:24px 16px 56px}form{position:static}.first{padding:22px 40px 24px 20px;border-top-right-radius:48px}.first ol{font-size:19px}.card{padding:20px}select,input,textarea{font-size:16px}}
+</style>
+</head>
+<body>
+<main class="wrap">
+ <form id="f">
+  <h1>Find the story that fits the call</h1>
+  <p>It only uses facts from Luminovo's public case studies, and tells you when they aren't enough.</p>
+  <div class="deals" role="group" aria-label="Test deals"></div>
+  <label>Industry<select id="industry"></select></label>
+  <label>Region<select id="region"><option value="">Not sure</option><option value="DACH">Germany, Austria, Switzerland</option><option value="EU">Rest of the EU</option><option value="UK">United Kingdom</option><option value="US">United States</option></select></label>
+  <label>Contact<input id="contact" placeholder="Head of purchasing" autocomplete="off"></label>
+  <label>What they said<textarea id="objection" required placeholder="In English or German, in their words"></textarea></label>
+  <button class="main">Find the story</button>
+ </form>
+ <section class="out" id="out" aria-live="polite"></section>
+</main>
+<script src="data.js"></script>
+<script src="engine.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+const el = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
+Object.entries(DATA.industries).forEach(([k, v]) => $("industry").add(new Option(v[0], k)));
+const deals = document.querySelector(".deals");
+Object.entries(DATA.deals).forEach(([k, d]) => {
+  const b = el("button", "", "Deal " + k); b.type = "button"; b.title = d.about; b.setAttribute("aria-pressed", "false");
+  b.onclick = () => { ["industry", "region", "contact", "objection"].forEach(x => $(x).value = d[x]); show(); b.setAttribute("aria-pressed", "true"); };
+  deals.append(b);
+});
+const source = f => { const s = el("span", "src"); const a = el("a", "", f.name + " case study"); a.href = f.url; a.target = "_blank"; a.rel = "noopener"; s.append("Source: ", a, ": “" + f.q + "”"); return s; };
+const card = title => { const c = el("section", "card"); c.append(el("h2", "", title)); return c; };
+let lang = "en";
+
+function show() {
+  deals.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", "false"));
+  const input = { industry: $("industry").value, region: $("region").value, contact: $("contact").value, objection: $("objection").value.trim() };
+  const out = $("out"); out.textContent = "";
+  if (!input.objection) return;
+  const r = answer(input);
+
+  const call = el("section", "first");
+  call.append(el("span", "state " + r.status, r.headline), el("h2", "", "Say this on the call"));
+  const ol = el("ol");
+  r.call.forEach(([t, f]) => { const li = el("li", "", t); if (f) li.append(source(f)); ol.append(li); });
+  call.append(ol); out.append(call);
+
+  if (r.story) {
+    const c = card("Best story: " + r.story.name);
+    c.append(el("p", "", "Picked because of: " + r.story.why.join(", ") + "."));
+    if (r.story.careful) c.append(el("p", "note", "Careful: " + r.story.careful));
+    out.append(c);
+  }
+  if (r.reply.length) {
+    const c = card(r.story ? "If they push back" : "Until then");
+    r.reply.forEach(([t, f]) => { const p = el("p", "", t); if (f) p.append(source(f)); c.append(p); if (f && f.careful) c.append(el("p", "note", "Careful: " + f.careful)); });
+    out.append(c);
+  }
+  const p = card("Where a person steps in"), ul = el("ul");
+  r.person.forEach(t => ul.append(el("li", "", t)));
+  p.append(ul, el("p", "small", "Understood as: " + (r.hits.map(h => h.label.toLowerCase()).join(", ") || "nothing it knows") + ". Contact: " + (r.role ? r.role.label.toLowerCase() : "not recognized") + "."));
+  out.append(p);
+
+  if (r.mail) {
+    const m = card(""), h = m.firstChild, head = el("div", "mailhead"), g = el("div"), body = el("div", "mail");
+    h.textContent = r.status === "person" ? "Follow-up email, on hold" : "Follow-up email";
+    const draw = () => {
+      body.textContent = ""; body.lang = lang;
+      const mail = r.mail[lang];
+      body.append(el("p", "small", (lang === "de" ? "Betreff: " : "Subject: ") + mail.subject));
+      mail.lines.forEach(([t, f]) => { const x = el("p", "", t); if (f) { const a = el("a", "", lang === "de" ? "Quelle" : "Source"); a.href = f.url; a.target = "_blank"; a.rel = "noopener"; x.append(" (", a, ")"); } body.append(x); });
+      g.querySelectorAll("[data-l]").forEach(b => b.setAttribute("aria-pressed", b.dataset.l === lang));
+    };
+    [["en", "English"], ["de", "German"]].forEach(([k, n]) => { const b = el("button", "", n); b.dataset.l = k; b.onclick = () => { lang = k; draw(); }; g.append(b); });
+    const cp = el("button", "", "Copy");
+    cp.onclick = async () => {
+      const mail = r.mail[lang], txt = mail.subject + "\n\n" + mail.lines.map(([t, f]) => f ? t + "\n" + f.url : t).join("\n\n");
+      try { await navigator.clipboard.writeText(txt); cp.textContent = "Copied"; } catch { cp.textContent = "Copy failed, select the text"; }
+      setTimeout(() => cp.textContent = "Copy", 2000);
+    };
+    g.append(cp); head.append(h, g); m.append(head, body); draw(); out.append(m);
+  }
+}
+$("f").onsubmit = e => { e.preventDefault(); show(); };
+deals.firstChild.click();
+</script>
+</body>
+</html>

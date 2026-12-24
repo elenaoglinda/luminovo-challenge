@@ -1,6 +1,6 @@
 # Luminovo product marketing challenge
 
-Work in progress. So far: the market radar.
+Work in progress. So far: the market radar and the sales tool.
 
 ## Run the radar
 
@@ -25,7 +25,19 @@ Without Claude Code: run `python3 radar/radar.py collect`, write `decisions.json
 
 Run folders are named by UTC start time and are never edited after the day they were made.
 
+## Use the sales tool
+
+Open `sales/index.html` in a browser. It works offline and needs no install. Enter the industry, the contact and what the buyer said, in English or German.
+
+- `sales/data.js` holds every fact and its exact quote. The tool cannot say anything about a customer that is not in this file.
+- `python3 sales/check.py` opens every source page and confirms that the quotes are still there.
+- If the tool does not know an objection, it says so. Then type `/deal` in Claude Code with the industry, contact and objection.
+- The three test deals and where a person steps in: `sales/DEALS.md`.
+
 ## Known limits
+
+- The sales tool recognizes objections by their wording. An unusual phrase can be missed or misread, so it always shows how it understood the buyer.
+- It uses 17 of the 32 case study pages. The others mostly repeat the same proof about faster quotes.
 
 - The first run treats existing competitor blog posts as a baseline, not as news.
 - Busy feeds are capped. The log shows how many items were cut.
