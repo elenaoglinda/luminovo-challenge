@@ -1,0 +1,79 @@
+# Messaging audit
+
+Checked on 24 December 2026: luminovo.com against LinkedIn, trade press, a trade fair entry, a podcast and user reviews. All findings with quotes: [EVIDENCE.md](EVIDENCE.md).
+
+**Keep:** the shared story of two products on one platform, the pages written for one role, and the clear limits on what the AI does alone.
+
+## The three problems to fix first
+
+No public page shows how many leads these cost. We chose problems that sit on product and demo pages, where a buyer decides whether to talk to sales.
+
+### 1. The demo page tells buyers it can take a year
+- "While integrating a new ERP system can take up to a year" ([demo page](https://luminovo.com/demo))
+- "it only took 10 days to set up the desired supplier" ([Trilogy-Net](https://luminovo.com/customers/case-studies/trilogy-net))
+- "How Trilogy-Net went live in four weeks with Luminovo" ([same page, headline](https://luminovo.com/customers/case-studies/trilogy-net))
+
+**Who it puts off:** the operations lead at an EMS provider who fears losing months. The year is about an ERP project, but it stands under "How soon will we see results?". And the story that should calm them gives two different numbers.
+
+**Fix:** answer the question that was asked, and pick one number for Trilogy-Net.
+
+> **How soon will we see results?** Customers report first benefits after four weeks. Trilogy-Net connected its suppliers and trained its users in 10 days. Connecting your ERP is a separate step, by CSV file or API. We'll give you a date for it before you sign.
+
+The last sentence is a promise. Customer success has to agree to it first.
+
+### 2. Every page names a different quote time
+- "Quote ready · 38 sec" ([homepage illustration](https://luminovo.com/))
+- "Quote ready in 14 min" ([quoting page illustration](https://luminovo.com/platform/quoting-intelligence))
+- "Quote ready in customer portal Shared 2.4 h" ([same page, further down](https://luminovo.com/platform/quoting-intelligence))
+- "The Luminovo portion of it is 20 minutes." ([Omega EMS](https://luminovo.com/customers/case-studies/omega-ems))
+- "Quote lead time dropped from 3 to 4 weeks to 2 to 3 days." ([Ihlemann](https://luminovo.com/customers/case-studies/ihlemann))
+
+**Who it puts off:** the estimator, who knows how long a quote takes. The numbers can all be true, because they measure different steps. But no page says so, and the fastest ones come from illustrations. A reader who sees 38 seconds first has a reason to doubt the 20 minutes that a customer confirmed.
+
+**Fix:** one rule for every page. A time always names the step and the customer, and illustrations carry no times.
+
+> **Costing the material:** about 20 minutes, was several hours (Omega EMS).
+> **Answering the customer:** 2 to 3 days, was weeks (Ihlemann).
+
+### 3. The proof for manufacturers is hidden behind arrows
+- "The electronics procurement software for original equipment manufacturers (OEMs)" ([Procurement Intelligence](https://luminovo.com/platform/procurement-intelligence))
+- "Once you get the configuration done, the BOM import, the scrubbing, the scrap calculation, the auto-sourcing" Internal Sales at an EMS provider, first voice on [the same page](https://luminovo.com/platform/procurement-intelligence)
+
+**Who it puts off:** the head of procurement at a manufacturer. The first customer they meet quotes for a living. Voices from their own side of the table start on slide 2. This buyer needs the proof most: a founder said in 2025 that about 80% of customers were contract manufacturers.
+- "Around 80 % of those are contract manufacturers" ([Altium podcast](https://resources.altium.com/p/ai-powered-pcb-supply-chain-management-luminovos-timon-ruban))
+
+**Fix:** the section below.
+
+## The rewritten section
+
+It replaces "Trusted by 400+ electronics teams worldwide" on the Procurement Intelligence page. Open [section.html](section.html) to see it.
+
+> ## How manufacturers buy electronics with Luminovo
+> Three procurement teams on what changed.
+>
+> **Close to 60 distributors, down from 95**
+> "We use the SRM to measure the efficiency of our strategy. We started with 95 different distributors. Now we are close to 60."
+> Head of Procurement, Zodiac Pool Care Europe (Fluidra). Pool equipment.
+>
+> **No longer surprised by end-of-life parts**
+> "Since we started using SiliconExpert through Luminovo, I feel much more confident. We are no longer caught out by component obsolescence and can react in time."
+> Head of Procurement, IDS. Industrial cameras.
+>
+> **Negotiating with hard data**
+> "We no longer leave the decision to the supplier; we dictate the variants and negotiate based on hard data."
+> Project Procurement, Leuze. Industrial sensors.
+>
+> [See it on your own BOM] [Read all case studies]
+
+Sources:
+- "We use the SRM to measure the efficiency of our strategy. We started with 95 different distributors. Now we are close to 60." ([Fluidra](https://luminovo.com/customers/case-studies/fluidra))
+- "Since we started using SiliconExpert through Luminovo, I feel much more confident. We are no longer caught out by component obsolescence and can react in time." ([IDS](https://luminovo.com/customers/case-studies/ids-imaging-developments-systems))
+- "We no longer leave the decision to the supplier; we dictate the variants and negotiate based on hard data." ([Leuze](https://luminovo.com/customers/case-studies/leuze))
+
+**Before it goes live:** a content owner checks that the three customers are fine with their quotes on a product page. Names and photos come from the case studies; we left them out here to keep personal data out of the repo.
+
+**How to tell if it works:** compare demo requests from manufacturers on this page for 30 days before and after, and count clicks on the three stories.
+
+## Close, but not in the top three
+
+Leuze's 17% is a saving an analysis found. The homepage says "identified", which is right. The cost engineering page says "lower production cost", which goes too far. That takes a change of a few words, not a new message.

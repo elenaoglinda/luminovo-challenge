@@ -1,6 +1,6 @@
 # Luminovo product marketing challenge
 
-Work in progress. So far: the market radar, the sales tool and the evidence for the messaging audit.
+Work in progress. So far: the market radar, the sales tool and the messaging audit.
 
 ## Run the radar
 
@@ -34,7 +34,9 @@ Open `sales/index.html` in a browser. It works offline and needs no install. Ent
 - If the tool does not know an objection, it says so. Then type `/deal` in Claude Code with the industry, contact and objection.
 - The three test deals and where a person steps in: `sales/DEALS.md`.
 
-## Check the messaging evidence
+## Read the messaging audit
+
+Start with `messaging/AUDIT.md`. Open `messaging/section.html` in a browser to see the rewritten website section.
 
 `messaging/EVIDENCE.md` lists what works, what doesn't and where pages contradict each other, each with a quote and a link. `python3 messaging/check.py` confirms that the quotes are still on the pages.
 

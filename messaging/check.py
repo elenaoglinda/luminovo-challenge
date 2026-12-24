@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Open every page linked in EVIDENCE.md and confirm that the quote in front of it is really there."""
+"""Open every page linked in EVIDENCE.md and and AUDIT.md and confirm that the quote in front of it is really there."""
 import concurrent.futures, re, sys
 from pathlib import Path
 sys.dont_write_bytecode = True
@@ -7,7 +7,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "radar"))
 from radar import get, norm, text
 
 pages, n = {}, 0
-for line in (Path(__file__).parent / "EVIDENCE.md").read_text().splitlines():
+here = Path(__file__).parent
+for line in ((here / "EVIDENCE.md").read_text() + "\n" + (here / "AUDIT.md").read_text()).splitlines():
     urls = re.findall(r"\]\((https?://\S+?)\)", line)
     if line.startswith('- "') and urls:
         quote = re.match(r'- "((?:[^"\\]|\\.)*)"', line)[1].replace('\\"', '"')

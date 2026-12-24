@@ -20,16 +20,19 @@ The effect on leads is our reading. Public pages don't show conversion data.
 
 ## Candidates for the three problems
 
-### 1. Manufacturers read proof from contract manufacturers
+### 1. The proof for manufacturers is hidden behind arrows
 Buyer: head of procurement at an OEM.
 
-The Procurement Intelligence page shows five customer voices. Four come from companies that build electronics for others, three of them in sales or business development. The medical and industrial automation pages show the same five. None of the five is a medical device maker.
+The customer section on the Procurement Intelligence page is a slider with seven slides. It opens on an internal sales person at a contract manufacturer, and four of the five companies on that first slide build electronics for others. Alps Alpine and Swoboda come on slide 2, IDS and Fluidra on slide 3. The medical devices page has the same slider in the same order.
+
+*Corrected on 24 December: our first version said the page had only five voices. The script saw only the first slide. Clicking through the live page showed the rest.*
+
 - "The electronics procurement software for original equipment manufacturers (OEMs)" ([procurement product page](https://luminovo.com/platform/procurement-intelligence))
 - "Luminovo has cut out hours and hours of work from my team so they can focus on other things." VP Sales, Omega EMS ([same page](https://luminovo.com/platform/procurement-intelligence))
-- "Luminovo has cut out hours and hours of work from my team so they can focus on other things." The same voice again ([medical devices page](https://luminovo.com/solutions/medical-devices))
+- "Luminovo has cut out hours and hours of work from my team so they can focus on other things." The same voice, same place ([medical devices page](https://luminovo.com/solutions/medical-devices))
 - "Around 80 % of those are contract manufacturers because that's where we started." A founder, 2025 ([Altium podcast](https://resources.altium.com/p/ai-powered-pcb-supply-chain-management-luminovos-timon-ruban))
 
-The better proof already exists, one click away:
+The role page for the same buyer already does it right:
 - "By communicating the performance, the KPIs automatically improve." Head of Procurement, Fluidra ([procurement role page](https://luminovo.com/solutions/procurement))
 
 ### 2. Savings that were found are sold as savings that were made
@@ -57,11 +60,11 @@ Buyer: operations lead at an EMS provider, as in test deal A.
 
 The year seems to refer to an ERP project, not to Luminovo. A reader in a hurry won't see the difference.
 
-### 4. A quote takes 38 seconds, 14 minutes, 20 minutes or three days
+### 4. A quote takes 38 seconds, 14 minutes, 2.4 hours or three days
 Buyer: EMS estimator, who knows how long a quote takes.
 
 - "Quote ready · 38 sec" for 412 lines, product illustration ([homepage](https://luminovo.com/))
-- "Quote ready in 14 min" product illustration ([quoting page](https://luminovo.com/platform/quoting-intelligence))
+- "Quote ready in 14 min" and, further down, "Quote ready in customer portal Shared 2.4 h", product illustrations ([quoting page](https://luminovo.com/platform/quoting-intelligence))
 - "The Luminovo portion of it is 20 minutes." ([Omega EMS case study](https://luminovo.com/customers/case-studies/omega-ems))
 - "Quote lead time dropped from 3 to 4 weeks to 2 to 3 days." ([Ihlemann case study](https://luminovo.com/customers/case-studies/ihlemann))
 
@@ -74,7 +77,7 @@ Buyer: anyone comparing vendors.
 - "Luminovo is the only software on the market that can determine PCB specifications and query prices in real time." ([partner page](https://luminovo.com/platform/partners))
 - "No \"production\" module to complete all the process from quote to delivery on one place" ([user review](https://www.softwareadvice.com/product/521291-Luminovo/reviews/))
 
-The "4.8 on Capterra" in the homepage hero has thin support. Software Advice, a sister site, shows 4.8 from nine reviews. All nine are from December 2024 and all were invited with a small reward. Capterra itself blocks our script, so we did not count there.
+The "4.8 on Capterra" in the homepage hero has thin support. Software Advice, a sister site, shows 4.8 from nine reviews. All nine are from December 2024 and all were invited with a small reward. Capterra shows the same, 4.8 from nine reviews, checked by hand on 24 December because it blocks our script.
 - "This reviewer was invited by the software vendor to submit an honest review and offered a nominal incentive as a thank you." ([Software Advice](https://www.softwareadvice.com/product/521291-Luminovo/reviews/))
 
 ### 6. "Live from 180+" includes partners that answer by hand
