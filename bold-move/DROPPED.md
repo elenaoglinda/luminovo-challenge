@@ -50,3 +50,12 @@ The gap between distributors was larger than the gap between quantities. Prices 
 | [Murata GRM155R71C104KA88D](https://octopart.com/part/murata/GRM155R71C104KA88D) | Rutronik €0.0016 | Farnell €0.0066 | 4.1 times |
 
 Limits: two chips only, one day, list prices. Smaller and non-authorised sellers are left out. Buyers with contracts may already pay less.
+
+## 5. The Second Seat
+An AI negotiator that helps a buyer during a real supplier meeting.
+
+Tested on 24 December 2026. Dropped because a rival already sells it. Lytica announced Neo, an AI negotiation agent for electronic components, on 30 April 2026. [EP&T](https://www.ept.ca/ai-negotiation-agent-gives-electronics-procurement-teams-an-advantage/) reports that it works as "a real-time co-pilot" and uses real buyer transaction data. A version built on public list prices would be weaker.
+
+Luminovo also has its own free agent, [ElectronicsGPT](https://luminovo.com/about/press/luminovo-introduces-electronicsgpt), for parts, alternatives and background monitoring. Any new idea that is only an AI helper has to beat both.
+
+The planned tests on real supplier arguments and on timing were not run, because novelty already failed.
