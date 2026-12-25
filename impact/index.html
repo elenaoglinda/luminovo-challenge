@@ -237,7 +237,7 @@ function decision(all) {
   const s = $("stop"); s.textContent = "";
   const line = (b, t) => { const p = el("p"); p.append(el("b", "", b + " "), t); s.append(p); };
   s.append(el("h3", "", "What would make us stop"));
-  const after = { desk: "a round of the Crisis Desk", radar: "following up radar items", study: "the missing case study: a medical device maker that confirms its savings" }[second];
+  const after = { desk: "a round of the Crisis Desk", radar: "following up radar items", study: "the missing case study: a manufacturer whose finance team confirms its savings" }[second];
   if (d.best === "desk") {
     line("Day 30:", "fewer than " + d.gate + " of the " + whole(vals.known[0], vals.known[1]) + " companies we know bring a parts list. Then the " + whole(vals.cold[0], vals.cold[1]) + " letters are not posted.");
     line("Day 90:", (Number.isFinite(d.lists) ? "fewer than " + d.lists + " parts lists in total, or " : "") + "no sales opportunity. Then the €5,000 pays for " + after + ".");
@@ -245,7 +245,7 @@ function decision(all) {
   } else if (d.best === "radar") {
     line("Day 90:", "fewer than " + d.talks + " companies agree to talk for the €5,000. Then the money pays for " + after + ".");
   } else {
-    line("Day 30:", "no medical device maker agrees to share its numbers. Then the money pays for " + after + ".");
+    line("Day 30:", "no manufacturer agrees to share its numbers. Then the money pays for " + after + ".");
     line("Day 90:", "it helped to win fewer than " + (d.wins === 1 ? "one extra deal" : d.wins + " extra deals") + ".");
   }
   s.append(el("p", "", "The clearer pages and the sales tool come first anyway. They cost " + Math.round(vals.fix[0]) + " and " + Math.round(vals.upkeep[0]) + " hours of our own work, not €5,000."));

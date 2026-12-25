@@ -1,0 +1,65 @@
+# Decisions
+
+Draft of 25 December 2026, after two of the five radar runs.
+
+**The idea behind all four parts:** find a reason to talk, bring proof, ask for a parts list, follow it to a deal. The radar finds the reason. The sales tool and the battlecard bring the proof. The Crisis Desk asks for the list. The [impact model](impact/index.html) shows what each part could earn, and what would make us stop.
+
+## What to fix first in the messaging
+
+**The demo page.** The question "How soon will we see results?" is answered with "up to a year". The year is about ERP projects, but it stands where people decide whether to book. The fix is a few lines of text, and it helps every visitor who already wants to talk.
+
+Then one rule for quote times, then the hidden customer stories for manufacturers. Quotes and new texts: [AUDIT.md](messaging/AUDIT.md).
+
+The agent also wanted "savings found are sold as savings made" in the top three. I took it out. The homepage says "identified", which is correct. Where other pages go further, a few words fix it.
+
+## The bold move
+
+I turned down five ideas before this one ([DROPPED.md](bold-move/DROPPED.md)). Some could not control who receives them. Others did not reach the buyer, or already existed. The Crisis Desk starts from a problem that a customer, Swoboda, describes: its own customers ask if it is affected by a crisis.
+
+- **Ceramic capacitors, not Nexperia.** Luminovo already has a free Nexperia search, and those parts were easy to buy.
+- **The letter stays the manufacturer's letter.** Our first reviewer wanted a sales letter. The buyer could not send that to a customer. So Luminovo's offer got its own page.
+
+## What I cut
+
+| Cut | Why |
+|---|---|
+| Interview guide for contract manufacturers | They have most of the 32 public stories already. The [questions for the missing story](sales/MISSING-STORY.md) are there. |
+| 15 of the 32 case studies in the sales tool | They mostly repeat the proof about faster quotes. |
+| SiliconExpert as second competitor | Its site blocks automated reading. We did not work around that and used Z2Data. |
+| A second stock source | Five others refused or did not answer automated lookups. In real use, Luminovo's own data replaces it. |
+| Live connections to HubSpot, Slack or n8n | The brief allows public information only. |
+
+## Where the system fails
+
+- **It misses news.** Run 1 missed the EU chemicals agency's final opinions on restricting PFAS. The search matched the everyday word "reach". The error stays in the log.
+- **It takes a page at its word.** One stock index showed 114,912 pieces of a capacitor that had 110. The desk now trusts only the live page.
+- **It sees less than a person.** The script read one of seven slides on the procurement page, and the agent wrote that five voices were all there is. Clicking through the page showed the mistake.
+- **Its answers age overnight.** The same capacitor went from 110 to 1,005 pieces in a day. A letter is true for its date only.
+- **Checked is not the same as true.** The checks confirm that a quote is still on its page. They cannot tell if the claim is right.
+- **The euros are soft.** Only Luminovo knows its deal size, open deals and demo page visits. Nobody has tested the Crisis Desk with a buyer.
+
+## What I would never leave to an agent
+
+1. **Anything that leaves the company.** Every letter needs a person's name. Any later change turns it back into a draft.
+2. **Approving a replacement part.** An engineer does that. A wrong one can stop a product.
+3. **Promises.** Start dates belong to customer success. Audits, security and contracts belong to the people who answer for them.
+4. **The words "saved" and "passed".** The customer has to confirm them.
+5. **Judging its own ideas.** The agent called a childish online game its strongest idea for the bold move. It would have reached estimators, not buyers.
+6. **What people said.** Reviews and customer quotes come from people, or the field stays empty.
+
+## Where it plugs into your stack
+
+Nothing is connected yet. I would do it in this order:
+
+| Tool | What it does here |
+|---|---|
+| GitLab | Holds this repo. A daily job collects the news. The five checks run before any text goes live. |
+| Claude | Decides act, watch or ignore, and writes down why. The commands `/radar`, `/deal` and `/desk` exist today. |
+| Slack, through n8n | Each "act" goes to its owner, who says yes or no. Every no is saved, so we learn where the radar is wrong. |
+| HubSpot | The case number links invitation, letter and deal. Real deal numbers replace the guesses in the model. |
+| Notion | Battlecard and stories for sales, each with the date of its last check. |
+| Vercel | The Crisis Desk and the impact model, behind a login. |
+| Ahrefs | Shows if the changed pages are found. Demo page visits come from the website's own statistics. |
+| Figma | Templates for the letter and the invitation. |
+
+**First 30 days:** fix the demo page, run the radar daily, and invite the 60 companies that already know Luminovo to the Crisis Desk. If fewer than three bring a parts list by day 30, stop.

@@ -13,3 +13,7 @@ Run on 24 December 2026. Click Deal A, B or C in `sales/index.html` for the full
 - **Deal A:** Customer success confirms the start plan before anyone names a date. The Trilogy-Net page says both "four weeks" and "10 days", so the rep says "weeks, not months". The two estimators belong in the demo.
 - **Deal B:** Ask which risk tool they have. A connection is publicly proven for SiliconExpert only. Leuze's 17% is a saving the analysis found on one project, not money already saved.
 - **Deal C:** Nobody sends the email yet. No public story shows a medical device maker, and none reports a passed audit. The rep says so and looks for a reference customer first.
+
+## The one story that is missing
+
+A manufacturer whose finance team confirms, after one year, how much was really saved. Why this one, and how to get it: [MISSING-STORY.md](MISSING-STORY.md).

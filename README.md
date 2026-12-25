@@ -1,8 +1,23 @@
 # Luminovo product marketing challenge
 
-Work in progress. So far: the market radar, the sales tool, the messaging audit, the battlecard, the Crisis Desk (the bold move) with its launch plan, and the impact model that connects them.
+Four parts that work as one system: the radar finds a reason to talk, the sales tool and the battlecard bring proof, the Crisis Desk asks for a parts list, and the impact model shows what it could earn.
 
-**Start here:** open `impact/index.html` in a browser. It shows what each part could bring in, and why the next €5,000 goes where it goes.
+Still open: three radar runs, the second review and the video. What was decided and why: [DECISIONS.md](DECISIONS.md), two pages.
+
+## Running in 10 minutes
+
+You need a browser, internet and Python 3.9 or newer. There is nothing to install and there are no API keys. The three commands that start with `/` also need Claude Code.
+
+Open a terminal in this folder and go through the list. Each step has something new to try.
+
+| Step | Do this | Then try your own input |
+|---|---|---|
+| 1. Impact model | Open `impact/index.html` in a browser | Change "First-year value of one customer" and watch the decision |
+| 2. Crisis Desk | Run `python3 bold-move/desk/desk.py`, then open http://127.0.0.1:8791 | Paste your own parts list, or choose "Another chip maker" and type a name |
+| 3. Sales tool | Open `sales/index.html` | Type something a buyer said to you, in English or German |
+| 4. Radar | Type `/radar` in Claude Code | Add a source to `radar/sources.json` first |
+
+To only read: the [battlecard](battlecard/calcuquote.pdf), the [launch plan](bold-move/launch-plan.pdf), the [messaging audit](messaging/AUDIT.md) and the latest `report.md` under `radar/runs/`.
 
 ## Use the impact model
 
@@ -13,8 +28,6 @@ Open `impact/index.html`. It works offline. Change any number in a box, or switc
 - To change an assumption for good, edit `impact/model.js`.
 
 ## Run the radar
-
-You need Python 3.9 or newer and Claude Code. There are no packages to install and no API keys.
 
 1. Open this folder in Claude Code.
 2. Type `/radar`.
@@ -40,9 +53,10 @@ Run folders are named by UTC start time and are never edited after the day they 
 Open `sales/index.html` in a browser. It works offline and needs no install. Enter the industry, the contact and what the buyer said, in English or German.
 
 - `sales/data.js` holds every fact and its exact quote. The tool cannot say anything about a customer that is not in this file.
-- `python3 sales/check.py` opens every source page and confirms that the quotes are still there.
+- `python3 sales/check.py` opens every source page and confirms that the quotes are still there. It also reads all public case studies again and warns if the missing one has appeared.
 - If the tool does not know an objection, it says so. Then type `/deal` in Claude Code with the industry, contact and objection.
 - The three test deals and where a person steps in: `sales/DEALS.md`.
+- The one case study that is missing, why, and how to get it: `sales/MISSING-STORY.md`.
 
 ## Use the Crisis Desk
 
