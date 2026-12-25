@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Battlecard: CalcuQuote</title>
+<style>
+:root{--ink:#1e0500;--muted:#62504d;--bg:#ece4e0;--paper:#fcfbfa;--line:#cbbfba;--violet:#a684f8;--soft:#e6dcfd;--lime:#f3ff7a;--display:"Rinter","ABC Social","Helvetica Neue",Helvetica,Arial,sans-serif;--body:"ABC Social","Helvetica Neue",Helvetica,Arial,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/1.45 var(--body);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+main{max-width:980px;margin:0 auto;padding:48px 24px;display:grid;gap:28px}
+h1{font:400 clamp(30px,5vw,42px)/1.1 var(--display);margin:0;text-wrap:balance}
+h2{font:400 22px/1.2 var(--display);margin:0 0 10px}
+p{margin:0}
+.intro{margin-top:12px;max-width:74ch}
+.date{color:var(--muted);margin-top:4px}
+.short{background:var(--lime);border-radius:6px;padding:14px 18px;font-size:18px;line-height:1.35}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+dl{margin:0}
+dt{font-weight:500;border-top:1px solid var(--line);padding-top:8px}
+dd{margin:0 0 9px;color:var(--ink)}
+.say{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:0 20px}
+.say>*{border-top:1px solid var(--line);padding:8px 0}
+.say>:nth-child(odd){font-weight:500}
+.never{background:var(--soft);border-radius:6px;padding:16px 18px}
+.never ul{margin:0;padding:0;list-style:none;display:grid;gap:5px}
+.never b{font-weight:500}
+a{color:inherit;text-underline-offset:2px;text-decoration-thickness:1px}
+a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+@media(max-width:700px){.two,.say{grid-template-columns:1fr}.say>:nth-child(even){border:0;padding-top:0}main{padding:28px 16px}}
+@page{size:A4;margin:11mm 13mm}
+@media print{body{background:none;font-size:9.2pt;line-height:1.38}main{padding:0;max-width:none;gap:11px}h1{font-size:21pt}h2{font-size:12.5pt;margin-bottom:5px}.intro{margin-top:5px;max-width:none}.date{margin-top:2px}.short{padding:7px 11px;font-size:11pt}.two{grid-template-columns:1fr 1fr;gap:20px}dt{padding-top:4px}dd{margin-bottom:5px}.say{grid-template-columns:minmax(0,1fr) minmax(0,2.9fr)}.say>*{padding:4px 0}.never{padding:9px 11px}.never ul{gap:2px}}
+</style>
+</head>
+<body>
+<main>
+ <header>
+  <h1>When CalcuQuote is on the shortlist too</h1>
+  <p class="intro">Quoting and purchasing software for electronics manufacturers, part of the Finnish group Elisa. It has <a href="https://www.elisaindustriq.com/calcuquote/who-we-are" data-q="We serve 350+ customers in over 35 countries">350+ customers in over 35 countries</a>. In November it connected the distributor ECOMAL and said it is doing more for <a href="https://www.elisaindustriq.com/resources/news/calcuquote-strengthens-support-for-european-ems-manufacturers-through-ecomal-integration" data-q="strengthens its support for electronics manufacturing services (EMS) providers across Europe">European contract manufacturers</a>.</p>
+  <p class="date">For Luminovo sales. Public sources only, checked on 25 December 2026. Every underlined phrase opens its source.</p>
+ </header>
+
+ <p class="short">Lead with the board price, the ERP link and the customer’s own AI. Don’t fight over purchase orders.</p>
+
+ <div class="two">
+  <section>
+   <h2>Where they are better</h2>
+   <dl>
+    <dt>Ordering the parts</dt>
+    <dd>They <a href="https://www.elisaindustriq.com/calcuquote/solutions/purchase" data-q="creating, confirming, modifying, and monitoring POs directly through supplier APIs">create, change and track purchase orders</a> through the suppliers’ own systems. We can <a href="https://luminovo.com/" data-q="Send the quote or purchase order from the same project">send an order from the project</a>. Our site shows nothing deeper.</dd>
+    <dt>Very large price agreements</dt>
+    <dd>Sanmina prices <a href="https://www.elisaindustriq.com/calcuquote/accelerate2026/customer-story-sanmina" data-q="Quarterly volumes reach 350,000 to 400,000 parts">350,000 to 400,000 parts a quarter</a> with it.</dd>
+    <dt>Open terms</dt>
+    <dd><a href="https://www.elisaindustriq.com/calcuquote/faqs" data-q="Each tier includes unlimited users">Unlimited users</a> on every plan, and a promise that you <a href="https://www.elisaindustriq.com/calcuquote/faqs" data-q="you can cancel anytime">can cancel anytime</a>. Their contract asks for <a href="https://www.elisaindustriq.com/calcuquote/terms" data-q="at least thirty (30) days written notice of non-renewal">30 days’ notice</a>.</dd>
+    <dt>Support they can prove</dt>
+    <dd>They publish a <a href="https://www.elisaindustriq.com/calcuquote" data-q="97% of live chat ratings are Amazing or Great">97% good chat rating</a> and a first answer in under a minute. We found no such figure on our site.</dd>
+    <dt>No outside AI</dt>
+    <dd>They say their AI has <a href="https://www.elisaindustriq.com/calcuquote/ai" data-q="No reliance on external models">no external models</a>. Ours uses <a href="https://luminovo.com/platform/security" data-q="Azure OpenAI Service and Azure AI Document Intelligence">Microsoft’s Azure OpenAI</a>. Buyers who forbid outside AI will care.</dd>
+   </dl>
+  </section>
+  <section>
+   <h2>Where we are better</h2>
+   <dl>
+    <dt>The board price</dt>
+    <dd>Connected board makers send <a href="https://luminovo.com/platform/pcb-pricing" data-q="Go from upload to firm PCB price in minutes">firm prices within minutes</a>. Very complex boards <a href="https://luminovo.com/faq/what-if-a-board-is-too-complex-for-instant-pricing" data-q="If a supplier can’t price instantly">still need a manual request</a>. CalcuQuote reads board files too, but as a check <a href="https://www.elisaindustriq.com/calcuquote/features/pcb-intelligence" data-q="Validate PCB data before requesting supplier pricing">before you ask suppliers for a price</a>.</dd>
+    <dt>The link to the ERP</dt>
+    <dd>We list <a href="https://luminovo.com/platform/integrations" data-q="All ERP 45">45 ERP systems</a>, including SAP, proALPHA and abas. They name one ready-made link, <a href="https://www.elisaindustriq.com/calcuquote/faqs" data-q="Out-of-the-box integrations are available for platforms like Cetec ERP and HubSpot CRM">Cetec ERP</a>, and connect others through their API.</dd>
+    <dt>The customer’s own AI assistant</dt>
+    <dd><a href="https://luminovo.com/platform/mcp" data-q="Works with Claude Microsoft Copilot ChatGPT Gemini">Claude, Copilot and ChatGPT</a> can work with Luminovo data. kessler systems is <a href="https://luminovo.com/customers/case-studies/kessler-systems-mcp" data-q="currently being trialed with selected test customers">testing this with its customers</a>. We found nothing like it at CalcuQuote.</dd>
+    <dt>Certified security</dt>
+    <dd>We have been <a href="https://luminovo.com/platform/security" data-q="Luminovo has been ISO 27001-certified since June 2023">ISO 27001-certified since 2023</a>. Their sister company <a href="https://www.elisaindustriq.com/resources/press-releases/camline-achieves-iso-27001-certification" data-q="camLine achieves ISO 27001 certification">camLine</a> is certified too, but we found no certificate for CalcuQuote.</dd>
+    <dt>Proof from a customer who switched tools</dt>
+    <dd>Nova Engineering replaced other quoting software. Before, it <a href="https://luminovo.com/customers/case-studies/nova-engineering" data-q="They built their own excel-based">needed its own Excel sheets</a> to import customers’ parts lists.</dd>
+   </dl>
+  </section>
+ </div>
+
+ <section>
+  <h2>What you say</h2>
+  <div class="say">
+   <p>To open</p>
+   <p>“CalcuQuote is a solid tool. Where does your quote wait longest: the parts, the board, or getting it into your ERP?”</p>
+   <p>“They have ECOMAL now.”</p>
+   <p>“<a href="https://luminovo.com/platform/partners/directory" data-q="ECOMAL API partners">So do we</a>. Send me your ten most important suppliers, and I’ll show you which ones answer live and which by hand.”</p>
+   <p>“They place the orders too.”</p>
+   <p>“They do, and they go deeper there than we do. If ordering is your biggest problem, look at them first. If you lose jobs because your quote is late, start with us.”</p>
+   <p>“We already use CalcuQuote.”</p>
+   <p>“Then let’s look at what you still do outside it. Give me one late quote with its board files, and compare the two results.” Also ask how the move to <a href="https://www.elisaindustriq.com/calcuquote/accelerate2026/new-user-experience" data-q="From June, the toggle is gone and the new UI is the only UI">their new screens</a> went. It was planned for June.</p>
+   <p>“They are cheaper.”</p>
+   <p>“I don’t know their price, and I won’t guess. Ask us both for the first year in full, with the ERP link, single sign-on and set-up.” Neither of us <a href="https://luminovo.com/faq/how-does-luminovo-pricing-work-are-prices-listed-online" data-q="exact figures are not listed online">publishes prices</a>, and both sell <a href="https://www.elisaindustriq.com/calcuquote/pricing" data-q="Available as an add-on">extras</a>.</p>
+  </div>
+ </section>
+
+ <section class="never">
+  <h2>Never say</h2>
+  <ul>
+   <li><b>“We have 180 suppliers, they have 50.”</b> Our own directory shows <a href="https://luminovo.com/platform/partners/directory" data-q="100 partners">100 partners</a>. That includes software companies and <a href="https://luminovo.com/platform/partners/directory" data-q="Quote partners 20">20 suppliers</a> who <a href="https://luminovo.com/platform/partners" data-q="quote partners join the request process manually">answer by hand</a>.</li>
+   <li><b>“They train AI on your data.”</b> <a href="https://luminovo.com/legal/gtc/gmbh" data-q="for training and other analytics purposes">Our contract</a> allows that too, just like <a href="https://www.elisaindustriq.com/calcuquote/terms" data-q="may also use Customer Data to train and improve artificial intelligence">theirs</a>.</li>
+   <li><b>“They can’t read board files.”</b> <a href="https://www.elisaindustriq.com/calcuquote/features/pcb-intelligence" data-q="Upload Gerber files to automatically extract PCB specifications">They can</a>.</li>
+   <li><b>“They aren’t in Europe.”</b> They have offices in <a href="https://www.elisaindustriq.com/calcuquote/who-we-are" data-q="offices in Germany, Spain, Italy, Sweden, Finland">Germany, Spain, Italy, Sweden and Finland</a>.</li>
+   <li><b>“Nova left CalcuQuote for us.”</b> The story <a href="https://luminovo.com/customers/case-studies/nova-engineering" data-q="Nova was using another quoting software">doesn’t name the old software</a>.</li>
+  </ul>
+ </section>
+</main>
+</body>
+</html>

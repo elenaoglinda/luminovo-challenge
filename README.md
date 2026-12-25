@@ -1,6 +1,6 @@
 # Luminovo product marketing challenge
 
-Work in progress. So far: the market radar, the sales tool, the messaging audit and version 1 of the bold move, the Crisis Desk.
+Work in progress. So far: the market radar, the sales tool, the messaging audit, the battlecard and version 1 of the bold move, the Crisis Desk.
 
 ## Run the radar
 
@@ -46,6 +46,13 @@ Open `sales/index.html` in a browser. It works offline and needs no install. Ent
 - To add a crisis, type `/desk` in Claude Code with a radar item or a news link.
 - Just want to read the letter? Open `bold-move/v1/letter.pdf`.
 - Why this idea, how it was tested and what is still open: `bold-move/CRISIS-DESK.md`.
+
+## Use the battlecard
+
+Open `battlecard/calcuquote.pdf`, or `battlecard/calcuquote.html` in a browser. It is one page for sales reps, and every underlined phrase opens its source.
+
+- `python3 battlecard/check.py` confirms that the words behind each claim are still on the source pages. It cannot tell you whether a claim is still true in the product.
+- How it was made, what marketing should fix and what is still open: `battlecard/NOTES.md`.
 
 ## Read the messaging audit
 
