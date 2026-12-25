@@ -60,5 +60,23 @@ const p = run(C1, caps, [live("CL31B225KCHSNNE", "Samsung", 110)], { pick: { CL3
 ok("a small backup is not oversold", p.L.table[0].doing.includes("250"), true);
 ok("typed-in maker: no claim about the news", run(N, otherMaker("Vishay"), [live("VSS8D3M10", "Vishay", 9e6)]).L.facts, []);
 
+// German: the same rules, other words
+const de = (text, crisis, stock, extra) => run(text, crisis, stock, { lang: "de", caseNo: "CD-014", ...extra });
+const g = de(C1, caps, [live("CL31B225KCHSNNE", "Samsung", 110)]);
+ok("German: not the full order", g.a.text, "Noch nicht die ganze Bestellung. Heute gibt es genug Keramikkondensatoren für 55 von 1.000 Einheiten. Für das gefährdete Teil haben wir noch keinen Ersatz.");
+ok("German: sold out", de(C1, caps, [live("CL31B225KCHSNNE", "Samsung", 0)]).a.text.startsWith("Noch nicht. Einer der Keramikkondensatoren ist beim geprüften Distributor ausverkauft."), true);
+ok("German: other gender for a maker", de(H + "D1,1,Nexperia,BSS84AK-215,", nexperia, [live("BSS84AK-215", "Nexperia", 9e6)]).a.text, "Ja, Stand heute. Es gibt genug Teile von Nexperia für alle 1.000 Einheiten, aber eines davon ist gefährdet. Für das gefährdete Teil haben wir noch keinen Ersatz.");
+ok("German: numbers", de(C1, caps, [live("CL31B225KCHSNNE", "Samsung", 4600)]).L.table[0].found, "Reicht heute, aber der Bestand ist knapp: 2,3-mal so viel, wie wir brauchen.");
+ok("German: draft until a person approves", plain(g.c, g.L).includes("ENTWURF. Noch nicht freigegeben."), true);
+ok("the case number is on the letter and in the CRM note", [plain(g.c, g.L).endsWith("Teile geprüft mit Luminovo. Fall CD-014"), handover(g.c, g.j).note.startsWith("Case: CD-014\n")], [true, true]);
+ok("the CRM note stays English", /Result: Not the full order yet/.test(handover(g.c, g.j).note), true);
+// every state in both languages: same verdict, same number of statements, and no English left in the German letter
+const cases = [[C1, caps, [live("CL31B225KCHSNNE", "Samsung", 0)]], [C1, caps, [live("CL31B225KCHSNNE", "Samsung", 110)]], [C1, caps, [live("CL31B225KCHSNNE", "Samsung", 3000)]], [C1, caps, [live("CL31B225KCHSNNE", "Samsung", 9e6)]], [C1, caps, [{ part: "CL31B225KCHSNNE", problem: "Not found at LCSC. It may be sold out there, or never sold there." }]],
+  ["Ref,Qty,MPN,Description\nC1,1,,ceramic\nC2,1,XYZ-123,capacitor\nR1,1,X12345,", caps, []], [H + "R1,1,Yageo,RC0603FR-0710KL,", caps, []], [N, nexperia, [live("PMEG10010ELRX", "Nexperia", 9e6), { part: "ESDONCAN1LT", problem: "Not found" }, live("PESD2CANFD24V-TR", "Nexperia", 9e6)]], ["Ref,Qty,MPN\nD1,1,PMEG10010ELRX", otherMaker("Vishay"), []]];
+const ENGLISH = /\b(the|and|not|parts?|stock|units?|enough|our|we|you|your|is|are|for|of|with|yet|today|checked|undefined|null|NaN)\b/i;
+ok("both languages reach the same verdict", cases.map(x => { const a = run(...x, { next: "D" }), b = de(...x, { next: "D" }); return a.a.level === b.a.level && a.L.table.length === b.L.table.length && a.L.fine.length === b.L.fine.length && a.L.limits.length === b.L.limits.length && a.L.facts.length === b.L.facts.length && !!a.L.next === !!b.L.next; }), cases.map(() => true));
+ok("no English left in the German letter", cases.map(x => { const b = de(...x, { next: "D" }), t = plain(b.c, b.L).replace(/https?:\S+/g, "").replace(/\(?100V X7R 1206\)?/g, ""); return (ENGLISH.exec(t) || [""])[0]; }), cases.map(() => ""));
+ok("every fact has a German version", CRISES.every(c => c.de && c.facts.every(f => f.de)), true);
+
 print(bad ? bad + " of " + done + " rule tests failed" : "OK: " + done + " rule tests passed");
 if (bad) throw new Error("rule tests failed");

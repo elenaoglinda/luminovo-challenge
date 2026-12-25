@@ -1,6 +1,6 @@
 # The Crisis Desk
 
-Tested on 24 December 2026. Status: passes with four changes. The lead example moved from Nexperia to the ceramic capacitor shortage (see "Second test"). Chosen as the bold move and built as version 1 on 24 December 2026. The two reviewers have not seen it yet.
+Tested on 24 December 2026. Status: passes with four changes. The lead example moved from Nexperia to the ceramic capacitor shortage (see "Second test"). Chosen as the bold move and built as version 1 on 24 December 2026. Version 2 is in progress. The two reviewers have not seen it yet.
 
 ## Version 1
 
@@ -21,12 +21,30 @@ Put in a parts list and a crisis. The desk sorts every part, looks up live stock
 - The public parts list asks for an X7R capacitor in one place but names an X5R part. The desk now points this out.
 - Nexperia could become urgent again. A US exemption that protects it runs [only until 10 January 2027](https://www.tradepractitioner.com/2026/11/new-dutch-court-orders-in-the-nexperia-dispute-chinese-proceedings-and-the-us-export-control-deadline/). It is ready as the second crisis.
 
-**Known gaps**
+**Known gaps of version 1**
 - Stock comes from one distributor.
 - Backups are searched for ceramic capacitors only. For other parts, a person types one in.
 - The letter is in English only.
 - The safety margin of 5 times the need is our assumption. It can be changed on the page.
 - Reserving a place before a crisis is not built yet. It belongs to the launch plan.
+
+## Version 2, in progress
+
+These changes close gaps we found ourselves. The reactions of the two reviewers are not in yet. They belong in [REVIEWS.md](REVIEWS.md), and version 2 is finished only after them.
+
+| Gap in version 1 | Now |
+|---|---|
+| English only, but the first round is in Germany | The letter can be written in German: [letter-de.pdf](v2/letter-de.pdf). The rules are the same, only the words differ. |
+| No way to follow a letter to a deal | A case number is on the letter and in the note for the CRM: [letter-en.pdf](v2/letter-en.pdf) |
+| No plan for who gets a place | Decided in the [launch plan](launch-plan.html): 300 chosen companies, 20 places, one round |
+
+**How we know the English letter did not get worse:** 480 test letters came out word for word the same as with the version 1 code (commit 6500575).
+
+**What the second day showed:** on 24 December the distributor had 110 pieces of the scarcest capacitor. On 25 December it had 1,005. The letter went from 55 deliverable units to 502. The second part went from 3,845 pieces to 19,045 and is no longer at risk. So a letter is only true for its date, and the next update is part of the promise.
+
+**Still open**
+- A native speaker who works in purchasing has to read the German letter.
+- One distributor, backups only for ceramic capacitors, and our own safety margin, as in version 1.
 
 ## The test before building
 

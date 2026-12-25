@@ -1,6 +1,16 @@
 # Luminovo product marketing challenge
 
-Work in progress. So far: the market radar, the sales tool, the messaging audit, the battlecard and version 1 of the bold move, the Crisis Desk.
+Work in progress. So far: the market radar, the sales tool, the messaging audit, the battlecard, the Crisis Desk (the bold move) with its launch plan, and the impact model that connects them.
+
+**Start here:** open `impact/index.html` in a browser. It shows what each part could bring in, and why the next €5,000 goes where it goes.
+
+## Use the impact model
+
+Open `impact/index.html`. It works offline. Change any number in a box, or switch a part off, and everything else follows, including the decision. "Copy a link with my numbers" keeps your version.
+
+- Three numbers are guesses that only Luminovo can replace: the first-year value of a customer, the open deals and the visits to the demo page. They are marked in violet.
+- `python3 impact/check.py` tests the arithmetic, opens the public sources and confirms that the launch plan uses the same numbers. The arithmetic tests need Node.js or a Mac.
+- To change an assumption for good, edit `impact/model.js`.
 
 ## Run the radar
 
@@ -39,13 +49,15 @@ Open `sales/index.html` in a browser. It works offline and needs no install. Ent
 1. Run `python3 bold-move/desk/desk.py` and open http://127.0.0.1:8791
 2. Pick a crisis, or type any chip maker.
 3. Choose a CSV parts list, or copy the table from Excel and paste it. It needs a header row and a column with the makers' part numbers. English and German headers work.
-4. Check the parts it flags, add your name and approve the letter. Then print it or save it as a PDF.
+4. Choose English or German for the letter, and add the case number from the invitation.
+5. Check the parts it flags, add your name and approve the letter. Then print it or save it as a PDF.
 
 - Only part numbers leave your computer, to look up stock. Nothing is stored.
 - `python3 bold-move/desk/check.py` tests the rules, the crisis facts, the stock lookup and the server. The rule tests need Node.js or a Mac.
 - To add a crisis, type `/desk` in Claude Code with a radar item or a news link.
-- Just want to read the letter? Open `bold-move/v1/letter.pdf`.
-- Why this idea, how it was tested and what is still open: `bold-move/CRISIS-DESK.md`.
+- Just want to read the letter? Open `bold-move/v2/letter-en.pdf` or `letter-de.pdf`. The first version is in `bold-move/v1/`.
+- Who gets it, when and for how much: `bold-move/launch-plan.pdf`, one page.
+- Why this idea, how it was tested and what is still open: `bold-move/CRISIS-DESK.md`. The two outside reviews are prepared in `bold-move/REVIEWS.md` and not done yet.
 
 ## Use the battlecard
 
@@ -64,6 +76,8 @@ Start with `messaging/AUDIT.md`. Open `messaging/section.html` in a browser to s
 
 - The Crisis Desk reads stock at one distributor, LCSC. A part that is sold out there may be available elsewhere. In real use, Luminovo's own supplier data should replace it.
 - It reads CSV files and pasted tables, not Excel files.
+- No native speaker has checked its German letter yet.
+- The impact model rests on public averages and on our own guesses. Nobody has tested the Crisis Desk with a buyer.
 - The sales tool recognizes objections by their wording. An unusual phrase can be missed or misread, so it always shows how it understood the buyer.
 - It uses 17 of the 32 case study pages. The others mostly repeat the same proof about faster quotes.
 
