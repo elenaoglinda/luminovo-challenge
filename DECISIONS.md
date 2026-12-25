@@ -35,6 +35,7 @@ I turned down five ideas before this one ([DROPPED.md](bold-move/DROPPED.md)). S
 - **It takes a page at its word.** One stock index showed 114,912 pieces of a capacitor that had 110. The desk now trusts only the live page.
 - **It sees less than a person.** The script read one of seven slides on the procurement page, and the agent wrote that five voices were all there is. Clicking through the page showed the mistake.
 - **Its answers age overnight.** The same capacitor went from 110 to 1,005 pieces in a day. A letter is true for its date only.
+- **It hears words, not meaning.** Given five new objections, the sales tool misread two. "Our auditors never accept savings" got an answer about audits. Both are fixed and tested, but a new phrase can still fool it.
 - **Checked is not the same as true.** The checks confirm that a quote is still on its page. They cannot tell if the claim is right.
 - **The euros are soft.** Only Luminovo knows its deal size, open deals and demo page visits. Nobody has tested the Crisis Desk with a buyer.
 

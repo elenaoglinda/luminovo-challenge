@@ -1,13 +1,34 @@
 #!/usr/bin/env python3
 """Open every source page and confirm that the quotes in data.js and MISSING-STORY.md are really there.
 Also count the public case studies again, because MISSING-STORY.md says what none of them shows."""
-import concurrent.futures, re, sys
+import concurrent.futures, re, shutil, subprocess, sys
 from pathlib import Path
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "radar"))
 from radar import get, norm, text
 
 src = (Path(__file__).parent / "data.js").read_text()
+
+
+def rules():
+    """Give the tool 14 objections and see if it hears the right one. Needs Node.js or a Mac."""
+    code = "\n".join((Path(__file__).parent / f).read_text() for f in ("data.js", "engine.js", "test.js"))
+    mac = "/System/Library/Frameworks/JavaScriptCore.framework/Versions/Current/Helpers/jsc"
+    if Path(mac).exists():
+        cmd = [mac, "-e", code]
+    elif shutil.which("node"):
+        cmd = ["node", "-e", code]
+    else:
+        print("SKIPPED: rule tests need Node.js or a Mac")
+        return []
+    out = subprocess.run(cmd, capture_output=True, text=True)
+    said = (out.stdout + out.stderr).strip()
+    if out.returncode or not said.startswith("OK"):
+        return [said]
+    print(said)
+    return []
+
+
 BASE = "https://luminovo.com/customers/case-studies/"
 stories = re.split(r'\{id:"', src.split("industries:")[0])[1:]
 jobs = [(s.split('"')[0], [p for q in re.findall(r' q:"((?:[^"\\]|\\.)*)"', s) for p in q.replace('\\"', '"').split(' … ')]) for s in stories]
@@ -52,7 +73,7 @@ ids = sorted(set(re.findall(r"/customers/case-studies/([a-z0-9-]+)", get(BASE.rs
 with concurrent.futures.ThreadPoolExecutor(8) as pool:
     first, second, third = pool.map(check, jobs), pool.map(claim, claims), pool.map(story, ids)
     res, told, all_ = list(first), [b for r in second for b in r], list(third)
-bad = [b for r, _ in res for b in r] + told
+bad = rules() + [b for r, _ in res for b in r] + told
 bad += [f"{s}: could not read the story ({f})" for s, k, f in all_ if not k]
 makers = [s for s, k, _ in all_ if k in ("OEM", "Automotive supplier")]
 speaks = [s for s, k, f in all_ if k and f]

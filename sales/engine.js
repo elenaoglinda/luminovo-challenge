@@ -3,6 +3,8 @@
 function answer(input) {
   const [, type] = DATA.industries[input.industry];
   const hits = DATA.objections.filter(o => o.re.test(input.objection)).sort((a, b) => b.w - a.w);
+  // "Our auditors don't accept savings" is about money, not about audit records.
+  hits.filter(h => h.instead).forEach(h => { const i = hits.findIndex(x => x.id === h.instead); if (i >= 0) hits.splice(i, 1); });
   const role = DATA.roles.find(r => r.re.test(input.contact)) || null;
   const lead = hits[0] || null;
 
@@ -28,8 +30,9 @@ function answer(input) {
   };
   const use = r => ({ name: r.s.name, url: CS + r.s.id, why: r.why, ...pickFact(r.s) });
 
-  const demands = /show me|prove|proof|reference|zeigen|beweis|nachweis|referenz/i.test(input.objection)
-    ? Object.keys(DATA.proofs).filter(k => hits.some(h => h.proof === k)).map(k => DATA.proofs[k]) : [];
+  // A missing proof counts when they ask for one, or when the objection is itself a doubt about proof ("always").
+  const asks = /show me|prove|proof|reference|zeigen|beweis|nachweis|referenz/i.test(input.objection);
+  const demands = Object.keys(DATA.proofs).filter(k => hits.some(h => h.proof === k && (asks || h.always))).map(k => DATA.proofs[k]);
   const missing = demands.filter(d => !d.ok);
 
   // Nothing we recognise: no invented answer.

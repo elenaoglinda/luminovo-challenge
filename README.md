@@ -34,7 +34,9 @@ Open `impact/index.html`. It works offline. Change any number in a box, or switc
 
 It collects new items from the public sources in `radar/sources.json`, decides on each one, checks its own evidence, and writes `report.md` in a new folder under `radar/runs/`.
 
-To try new input, add a source to `radar/sources.json` and run it again.
+To try new input, add a news feed to the list in `radar/sources.json` and run it again. For example:
+
+`{"id": "my-source", "kind": "rss", "topic": "industry", "url": "https://semiengineering.com/feed/"}`
 
 Without Claude Code: run `python3 radar/radar.py collect`, write `decisions.json` by hand, then run `python3 radar/radar.py finish <run folder name>`.
 
@@ -54,6 +56,7 @@ Open `sales/index.html` in a browser. It works offline and needs no install. Ent
 
 - `sales/data.js` holds every fact and its exact quote. The tool cannot say anything about a customer that is not in this file.
 - `python3 sales/check.py` opens every source page and confirms that the quotes are still there. It also reads all public case studies again and warns if the missing one has appeared.
+- The same command gives the tool 14 objections and checks that it hears the right one. To add one, edit `sales/data.js` and `sales/test.js`.
 - If the tool does not know an objection, it says so. Then type `/deal` in Claude Code with the industry, contact and objection.
 - The three test deals and where a person steps in: `sales/DEALS.md`.
 - The one case study that is missing, why, and how to get it: `sales/MISSING-STORY.md`.
@@ -85,7 +88,7 @@ Open `battlecard/calcuquote.pdf`, or `battlecard/calcuquote.html` in a browser. 
 
 Start with `messaging/AUDIT.md`. Open `messaging/section.html` in a browser to see the rewritten website section.
 
-`messaging/EVIDENCE.md` lists what works, what doesn't and where pages contradict each other, each with a quote and a link. `python3 messaging/check.py` confirms that the quotes are still on the pages.
+`messaging/EVIDENCE.md` lists what works, what doesn't and where pages contradict each other, each with a quote and a link. `python3 messaging/check.py` confirms that the quotes are still on the pages. One review site blocks scripts, so its three quotes are listed as not checked.
 
 ## Known limits
 
