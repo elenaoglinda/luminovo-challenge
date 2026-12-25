@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Impact model: what the four parts could bring in</title>
+<style>
+:root{--ink:#1e0500;--muted:#62504d;--bg:#ece4e0;--paper:#fcfbfa;--line:#cbbfba;--violet:#a684f8;--deep:#6b45c9;--soft:#e6dcfd;--lime:#f3ff7a;
+--display:"Rinter","ABC Social","Helvetica Neue",Helvetica,Arial,sans-serif;--body:"ABC Social","Helvetica Neue",Helvetica,Arial,sans-serif}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.45 var(--body)}
+h1,h2,h3{font-family:var(--display);font-weight:400;margin:0;text-wrap:balance}
+p{margin:0}
+a{color:inherit;text-underline-offset:3px}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.w{max-width:1240px;margin:0 auto;padding:0 24px}
+
+.top{background:var(--ink);color:var(--paper);padding:44px 0 36px;border-bottom-right-radius:72px}
+.top :focus-visible{outline-color:var(--paper)}
+.top h1{font-size:clamp(34px,4.4vw,56px);line-height:1.04;max-width:18ch}
+.top .lead{margin-top:14px;font-size:19px;line-height:1.4;max-width:62ch;color:#e4d9d5}
+.sum{display:grid;grid-template-columns:repeat(4,auto);justify-content:start;gap:8px 56px;margin:32px 0 0}
+.sum div{display:grid;gap:2px}
+.sum dt{font-size:15px;color:#e4d9d5}
+.sum dd{margin:0;font:400 26px/1.2 var(--display);font-variant-numeric:tabular-nums;white-space:nowrap}
+
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar .w{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;padding-top:12px;padding-bottom:12px}
+.case{display:inline-flex;border:1px solid #bfb2ac;border-radius:6px;overflow:hidden}
+.case label{padding:9px 14px;font-weight:500;font-size:15px;line-height:18px;cursor:pointer}
+.case input{position:absolute;opacity:0;pointer-events:none}
+.case label:has(:checked){background:var(--ink);color:var(--paper)}
+.case label:has(:focus-visible){outline:2px solid var(--deep);outline-offset:-3px}
+.btn{font-weight:500;font-size:14px;line-height:16px;border-radius:6px;border:1px solid #bfb2ac;background:transparent;padding:10px 12px;cursor:pointer}
+.btn:hover{background:rgba(30,5,0,.05)}
+.grow{flex:1}
+.small{font-size:14px;color:var(--muted)}
+
+section{padding:44px 0 0}
+section>h2{font-size:32px;line-height:1.15;margin-bottom:8px}
+.sub{max-width:70ch;color:var(--muted);margin-bottom:20px}
+.key{display:flex;flex-wrap:wrap;gap:6px 24px;font-size:14px;margin-bottom:18px}
+.key b{font-weight:500;padding:0 5px;margin-right:6px}
+
+/* a part is a sentence whose numbers can be changed, next to its path */
+.part{display:grid;grid-template-columns:minmax(0,1fr) 560px;gap:12px 40px;padding:22px 0;border-top:1px solid var(--line)}
+.part.shared{grid-template-columns:minmax(0,1fr);background:var(--paper);border:0;border-radius:10px;padding:20px 24px;margin-bottom:22px}
+.part h3{font-size:22px;line-height:28px;display:flex;align-items:center;gap:12px;margin-bottom:8px}
+.part.off .say,.part.off .path{opacity:.4}
+.say{font-size:18px;line-height:1.75;max-width:66ch}
+.num{font-weight:500;font-size:18px;line-height:1.2;text-align:center;border:0;border-radius:4px 4px 0 0;padding:3px 4px;background:var(--paper);border-bottom:2px solid var(--ink);font-variant-numeric:tabular-nums}
+.shared .num{background:var(--bg)}
+.num.ours,b.ours{border-bottom:2px dashed var(--ink)}
+.num.ask,b.ask,.shared .num.ask{background:var(--soft);border-bottom:2px dotted var(--deep)}
+b.src{border-bottom:2px solid var(--ink)}
+.why{margin-top:10px;font-size:15px;background:var(--soft);border-radius:6px;padding:9px 12px;max-width:66ch}
+.sw{appearance:none;width:38px;height:22px;border-radius:11px;background:#bfb2ac;position:relative;margin:0;cursor:pointer;flex:none}
+.sw::after{content:"";position:absolute;left:3px;top:3px;width:16px;height:16px;border-radius:50%;background:var(--paper);transition:left .15s}
+.sw:checked{background:var(--ink)}.sw:checked::after{left:19px}
+.path{border-collapse:collapse;width:100%;table-layout:fixed;font-size:16px;font-variant-numeric:tabular-nums;align-self:start}
+.path th{font-weight:400;font-size:14px;color:var(--muted);text-align:right;padding:2px 0 6px 10px;vertical-align:bottom;line-height:1.2}
+.path td{text-align:right;padding:5px 0 5px 10px;white-space:nowrap;vertical-align:baseline}
+.path thead th:first-child{width:82px}.path thead th:last-child{width:70px}
+.path tbody th{text-align:left;padding:5px 0;vertical-align:baseline;color:inherit}
+.path tr.now{font-weight:500}.path tr.now th{font-weight:500}
+
+.go{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 56px;margin-top:24px;align-items:start}
+.go h3{font-size:20px;line-height:26px;margin-bottom:8px}
+.stop{background:var(--lime);border-radius:10px;padding:20px 24px;display:grid;gap:12px}
+.stop p{max-width:54ch}
+.stop b{font-weight:500}
+.chart{position:relative}
+.crow{display:grid;grid-template-columns:172px minmax(0,1fr);gap:14px;align-items:center;height:42px;font-size:15px;line-height:1.2;border-radius:4px}
+.crow:hover .band,.crow:focus-visible .band{background:var(--deep)}
+.track{position:relative;height:100%}
+.track i{position:absolute;top:0;bottom:0;width:1px;background:#d9cfca}
+.track i.one{background:var(--ink)}
+.band{position:absolute;top:17px;height:8px;border-radius:4px;background:var(--violet);min-width:8px}
+.dot{position:absolute;top:14px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--ink);border:2px solid var(--bg)}
+.ticks{height:22px;font-size:13px;color:var(--muted)}
+.ticks .track span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.ticks i{font-style:normal}
+.tip{position:absolute;z-index:3;pointer-events:none;background:var(--ink);color:var(--paper);border-radius:6px;padding:8px 11px;font-size:14px;line-height:1.4;max-width:260px}
+.tip b{font-weight:500}
+
+.scroll{overflow-x:auto}
+table.t{border-collapse:collapse;width:100%;font-size:15px;min-width:760px}
+.t th{text-align:left;font-weight:500;padding:8px 20px 8px 0;border-bottom:1px solid var(--ink);vertical-align:bottom}
+.t td{padding:11px 20px 11px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.t td:first-child{font-weight:500}
+.t .n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:400}
+.t tr.group td{padding-top:22px;font:400 18px/1.3 var(--display);border-bottom-color:var(--ink)}
+.limits{margin:0;padding-left:18px;max-width:76ch;display:grid;gap:6px}
+footer{padding:44px 0 56px;font-size:14px;color:var(--muted)}
+
+@media(max-width:1080px){.part{grid-template-columns:minmax(0,1fr)}.go{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:620px){.ticks i{display:none}.w{padding:0 16px}.top{padding:32px 0 28px;border-bottom-right-radius:44px}.sum{grid-template-columns:auto auto;gap:16px 28px}.sum dd{font-size:20px}.say,.num{font-size:17px}.path{font-size:14px}.path th{font-size:12px;padding-left:6px}.path td{padding-left:4px}.path thead th:first-child{width:64px}.path thead th:last-child{width:50px}.crow{grid-template-columns:112px minmax(0,1fr);font-size:14px}.bar{position:static}.part.shared{padding:16px}.grow{display:none}}
+@media(prefers-reduced-motion:reduce){.sw::after{transition:none}}
+</style>
+</head>
+<body>
+<header class="top"><div class="w">
+ <h1>What the four parts could bring in</h1>
+ <p class="lead" id="lead"></p>
+ <dl class="sum" id="sum"></dl>
+</div></header>
+
+<div class="bar"><div class="w">
+ <span id="caseName">You are changing the</span>
+ <span class="case" role="radiogroup" aria-labelledby="caseName"><label><input type="radio" name="case" value="0" checked>careful case</label><label><input type="radio" name="case" value="1">ambitious case</label></span>
+ <span class="grow"></span>
+ <button class="btn" id="link">Copy a link with my numbers</button>
+ <button class="btn" id="reset">Reset</button>
+</div></div>
+
+<main class="w">
+<section>
+ <h2>From the first contact to revenue</h2>
+ <p class="sub">The radar finds a crisis, the Crisis Desk answers it for one company, clearer pages catch the people who look us up, and the sales tool helps close the deal. Every number in a box can be changed. Click one to see why we chose it. All results are for 90 days of work.</p>
+ <div class="key"><span><b class="src">12</b>public source</span><span><b class="ours">12</b>our assumption</span><span><b class="ask">12</b>only Luminovo knows, replace first</span></div>
+ <div id="parts"></div>
+</section>
+
+<section>
+ <h2 id="goTitle"></h2>
+ <p class="sub" id="goSub"></p>
+ <div class="go">
+  <div class="stop" id="stop"></div>
+  <div><h3>First-year revenue for every €1 spent</h3><p class="small" style="margin-bottom:12px">From the careful to the ambitious case. The dot is halfway. Hours count as spending.</p><div class="chart" id="chart"></div></div>
+ </div>
+</section>
+
+<section>
+ <h2>What we check on day 30 and day 90</h2>
+ <p class="sub">The ranges come from the numbers above and change with them.</p>
+ <div class="scroll"><table class="t" id="kpi"></table></div>
+</section>
+
+<section>
+ <h2>Every assumption and where it comes from</h2>
+ <p class="sub">Three numbers matter most and only Luminovo knows them: the first-year value of a customer, the open deals, and the visits to the demo page.</p>
+ <div class="scroll"><table class="t" id="all"></table></div>
+</section>
+
+<section>
+ <h2>What this model can’t tell you</h2>
+ <ul class="limits">
+  <li>Revenue is the first-year value of the deals this work could win. Most of it would be signed after day 90.</li>
+  <li>The careful case puts every low number together, and the ambitious case every high one. The result will most likely be in between.</li>
+  <li>The public figures come from vendors and mostly from US companies. They say little about electronics buyers in Germany.</li>
+  <li>Customers who stay longer than a year are worth more than shown. A letter from the Crisis Desk also reaches a second company, the customer’s customer. We count neither.</li>
+ </ul>
+</section>
+</main>
+<footer class="w">A working model for Luminovo’s product marketing challenge. No internal Luminovo numbers were used.</footer>
+
+<script src="model.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+const el = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
+const link = (txt, url) => { const a = el("a", "", txt); a.href = url; a.target = "_blank"; a.rel = "noopener"; return a; };
+const KEYS = Object.keys(INPUTS), SHARED = { say: ["", "open", "% of qualified leads become a sales opportunity, and we win ", "win", "% of those. A customer is worth €", "value", " in the first year. ", "fit", "% of the companies that answer are the right ones. An hour of our work costs €", "hour", "."] };
+let vals, on, now = 0;
+const fresh = () => { vals = Object.fromEntries(KEYS.map(k => [k, [...INPUTS[k].v]])); on = { radar: true, sales: true, pages: true, desk: true }; };
+
+/* ---- numbers as people read them ---- */
+const group = x => String(x).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+const count = x => x >= 10 || x === 0 ? group(Math.round(x)) : x < 0.1 ? "<0.1" : String(+x.toFixed(1));
+const sig = x => { if (x < 100) return Math.round(x); const p = 10 ** (Math.floor(Math.log10(x)) - 1); return Math.round(x / p) * p; };
+const euro = x => "€" + group(sig(x));
+const range = (a, b, f) => f(a) === f(b) ? f(a) : f(a) + " to " + f(b).replace("€", f === euro ? "€" : "");
+const whole = (a, b) => { const x = Math.round(a), y = Math.round(b); return x === y ? group(x) : x < 1 ? "Up to " + group(y) : group(x) + " to " + group(y); };
+const things = (a, b, one, many) => whole(a, b) + " " + (Math.round(a) === 1 && Math.round(b) === 1 ? one : many);
+const shown = v => { const [a, b] = String(v).split("."); return group(a) + (b ? "." + b : ""); };
+
+/* ---- the sentences ---- */
+const kind = k => INPUTS[k].from.includes("ask") ? "ask" : INPUTS[k].from[0] === "ours" ? "ours" : "src";
+function field(k, why) {
+  const i = el("input", "num " + kind(k)), x = INPUTS[k]; i.id = "n-" + k; i.inputMode = "decimal"; i.autocomplete = "off"; i.setAttribute("aria-label", x.name);
+  const fit = () => i.style.width = Math.max(2, i.value.length) + 1.4 + "ch";
+  i.show = () => { i.value = shown(vals[k][now]); fit(); };
+  const tell = extra => { why.hidden = false; why.textContent = extra || x.why + " "; if (!extra) { const s = x.from.filter(f => SOURCES[f]); s.forEach((f, n) => { if (n) why.append(", "); why.append(link(SOURCES[f].by, SOURCES[f].url)); }); if (s.length) why.append("."); if (vals[k][0] > vals[k][1]) why.append(" Careful is now higher than ambitious."); } };
+  i.onfocus = () => { i.select(); tell(); };
+  i.oninput = () => {
+    fit(); const v = Number(i.value.replace(/,/g, "").trim());
+    if (i.value.trim() === "" || !Number.isFinite(v) || v < 0 || (x.unit === "%" && v > 100) || v > 1e8) return tell(x.unit === "%" ? "Type a number from 0 to 100." : "Type a number, 0 or higher.");
+    vals[k][now] = v; tell(); results(); save();
+  };
+  i.onblur = i.show;
+  i.onkeydown = e => { if (e.key === "Enter") i.blur(); };
+  return i;
+}
+function sentence(say, why) { const p = el("p", "say"); say.forEach((w, i) => p.append(i % 2 ? field(w, why) : w)); return p; }
+function build() {
+  const box = $("parts"); box.textContent = "";
+  const s = el("div", "part shared"), l = el("div"), w = el("p", "why"); w.hidden = true; l.append(el("h3", "", "For all four parts"), sentence(SHARED.say, w), w); s.append(l); box.append(s);
+  for (const k in PARTS) {
+    const d = el("div", "part"), left = el("div"), h = el("h3"), t = el("input", "sw"), why = el("p", "why"); d.id = "p-" + k; why.hidden = true;
+    t.type = "checkbox"; t.checked = on[k]; t.setAttribute("role", "switch"); t.setAttribute("aria-label", "Count " + PARTS[k].name); t.onchange = () => { on[k] = t.checked; results(); save(); };
+    h.append(t, PARTS[k].name); left.append(h, sentence(PARTS[k].say, why), why);
+    const tb = el("table", "path"); tb.id = "t-" + k; d.append(left, tb); box.append(d);
+  }
+  document.querySelectorAll(".num").forEach(i => i.show());
+}
+const REACH = { radar: "Companies contacted", sales: "Open deals", pages: "Page visits", desk: "Companies invited" };
+
+/* ---- results ---- */
+function results() {
+  const L = run(pick(vals, 0), on), H = run(pick(vals, 1), on), all = [run(pick(vals, 0)), run(pick(vals, 1))];
+  const t = [L.total, H.total], some = Object.values(on).some(Boolean);
+  $("lead").textContent = !some ? "Every part is switched off." : "In 90 days, for " + euro(t[0].cash) + (t[0].cash === t[1].cash ? "" : " to " + euro(t[1].cash)) + " and about " + whole(t[0].hours, t[1].hours) + " hours of work. " + (t[0].revenue < t[0].cost ? "In the careful case, this does not earn its cost back in the first year." : "Even the careful case earns its cost back in the first year.");
+  const s = $("sum"); s.textContent = "";
+  [["Qualified leads", range(t[0].leads, t[1].leads, count)], ["Pipeline", range(t[0].pipeline, t[1].pipeline, euro)], ["First-year revenue", range(t[0].revenue, t[1].revenue, euro)], ["Cost, with hours", range(t[0].cost, t[1].cost, euro)]].forEach(([a, b]) => { const d = el("div"); d.append(el("dt", "", a), el("dd", "", b)); s.append(d); });
+  for (const k in PARTS) {
+    const tb = $("t-" + k), head = el("tr"); tb.textContent = ""; $("p-" + k).classList.toggle("off", !on[k]);
+    ["", REACH[k], "Qualified leads", k === "sales" ? "New pipeline" : "Pipeline", "First-year revenue", "Cost"].forEach(h => { const c = el("th", "", h); c.scope = "col"; head.append(c); });
+    const th = el("thead"), b = el("tbody"); th.append(head);
+    all.forEach((r, i) => { const x = r.parts[k], tr = el("tr", i === now ? "now" : ""), c = el("th", "", i ? "Ambitious" : "Careful"); c.scope = "row"; tr.append(c); [count(x.reach), x.leads ? count(x.leads) : "0", x.pipeline ? euro(x.pipeline) : "€0", euro(x.revenue), euro(x.cost)].forEach(v => tr.append(el("td", "", v))); b.append(tr); });
+    tb.append(th, b);
+  }
+  decision(all); kpis(all); assumptions();
+}
+
+const OPTION = {
+  desk: { name: "Crisis Desk, second round", title: "The next €5,000 goes to a second round of the Crisis Desk" },
+  radar: { name: "Radar, more follow-up", title: "The next €5,000 goes to following up radar items" },
+  study: { name: "The missing case study", title: "The next €5,000 goes to the missing case study" },
+  sales: { name: "Sales tool and battlecard", free: true }, pages: { name: "Clearer website pages", free: true },
+};
+function decision(all) {
+  const d = decide(vals), low = perEuro(pick(vals, 0)), high = perEuro(pick(vals, 1)), second = TAKES_MONEY.filter(k => k !== d.best).sort((a, b) => d.back[b] - d.back[a])[0];
+  const x = v => "€" + (v >= 10 ? Math.round(v) : v.toFixed(2)), close = d.back[d.best] < d.back[second] * 1.25;
+  $("goTitle").textContent = OPTION[d.best].title;
+  $("goSub").textContent = (close ? "It leads, but not by much: " : "It leads clearly: ") + x(d.back[d.best]) + " back for every €1 in the halfway case, against " + x(d.back[second]) + " for " + { desk: "the Crisis Desk", radar: "the radar", study: "the case study" }[second] + ". " + (close ? "So the test results below decide, not this ranking." : "The test results below still have to confirm it.");
+  const s = $("stop"); s.textContent = "";
+  const line = (b, t) => { const p = el("p"); p.append(el("b", "", b + " "), t); s.append(p); };
+  s.append(el("h3", "", "What would make us stop"));
+  const after = { desk: "a round of the Crisis Desk", radar: "following up radar items", study: "the missing case study: a medical device maker that confirms its savings" }[second];
+  if (d.best === "desk") {
+    line("Day 30:", "fewer than " + d.gate + " of the " + whole(vals.known[0], vals.known[1]) + " companies we know bring a parts list. Then the " + whole(vals.cold[0], vals.cold[1]) + " letters are not posted.");
+    line("Day 90:", (Number.isFinite(d.lists) ? "fewer than " + d.lists + " parts lists in total, or " : "") + "no sales opportunity. Then the €5,000 pays for " + after + ".");
+    if (Number.isFinite(d.lists)) s.append(el("p", "", d.lists > Math.max(vals.places[0], vals.places[1]) ? "One round has too few places to earn its " + euro(d.deskCost) + " back in the first year." : "Why " + d.lists + ": that many earn back the " + euro(d.deskCost) + " of one round in the first year. We expect about " + count(d.expected) + ", so this is a real test."));
+  } else if (d.best === "radar") {
+    line("Day 90:", "fewer than " + d.talks + " companies agree to talk for the €5,000. Then the money pays for " + after + ".");
+  } else {
+    line("Day 30:", "no medical device maker agrees to share its numbers. Then the money pays for " + after + ".");
+    line("Day 90:", "it helped to win fewer than " + (d.wins === 1 ? "one extra deal" : d.wins + " extra deals") + ".");
+  }
+  s.append(el("p", "", "The clearer pages and the sales tool come first anyway. They cost " + Math.round(vals.fix[0]) + " and " + Math.round(vals.upkeep[0]) + " hours of our own work, not €5,000."));
+
+  const c = $("chart"), at = v => 100 * Math.min(1, Math.max(0, (Math.log10(Math.max(v, 1e-9)) + 2) / 4)); c.textContent = "";
+  [...TAKES_MONEY].sort((a, b) => d.back[b] - d.back[a]).concat("sales", "pages").forEach(k => {
+    const r = el("div", "crow"), tr = el("div", "track"); r.tabIndex = 0;
+    [.01, .1, 1, 10, 100].forEach(v => { const i = el("i", v === 1 ? "one" : ""); i.style.left = at(v) + "%"; tr.append(i); });
+    const a = Math.min(low[k], high[k]), b = Math.max(low[k], high[k]), band = el("div", "band"), dot = el("div", "dot"); band.style.left = at(a) + "%"; band.style.width = at(b) - at(a) + "%"; dot.style.left = at(d.back[k]) + "%"; tr.append(band, dot);
+    r.append(el("span", "", OPTION[k].name), tr); r.setAttribute("aria-label", OPTION[k].name + ": careful " + x(low[k]) + ", halfway " + x(d.back[k]) + ", ambitious " + x(high[k]) + " for every €1");
+    const show = () => { hide(); const t = el("div", "tip"); t.id = "tip"; t.append(el("b", "", x(d.back[k]) + " halfway"), el("br"), x(low[k]) + " careful, " + x(high[k]) + " ambitious", ...(OPTION[k].free ? [el("br"), "Costs hours. It can’t use another €5,000."] : [])); c.append(t); t.style.top = r.offsetTop + 40 + "px"; t.style.left = Math.min(c.clientWidth - t.offsetWidth, tr.offsetLeft + tr.clientWidth * at(d.back[k]) / 100 - 20) + "px"; };
+    r.onpointerenter = r.onfocus = show; r.onpointerleave = r.onblur = hide; c.append(r);
+  });
+  const ax = el("div", "crow ticks"), tt = el("div", "track"); ax.style.height = "22px"; [[.01, "€0.01"], [.1, "€0.10"], [1, "€1"], [10, "€10"], [100, "€100"]].forEach(([v, n]) => { const q = el("span", "", n); if (v === 1) q.append(el("i", "", ", earned back")); q.style.left = at(v) + "%"; if (v === 100) q.style.transform = "translateX(-100%)"; if (v === .01) q.style.transform = "none"; tt.append(q); }); ax.append(el("span"), tt); c.append(ax);
+}
+const hide = () => { const t = $("tip"); if (t) t.remove(); };
+
+function table(id, heads, rows) {
+  const t = $(id), h = el("tr"); t.textContent = ""; heads.forEach(x => { const c = el("th", /^(Careful|Ambitious)$/.test(x) ? "n" : "", x); c.scope = "col"; h.append(c); }); const th = el("thead"), b = el("tbody"); th.append(h);
+  rows.forEach(r => { const tr = el("tr"); if (r.length === 1) { tr.className = "group"; const c = el("td", "", r[0]); c.colSpan = heads.length; tr.append(c); } else r.forEach((x, i) => { const c = el("td", /^(Careful|Ambitious)$/.test(heads[i]) ? "n" : ""); c.append(x); tr.append(c); }); b.append(tr); }); t.append(th, b);
+}
+function kpis([a, b]) {
+  const L = a.parts, H = b.parts;
+  table("kpi", ["Part", "Day 30", "Day 90", "How we measure it"], [
+    ["Market radar", things(vals.acts[0], vals.acts[1], "item", "items") + " followed up, each with a result written down", things(L.radar.leads, H.radar.leads, "qualified lead", "qualified leads"), "HubSpot: one campaign per radar item. n8n creates the task and posts it in Slack."],
+    ["Sales tool and battlecard", "Used in " + things(L.sales.reach / 3, H.sales.reach / 3, "deal", "deals") + ". Reps say which story was missing.", "Used in " + things(L.sales.reach, H.sales.reach, "deal", "deals") + ". That is too few to prove a small rise, so we compare but claim nothing.", "HubSpot: a deal field for the story used, and one for the competitor."],
+    ["Clearer website pages", "Pages are live. Demo requests per 100 visits, compared with the month before.", things(L.pages.requests, H.pages.requests, "extra demo request", "extra demo requests"), "HubSpot: form sent, page visits. Ahrefs: who shows up for “CalcuQuote alternative”."],
+    ["The Crisis Desk", things(L.desk.first, H.desk.first, "parts list", "parts lists") + " from the companies that know us", things(L.desk.lists, H.desk.lists, "parts list", "parts lists") + ", " + things(L.desk.leads, H.desk.leads, "qualified lead", "qualified leads") + ", " + range(L.desk.pipeline, H.desk.pipeline, euro) + " in pipeline", "Every company gets a case number. It is on the letter, in the HubSpot campaign and on the deal."],
+  ]);
+}
+function assumptions() {
+  const unit = (k, v) => { const u = INPUTS[k].unit; return u === "€" ? "€" + shown(v) : shown(v) + (u === "%" ? "%" : u ? " " + (u === "points" && +v === 1 ? "point" : u) : ""); };
+  const row = k => { const o = el("span"), x = INPUTS[k]; o.append(x.why + " "); x.from.forEach((f, i) => { if (i) o.append(", "); o.append(SOURCES[f] ? link(SOURCES[f].by, SOURCES[f].url) : el("b", f, f === "ours" ? "our assumption" : "only Luminovo knows")); }); return [x.name, unit(k, vals[k][0]), unit(k, vals[k][1]), o]; };
+  table("all", ["Number", "Careful", "Ambitious", "Why, and from where"], [["For all four parts"], ...["open", "win", "value", "fit", "hour"].map(row), ["Market radar"], ...["acts", "accounts", "talk"].map(row), ["Hours for the radar", RADAR_HOURS + " h", RADAR_HOURS + " h", "Half an hour of reading each working day, plus 15 minutes for each company contacted. Our assumption."],
+    ["Sales tool and battlecard"], ...["deals", "lift", "upkeep"].map(row), ["Clearer website pages"], ...["visits", "ask", "better", "good", "fix"].map(row), ["The Crisis Desk"], ...["known", "knownRate", "cold", "coldRate", "places", "cash", "work"].map(row),
+    ["The missing case study, only as an option for the next €5,000"], ...["blocked", "proof"].map(row), ["Cost of one case study", "€5,000", "€5,000", "Interview, writing, video and approval, plus " + STUDY.hours + " hours of our own. Our assumption."]]);
+}
+
+/* ---- a link carries the changed numbers; nothing is stored or sent ---- */
+function save() {
+  const c = KEYS.filter(k => vals[k].some((v, i) => v !== INPUTS[k].v[i])).map(k => k + "=" + vals[k].join("_")), off = Object.keys(on).filter(k => !on[k]);
+  if (off.length) c.push("off=" + off.join("_"));
+  try { history.replaceState(null, "", c.length ? "#" + c.join("&") : location.pathname + location.search); } catch {}
+}
+function restore() {
+  fresh();
+  new URLSearchParams(location.hash.slice(1)).forEach((v, k) => { if (k === "off") v.split("_").forEach(p => { if (p in on) on[p] = false; }); else if (Object.hasOwn(INPUTS, k)) { const n = v.split("_").map(Number); if (n.length === 2 && n.every(x => Number.isFinite(x) && x >= 0 && x <= (INPUTS[k].unit === "%" ? 100 : 1e8))) vals[k] = n; } });
+}
+document.querySelectorAll("[name=case]").forEach(r => r.onchange = () => { now = +r.value; document.querySelectorAll(".num").forEach(i => i.show()); results(); });
+$("reset").onclick = () => { fresh(); save(); build(); results(); };
+$("link").onclick = async e => { const b = e.currentTarget, was = b.textContent; try { await navigator.clipboard.writeText(location.href); b.textContent = "Link copied"; } catch { b.textContent = "Copy it from the address bar"; } setTimeout(() => b.textContent = was, 2000); };
+onhashchange = () => { restore(); build(); results(); };
+restore(); build(); results();
+</script>
+</body>
+</html>
