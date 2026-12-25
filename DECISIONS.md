@@ -41,20 +41,20 @@ I turned down five ideas before this one ([DROPPED.md](bold-move/DROPPED.md)). S
 
 ## What I would never leave to an agent
 
-1. **Anything that leaves the company.** Every letter needs a person's name. Any later change turns it back into a draft.
-2. **Approving a replacement part.** An engineer does that. A wrong one can stop a product.
-3. **Promises.** Start dates belong to customer success. Audits, security and contracts belong to the people who answer for them.
-4. **The words "saved" and "passed".** The customer has to confirm them.
-5. **Judging its own ideas.** The agent called a childish online game its strongest idea for the bold move. It would have reached estimators, not buyers.
+1. **Judging its own ideas.** This matters most to me. The agent's favourite idea for the bold move was an online game. It would have reached estimators, not buyers. I said no.
+2. **Anything that leaves the company.** Every letter needs a person's name. Any later change turns it back into a draft.
+3. **Approving a replacement part.** An engineer does that. A wrong one can stop a product.
+4. **Promises.** Start dates belong to customer success. Audits, security and contracts belong to the people who answer for them.
+5. **The words "saved" and "passed".** The customer has to confirm them.
 6. **What people said.** Reviews and customer quotes come from people, or the field stays empty.
 
 ## Where it plugs into your stack
 
-Nothing is connected yet. I would do it in this order:
+Nothing is connected yet. I would start with GitLab, because then the radar and the checks run every day without my computer. The rest in this order:
 
 | Tool | What it does here |
 |---|---|
-| GitLab | Holds this repo. A daily job collects the news. The five checks run before any text goes live. |
+| GitLab | Holds this repo. One job collects the news every day. Another runs the five checks before any text goes live. |
 | Claude | Decides act, watch or ignore, and writes down why. The commands `/radar`, `/deal` and `/desk` exist today. |
 | Slack, through n8n | Each "act" goes to its owner, who says yes or no. Every no is saved, so we learn where the radar is wrong. |
 | HubSpot | The case number links invitation, letter and deal. Real deal numbers replace the guesses in the model. |
