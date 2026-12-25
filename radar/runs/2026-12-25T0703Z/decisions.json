@@ -1,0 +1,242 @@
+{
+ "judge": "Claude Opus 5.6 in Claude Code",
+ "decisions": [
+  {
+   "id": "51dd698484",
+   "verdict": "act",
+   "why": "On 21 December 2026 the US Department of Labor put electronics from Taiwan on its forced labor list for the first time. The list is a warning and bans nothing, but companies selling into the US can now expect customers to ask which parts come from Taiwan. The labor department's own page blocks automated reading, so the evidence is two Taiwanese news outlets quoting the list.",
+   "action": "Write a half-page answer for sales: what was listed, that it is not an import ban, and how an OEM can start by finding the Taiwan-made parts in its BOMs. First ask product what Luminovo shows on country of origin. Do not promise a forced labor check, because the public pages show only geo risk.",
+   "owner": "Product marketing, after a check with product",
+   "buyer": "Head of procurement or supplier compliance at OEMs that sell into the US",
+   "pipeline_effect": "Could give sales a new, dated reason to open Procurement Intelligence conversations with OEMs that sell into the US. Weak if product cannot show where parts come from.",
+   "evidence_url": "https://focustaiwan.tw/business/202612240006",
+   "quote": "added bicycles, electronics and textiles from Taiwan, bringing the total number of Taiwan-related categories on the list to four"
+  },
+  {
+   "id": "87dc0a543f",
+   "verdict": "act",
+   "why": "The EU chemicals agency's last scientific opinion on the PFAS restriction was published on 14 December 2026, so the file now moves to the European Commission. It is not law yet and exemptions are open, but the direction is a broad ban. Competitor Z2Data already advertises a PFAS check across a whole BOM. Luminovo's public pages name RoHS and REACH, not PFAS.",
+   "action": "Ask product whether PFAS data is available through the data partners. If yes, add one line and one screenshot to the compliance page. If no, give reps an honest answer for when a buyer compares Luminovo with Z2Data.",
+   "owner": "Product marketing, with product",
+   "buyer": "Procurement and compliance leads at OEMs that sell in the EU",
+   "pipeline_effect": "Could stop Procurement Intelligence deals from being lost on a PFAS question. New leads are possible only if the data is there.",
+   "evidence_url": "https://www.arnoldporter.com/en/perspectives/advisories/2026/12/latest-echa-committee-reports-confirm-direction-of-travel-on-eu-reach-pfas-restriction",
+   "quote": "On December 14, 2026, SEAC published its final opinion."
+  },
+  {
+   "id": "679e3b633f",
+   "verdict": "watch",
+   "why": "A second report, from Taiwan's Economic Daily News on 14 December, also has TSMC raising mature chip prices, by about 10% from January. Neither shows what buyers of finished parts will pay. Act when a chipmaker such as ST, NXP or Microchip sends a price notice for 2027."
+  },
+  {
+   "id": "94b5b8ea36",
+   "verdict": "watch",
+   "why": "Confirmed on KED Global's own site: about 800 billion won for the Busan plant, with construction due to start in the first quarter of 2027. New capacity will not ease the capacitor shortage soon, which supports the Crisis Desk example. Act if a capacitor maker announces allocation or longer lead times."
+  },
+  {
+   "id": "26de6e7ec5",
+   "verdict": "watch",
+   "why": "Says memory prices are five to six times their level of late 2025. One paywalled source, and about phones. Act when a second source confirms contract prices for industrial or automotive memory."
+  },
+  {
+   "id": "28fa40f925",
+   "verdict": "watch",
+   "why": "A compliance consultancy found missing parts or materials in about half of the BOMs it reviewed. Useful for content, but it is its own project files, not a survey. Act if we write a compliance page that needs a number."
+  },
+  {
+   "id": "d0a66c3ef5",
+   "verdict": "watch",
+   "why": "Same event as the PFAS act item. Act again when the Commission publishes its draft law."
+  },
+  {
+   "id": "b5b136d4bd",
+   "verdict": "watch",
+   "why": "Law firm article on customers claiming damages for late deliveries after a component shortage. Close to the Crisis Desk letter, but no court case or date was checked. Act if a real ruling turns up."
+  },
+  {
+   "id": "2a4ef7e7f5",
+   "verdict": "ignore",
+   "why": "Column on computing history."
+  },
+  {
+   "id": "9c8118c8dd",
+   "verdict": "ignore",
+   "why": "Holiday greeting."
+  },
+  {
+   "id": "20d2bf9179",
+   "verdict": "ignore",
+   "why": "Robot chip development deal. No effect on quoting or purchasing."
+  },
+  {
+   "id": "d85eb92813",
+   "verdict": "ignore",
+   "why": "Holiday reading for engineers."
+  },
+  {
+   "id": "0c6441b6b0",
+   "verdict": "ignore",
+   "why": "Spanish chip policy interview. Nothing buyers can use now."
+  },
+  {
+   "id": "73d145da73",
+   "verdict": "ignore",
+   "why": "Product award."
+  },
+  {
+   "id": "9a2be2c886",
+   "verdict": "ignore",
+   "why": "Foundry market share. The price side is covered by the foundry item on watch."
+  },
+  {
+   "id": "3e5cabed64",
+   "verdict": "ignore",
+   "why": "Year in review. The events in it are already covered."
+  },
+  {
+   "id": "a1c4d5a1c1",
+   "verdict": "ignore",
+   "why": "Interview about chip testing."
+  },
+  {
+   "id": "79bbac6cac",
+   "verdict": "ignore",
+   "why": "General AI market review."
+  },
+  {
+   "id": "e6bbe6ddc0",
+   "verdict": "ignore",
+   "why": "CEO ranking."
+  },
+  {
+   "id": "9b9b0803e4",
+   "verdict": "ignore",
+   "why": "Patent strategy for carmakers."
+  },
+  {
+   "id": "7f4baf1b3a",
+   "verdict": "ignore",
+   "why": "Display research."
+  },
+  {
+   "id": "25a75a4368",
+   "verdict": "ignore",
+   "why": "Outlook for networking chip vendors. No part, price or lead time to use."
+  },
+  {
+   "id": "53c9c7c3e0",
+   "verdict": "ignore",
+   "why": "Supplier search for memory test equipment."
+  },
+  {
+   "id": "d837b62de7",
+   "verdict": "ignore",
+   "why": "Results of one substrate maker."
+  },
+  {
+   "id": "0fb4505c9c",
+   "verdict": "ignore",
+   "why": "Investment fund news."
+  },
+  {
+   "id": "4f93e1830b",
+   "verdict": "ignore",
+   "why": "Phone chip design."
+  },
+  {
+   "id": "08e25086fc",
+   "verdict": "ignore",
+   "why": "Generated market report, off topic."
+  },
+  {
+   "id": "07405e88db",
+   "verdict": "ignore",
+   "why": "Repeats the seven-year memory contracts already on watch in run 2026-12-24T0819Z."
+  },
+  {
+   "id": "b7246ff25c",
+   "verdict": "ignore",
+   "why": "Medicine shortage. Search noise."
+  },
+  {
+   "id": "2127fb9299",
+   "verdict": "ignore",
+   "why": "CEO statement on robotics."
+  },
+  {
+   "id": "8a0f6c8139",
+   "verdict": "ignore",
+   "why": "Stock commentary."
+  },
+  {
+   "id": "c75056bee4",
+   "verdict": "ignore",
+   "why": "Generated market report, off topic."
+  },
+  {
+   "id": "097281db59",
+   "verdict": "ignore",
+   "why": "Generated market report."
+  },
+  {
+   "id": "cbe6d6304f",
+   "verdict": "ignore",
+   "why": "Shareholder payout news."
+  },
+  {
+   "id": "90ce2db357",
+   "verdict": "ignore",
+   "why": "Chip design startups in India. Not our buyers."
+  },
+  {
+   "id": "0c9d823a11",
+   "verdict": "ignore",
+   "why": "Cooking gas supply. Search noise."
+  },
+  {
+   "id": "cdcf874f1d",
+   "verdict": "ignore",
+   "why": "Oil shortage on a construction site. Search noise."
+  },
+  {
+   "id": "b1e4593b27",
+   "verdict": "ignore",
+   "why": "Theft at a Foxconn site. No reason for an EMS buyer to talk to us."
+  },
+  {
+   "id": "017dc281c6",
+   "verdict": "ignore",
+   "why": "Same PFAS event, written for the furnace industry."
+  },
+  {
+   "id": "dc7a9a59f0",
+   "verdict": "ignore",
+   "why": "Press release about shelving."
+  },
+  {
+   "id": "dfe3c0c901",
+   "verdict": "ignore",
+   "why": "Distributor video series."
+  },
+  {
+   "id": "bccfc8d124",
+   "verdict": "ignore",
+   "why": "Same PFAS event, written for compressor makers."
+  },
+  {
+   "id": "e5e0602420",
+   "verdict": "ignore",
+   "why": "Single product launch."
+  },
+  {
+   "id": "61f51f5ba9",
+   "verdict": "ignore",
+   "why": "Same PFAS event, from a campaign group."
+  },
+  {
+   "id": "b484feebc2",
+   "verdict": "ignore",
+   "why": "Same PFAS event, short trade press version."
+  }
+ ]
+}

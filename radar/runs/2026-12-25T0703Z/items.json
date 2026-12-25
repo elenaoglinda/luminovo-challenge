@@ -1,0 +1,569 @@
+{
+ "collected_at": "2026-12-25T07:03:13+00:00",
+ "sources": [
+  {
+   "source": "fedreg",
+   "fetched": 20,
+   "old": 18,
+   "seen": 2,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 0,
+   "new": 0,
+   "seconds": 0.5,
+   "error": null
+  },
+  {
+   "source": "electronicsweekly",
+   "fetched": 10,
+   "old": 0,
+   "seen": 7,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 0,
+   "new": 3,
+   "seconds": 0.3,
+   "error": null
+  },
+  {
+   "source": "eetimes",
+   "fetched": 10,
+   "old": 0,
+   "seen": 7,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 0,
+   "new": 3,
+   "seconds": 0.3,
+   "error": null
+  },
+  {
+   "source": "supplychaindive",
+   "fetched": 10,
+   "old": 0,
+   "seen": 10,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 0,
+   "new": 0,
+   "seconds": 0.1,
+   "error": null
+  },
+  {
+   "source": "digitimes",
+   "fetched": 35,
+   "old": 0,
+   "seen": 22,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 0,
+   "new": 13,
+   "seconds": 1.5,
+   "error": null
+  },
+  {
+   "source": "gnews-eol",
+   "fetched": 12,
+   "old": 0,
+   "seen": 12,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 0,
+   "new": 0,
+   "seconds": 0.4,
+   "error": null
+  },
+  {
+   "source": "gnews-shortage",
+   "fetched": 70,
+   "old": 0,
+   "seen": 12,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 43,
+   "new": 15,
+   "seconds": 0.5,
+   "error": null
+  },
+  {
+   "source": "gnews-ems",
+   "fetched": 14,
+   "old": 0,
+   "seen": 13,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 0,
+   "new": 1,
+   "seconds": 0.3,
+   "error": null
+  },
+  {
+   "source": "gnews-compliance",
+   "fetched": 10,
+   "old": 0,
+   "seen": 0,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 0,
+   "new": 10,
+   "seconds": 0.3,
+   "error": null
+  },
+  {
+   "source": "calcuquote-news",
+   "fetched": 5,
+   "old": 3,
+   "seen": 2,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 0,
+   "new": 0,
+   "seconds": 0.3,
+   "error": null
+  },
+  {
+   "source": "calcuquote-blog",
+   "fetched": 152,
+   "old": 0,
+   "seen": 152,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 0,
+   "new": 0,
+   "seconds": 2.0,
+   "error": null
+  },
+  {
+   "source": "z2data-news",
+   "fetched": 100,
+   "old": 91,
+   "seen": 9,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 0,
+   "new": 0,
+   "seconds": 0.6,
+   "error": null
+  },
+  {
+   "source": "z2data-insights",
+   "fetched": 13,
+   "old": 0,
+   "seen": 13,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 0,
+   "new": 0,
+   "seconds": 0.4,
+   "error": null
+  }
+ ],
+ "items": [
+  {
+   "id": "2a4ef7e7f5",
+   "source": "electronicsweekly",
+   "topic": "industry",
+   "title": "Fable: Lincolnshire Logic",
+   "url": "https://www.electronicsweekly.com/blogs/mannerisms/fable/fable-lincolnshire-logic-2026-12/",
+   "date": "2026-12-24",
+   "summary": "179 years ago, the son of a Lincolnshire shoemaker laid the foundations of IC design with a concept which reduced all logical statements to two discrete states. A stained glass […] The post Fable: Lincolnshire Logic appeared first on Electronics Weekly ."
+  },
+  {
+   "id": "9c8118c8dd",
+   "source": "electronicsweekly",
+   "topic": "industry",
+   "title": "Merry Christmas! But the Web never sleeps…",
+   "url": "https://www.electronicsweekly.com/blogs/electro-ramblings/digital-life/merry-christmas-but-the-web-never-sleeps-2026-12/",
+   "date": "2026-12-24",
+   "summary": "A quick post to wish all our readers a Merry Christmas and a Happy New Year! Note, however, that ElectronicsWeekly.com is not taking a break. The post Merry Christmas! But the Web never sleeps… appeared first on Electronics Weekly ."
+  },
+  {
+   "id": "20d2bf9179",
+   "source": "electronicsweekly",
+   "topic": "industry",
+   "title": "Renesas and Atom hook up for humanoid robot ICs",
+   "url": "https://www.electronicsweekly.com/news/business/renesas-and-atom-hook-up-for-humanoid-robot-ics-2026-12/",
+   "date": "2026-12-24",
+   "summary": "Renesas and Japanese robotics startup Atom are to co-develop chips for humanoid robots. “Semiconductors are one of the most critical components in determining the performance of humanoid robots,” says Atom […] The post Renesas and Atom hook up for humanoid robot ICs appeared first on Electronics Weekly ."
+  },
+  {
+   "id": "d85eb92813",
+   "source": "eetimes",
+   "topic": "industry",
+   "title": "What Do You Want to Build This Holiday?",
+   "url": "https://www.eetimes.com/what-do-you-want-to-build-this-holiday/",
+   "date": "2026-12-24",
+   "summary": "This holiday, hands-on building—from LEGO to Raspberry Pi—keeps AI-era engineering instincts sharp. The post What Do You Want to Build This Holiday? appeared first on EE Times ."
+  },
+  {
+   "id": "0c6441b6b0",
+   "source": "eetimes",
+   "topic": "industry",
+   "title": "Spain’s Tech Investment Chief Outlines a Photonics Strategy",
+   "url": "https://www.eetimes.com/spains-tech-investment-chief-outlines-a-photonics-strategy/",
+   "date": "2026-12-24",
+   "summary": "SETT general director Javier Ponce outlined Spain’s semiconductor strategy, emphasizing integrating its photonics capabilities with microelectronics, advanced packaging, and quantum markets ahead of European Chips Act 2.0. The post Spain’s Tech Investment Chief Outlines a Photonics Strategy appeared first on EE Times ."
+  },
+  {
+   "id": "73d145da73",
+   "source": "eetimes",
+   "topic": "industry",
+   "title": "Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia",
+   "url": "https://www.eetimes.com/microchip-pic32cm-pl10-mcu-wins-two-honors-at-the-2026-ee-awards-asia/",
+   "date": "2026-12-24",
+   "summary": "Microchip Technology Inc.’s PIC32CM PL10 microcontroller (MCU) recently received two product awards at the 2026 EE Awards Asia, winning “Best MCU/Driver IC of the Year” in both the Taiwan and Asia categories The post Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia appeared first on EE Times ."
+  },
+  {
+   "id": "26de6e7ec5",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "2026 review: How memory crunch is reshaping the phone market",
+   "url": "https://www.digitimes.com/news/a20261224VL224/2026-market-2025-shipments-samsung.html",
+   "date": "2026-12-25",
+   "summary": "Rising memory prices are squeezing smartphone makers and consumers at once. Memory prices in 2026 are five to six times their level at the end of the third quarter of 2025, according to DIGITIMES senior analyst Luke Lin, and global smartphone retail prices have risen about 20% since January. Brands are responding the same way: raising prices, cutting low-margin models and limiting production. Buye"
+  },
+  {
+   "id": "9a2be2c886",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "TSMC widens foundry lead as AI boom lifts rivals",
+   "url": "https://www.digitimes.com/news/a20261224VL227/revenue-tsmc-taiwan-market-2026.html",
+   "date": "2026-12-25",
+   "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) widened its lead over rivals in the third quarter of 2026, with revenue growing nearly twice as fast as that of other pure-play foundries as spending on artificial intelligence (AI) infrastructure surged."
+  },
+  {
+   "id": "3e5cabed64",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "2026 review: US and China tighten controls in escalating chip rivalry",
+   "url": "https://www.digitimes.com/news/a20261222VL228/2026-chips-design-manufacturing.html",
+   "date": "2026-12-24",
+   "summary": "The global chip and AI ecosystems are separating into two camps. This year saw the US continue to restrict China's access to its semiconductors, whether the chips were bound for the country or powering its AI models from outside it. Meanwhile, China continued its push for domestic tech firms to replace foreign ones and even limited exports of some of its technology."
+  },
+  {
+   "id": "a1c4d5a1c1",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Interview: Faster chip iterations squeeze validation cycles; Keysight's David Lo says data transmission is AI's scaling bottleneck",
+   "url": "https://www.digitimes.com/news/a20261218PD225/data-keysight-chips-design-market.html",
+   "date": "2026-12-24",
+   "summary": "AI computing is moving beyond single chips to system-level architectures that span racks and even data centers, and high-speed interconnects have become a critical bottleneck. The AI market is noisy and product cycles keep getting shorter. Against that backdrop, David Lo, president and general manager of Keysight Technologies Taiwan, spoke with DIGITIMES about the pain points of system-level valid"
+  },
+  {
+   "id": "79bbac6cac",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "2026 review: From selling intelligence to work, AI agents promise productivity revolution, but can the economics keep up?",
+   "url": "https://www.digitimes.com/news/a20261221VL222/2027-tech-outlook-ai-agent-data-demand-openai-software.html",
+   "date": "2026-12-24",
+   "summary": "In 2026, the artificial intelligence (AI) industry's competitive battleground shifted from developing models capable of generating sophisticated responses to building systems capable of executing complex tasks. As AI agents gained access to enterprise data, software applications, and computing environments, they began reshaping both enterprise productivity and the economics of software."
+  },
+  {
+   "id": "e6bbe6ddc0",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "MediaTek's Rick Tsai named as one of 2026's top-performing CEOs",
+   "url": "https://www.digitimes.com/news/a20261224VL230/mediatek-rick-tsai-2026-performance-earnings.html",
+   "date": "2026-12-24",
+   "summary": "MediaTek's Rick Tsai has been listed as among the world's top 10 CEOs according to performance on the S&P1200 based on shareholder returns this year. His appearance on the list illustrates the successful transformation of the chipmaker known for smartphone silicon to the lucrative AI data center market."
+  },
+  {
+   "id": "9b9b0803e4",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "BlackBerry's playbook: How Western automakers could cash in on patents",
+   "url": "https://www.digitimes.com/news/a20261224PD217/blackberry-iphone-patent-automakers-business.html",
+   "date": "2026-12-24",
+   "summary": "After the iPhone upended its phone business, BlackBerry made a decisive move: it sold 32,000 noncore legacy patents to fund its transformation. In the third quarter, revenue at its automotive software unit, QNX, hit a record high. Germany's auto industry, by contrast, is short of cash amid the shift to EVs and competition from China, and is stuck in a cycle of layoffs and plant closures. Automaker"
+  },
+  {
+   "id": "7f4baf1b3a",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Physical AI could extend stretchable display tech to robot e-skin",
+   "url": "https://www.digitimes.com/news/a20261224PD228/technology-display-robot-foldable-automotive.html",
+   "date": "2026-12-24",
+   "summary": "Display technology is advancing from foldable and rollable designs toward stretchable displays. As automotive displays and physical AI applications gain momentum, free-form displays may become a next-generation human-machine interface, while related stretchable electronic technologies may extend to electronic skin (e-skin) for robots. Mechanical reliability, signal transmission, and compatibility "
+  },
+  {
+   "id": "25a75a4368",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Networking chip vendors have two growth drivers despite shaky chip demand outlook",
+   "url": "https://www.digitimes.com/news/a20261224PD224/2026-demand-growth-market-revenue.html",
+   "date": "2026-12-24",
+   "summary": "As 2026 draws to a close, chipmakers are still broadly downbeat about demand in 2027. Memory remains in short supply and keeps getting more expensive, forcing smartphone and PC brands to raise prices and cut low-end models, and consumer demand is cooling as a result."
+  },
+  {
+   "id": "53c9c7c3e0",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "SK Hynix seeks Korean probe card suppliers as HBM demand surges",
+   "url": "https://www.digitimes.com/news/a20261224VL225/sk-hynix-hbm-probe-card-demand-probe.html",
+   "date": "2026-12-24",
+   "summary": "SK Hynix is reportedly stepping up efforts to qualify South Korean suppliers of probe cards used in high-bandwidth memory (HBM) production, as rising demand for AI chips stretches component supplies and threatens to slow the company's expansion."
+  },
+  {
+   "id": "d837b62de7",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Polytronics says embedded die substrates deliver 6x performance, TCLAD orders strong",
+   "url": "https://www.digitimes.com/news/a20261224PD222/polytronics-technology-subsidiary-performance-embedded-2026.html",
+   "date": "2026-12-24",
+   "summary": "After five years of restructuring, Polytronics Technology's US subsidiary TCLAD has shown significant operational improvement since 2026 and is expected to stop weighing on the group's overall performance and become one of its next growth drivers. Polytronics expects its 2026 earnings to reach a nearly five-year high, with growth momentum continuing into 2027 as both its protection component and t"
+  },
+  {
+   "id": "679e3b633f",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Taiwan foundry utilization tops 90%, TSMC and UMC raise prices",
+   "url": "https://www.digitimes.com/news/a20261224PD225/tsmc-expansion-capacity-umc-taiwan.html",
+   "date": "2026-12-24",
+   "summary": "Continued expansion of AI data centers has driven demand for advanced and mature process nodes, as well as advanced packaging, lifting utilization across Taiwan's foundry industry quarter by quarter since early 2026. Overall utilization had exceeded 90% by year-end, with some facilities fully loaded."
+  },
+  {
+   "id": "0fb4505c9c",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "SK Hynix commits US$10 billion to AI, chip fund",
+   "url": "https://www.digitimes.com/news/a20261224VL212/sk-hynix-investment-2027-manufacturing-demand.html",
+   "date": "2026-12-24",
+   "summary": "SK Hynix has approved a US$10 billion investment in an artificial intelligence (AI) and semiconductor fund for 2027, expanding its investments beyond memory manufacturing as surging demand for AI chips drives record profits."
+  },
+  {
+   "id": "94b5b8ea36",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "Samsung Electro-Mechanics to invest $600 mn in Busan MLCC expansion to meet AI demand - KED Global",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1uY1IyU19tM0E0d1VuZWVvU015ZExUX0FTYmRxOWVtV3dHRDlHZkVLSENVRDQ1cmRhRWVKTG9CRHJqX2xrYlI0MXY4Ynd4Sk50SVRzeF9wRjFCUHp6NTAyYlRnY0FWT3VjTFRTY28tOA?oc=5",
+   "date": "2026-12-25",
+   "summary": "Samsung Electro-Mechanics to invest $600 mn in Busan MLCC expansion to meet AI demand KED Global"
+  },
+  {
+   "id": "4f93e1830b",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "Samsung Cuts Exynos 2700 Heat With New Chip Layout - THE ELEC, Korea Electronics Industry Media",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9FM0ZNVS1LSlJlLUU1RXBNaGFKbEgwaW1CTnBzQTlqbm5oTUZ3UzMzRDJjRTBQbGM5M0Z6MnZESE9mRHVFY015UF9kNHd3ZzlsVEpabWxMSFpoSkt1czFydVZVV25QZjg?oc=5",
+   "date": "2026-12-25",
+   "summary": "Samsung Cuts Exynos 2700 Heat With New Chip Layout THE ELEC, Korea Electronics Industry Media"
+  },
+  {
+   "id": "08e25086fc",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "Manifold Valve Systems Market Gains Ground by 2035 as Factory Automation and Semiconductor Capacity Expand - IndexBox",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbllkZDZUS0c1V3dHOXRPTTVNRzlXN3pOeFpkNHFIMFp6RHBzUnVtSFJudHg1QjFPM0tfODJUUllHVVdfaHdycWFVcm1VbW9QQnd0Szg5cjQtV0JDMUl5OFRhN3hHcU8yN1NjZnRkbkN0X0NpTlZSNkQ4ampTRWJtcEhBOElRSlYybC1pTFQ2MlZNUjY1Rkxpa1lUdW9oU1RSb3F3QWR5NUdHeWpjS1psSjJKMGFXeFJXMk1fX2MwaExCZlFfbVkzMEE4R3F1QXVFd0E?oc=5",
+   "date": "2026-12-25",
+   "summary": "Manifold Valve Systems Market Gains Ground by 2035 as Factory Automation and Semiconductor Capacity Expand IndexBox"
+  },
+  {
+   "id": "07405e88db",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "AI memory chip demand drives seven-year supply agreements - KarloBag.eu",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaHpXX3AyY0plM3NCZW1iSXNla3NSSFVSd3hFMXZTOS1sTmxJY1VZUFowTFRjN3l2b1hDVXllbDJSN3NrQXJ6T3pKMjQweEh5bmUzQk04cUI3aUxzdUtpbFBRMWcyaklrYnNQOHREdEpqNGlhaU9PMWpMS3Jvd2ExTzhWUk1QUmgxSVE4dlR2cUw4UXB4TEV0ZElYczFPNkFWTUx1RzlyMjdZS3pFLVlPNktOSFRqWm1xejB2Z0xR?oc=5",
+   "date": "2026-12-25",
+   "summary": "AI memory chip demand drives seven-year supply agreements KarloBag.eu"
+  },
+  {
+   "id": "b7246ff25c",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "Women scramble for refills as estrogen patch supply issues continue longer than expected - WVIR",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVGJwSFVmc29RQzU4TXFjNjVNd1hNaWFTeFBEYVR5cmFOQUtpWkNPei1SWmdXblJpTXZmM19ZbFl5cGZPc3lEdzhDa3c1V2NtOU91bm0wem9MTWhzQmVnVGhmbS1VWFpuaTl1ci1ZV0NGNDNQc0JPVFJpWEY4WVF1UkQ5anA1cjFLY2JjdW5vcFpJVkRCUWpqejNWSUR6QzlFUUhKaDAzbjVzNkVuNHdLSEd3emhIaW_SAcsBQVVfeXFMUDVRVExIS0ZxWUpTUS1uZ09Od0dQOUhqZ0daV29yVWJ4Z2o2SWE5ci1xcFpkN21LSWUyQTZpYVRzcmxTQVlkWnowMXVic01talkwZjE5VXBYM2JKcWV0Q1BraUduR3BEVGRCMTJ3RTJHWFdKeVNqY200WDdLdmtlczZSUVRHRDF2cGtZclFFWEYtLXhqM0Z0ZFhpT0xoaERmQnd5QmItZWdTSUFTUDFXZFFNZlh1X25EUkdwbE5ZWllJZ2RzTkd3RGxEWDg?oc=5",
+   "date": "2026-12-24",
+   "summary": "Women scramble for refills as estrogen patch supply issues continue longer than expected WVIR"
+  },
+  {
+   "id": "2127fb9299",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "LG CEO Says Manufacturing Expertise Will Accelerate Physical AI - THE ELEC, Korea Electronics Industry Media",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HS0Y5a0wzb2lUMy00ckhDLVZDd1dlQ2d3cDJvVUJLSTNLdUFIUUlPbVgtdEctTmJVNmFTZjd2Y3NSMG03NzFoYW5kS0FPQ2lwNEJvbVFJVjNwNkNqcmtQSHB0b1ljTnc?oc=5",
+   "date": "2026-12-24",
+   "summary": "LG CEO Says Manufacturing Expertise Will Accelerate Physical AI THE ELEC, Korea Electronics Industry Media"
+  },
+  {
+   "id": "8a0f6c8139",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "Micron Has Soared 171% This Year, but Memory Fears Linger. What Will It Take to Get MU Stock Back to $800? - 24/7 Wall St.",
+   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPOFJSUE9UQ0wzRl95OXpFZWNjajVmUTlnS09XZGVJY0NQU1V1TXh4VU5UT1NzcVViUks2SFJRc05LbHJoMlV5dnhuVnMwZjZjcjNxQkFGOTI0QUhsODk5Y1R4OEt3SDdvbGs3ekFyMjI4ZG5QalNEZzN4YWREaHZlMDdYUC1TZjFzYlIyQ0poYm1nNUh4ckRLTjA4dm5pMGhEQ0hlYWRDeF82d2VLNHlTMW1hcWRLWE5CN0kxMDBXa3hSTng1S2xkTGozRldwRkZ6VTRYdXFsa1lPTE4xS183ZkdQY0NtOXhISWZld2xkejJUNHFMSi14Qk1QOVFPNjFUX2FQQ0VhQXpIendx?oc=5",
+   "date": "2026-12-24",
+   "summary": "Micron Has Soared 171% This Year, but Memory Fears Linger. What Will It Take to Get MU Stock Back to $800? 24/7 Wall St."
+  },
+  {
+   "id": "c75056bee4",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "World Automated Hardness Testers - Market Analysis, Forecast, Size, Trends and Insights - IndexBox",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMHQtYkR0d2JDRi1WREc4X2JDU0VZN0t4YXlXR2xSOTR2YUI2b01HRnBTVWNhWWhGbHYxbmtEMXRxVk1zcDlmRFBkX3ZZLXZsNmR0cVlhQ0hUdXJqTGdqNUk4STVuX2tFR25uaWpFYlJZb2IxMWFHbjJBT1N1UUJ5LWE3eUplWXlOMW5lS09nMU1mbHNrS0pnM0FTVTdSZlN4QkdZeU1hMTB6ajZueFFrc0xIWk9iUUdERTBFekVMd01zMEV3dTJSQkstZVNSUDlRSmI4?oc=5",
+   "date": "2026-12-24",
+   "summary": "World Automated Hardness Testers - Market Analysis, Forecast, Size, Trends and Insights IndexBox"
+  },
+  {
+   "id": "097281db59",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "Gas Discharge Tube GDT Arresters Market in Indonesia: Size, Trends and Forecast to 2035 - IndexBox",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQM2FUVlQzbWZmT08tUG9IdE5ibWpDMTJBWjQ5UV9JSHpDX19QQkV6MW93TjFRV1lqYWRtd09HV25xNE1VQk14YzA0cHlXSWkwQzlNVVh2OUhua3BuNk1uNGpVOXZVbEdFQ05iMEJXb1VUUDlkVXNYa3U2RnRQcTR2LVdFU1JpSGVkd01oVTItaU9nLUE0M3BiNE9FMEtCdnF0WGp3UFUyLU8zUjFqdGdFU2FTT0d1MU95Qkhzb3pXWWU?oc=5",
+   "date": "2026-12-24",
+   "summary": "Gas Discharge Tube GDT Arresters Market in Indonesia: Size, Trends and Forecast to 2035 IndexBox"
+  },
+  {
+   "id": "b5b136d4bd",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "French Customer Claims Damages for Late or Missed Deliveries After a Component Shortage: How to Prove Force Majeure or Limit What You Owe - Reda KOHEN",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNR1dJWnVwd25rT3pKTWpBZHFuSmdzY2dyZWxPYTVybE1YdXg1S2QyY2JSY2xjVlAyTDROanRzNHdBeGNJNzJSMnRwQnpHV0NDbDlsR3c4NXZOUFpMZnU5RnBUNUg0X3V0NmdKYXhDUG81QU1QMTZPOVZkeVJINnZERzZhUjBZanFaMFloRzdOZUlPSGIyUkZaanE0X1ZGMnZCdnJiaXJpMEVOMkJkXzZ1S0pVb210MGQyTzFwSk1qRQ?oc=5",
+   "date": "2026-12-24",
+   "summary": "French Customer Claims Damages for Late or Missed Deliveries After a Component Shortage: How to Prove Force Majeure or Limit What You Owe Reda KOHEN"
+  },
+  {
+   "id": "cbe6d6304f",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "Samsung Shareholders May Get a New Year's Gift as 75 Trillion Won Return Looms - Seoul Economic Daily",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPa3BmbG5WWlpEUi11TFRvN2lGLTA3N1hkd0h6dE1LV1A1WU03c1hYZFBCTEtLN2R5V205Mjl3LW4wTVl6cXM3VDlSYmR1SktjbEpESktFeWlfMFNBLWxtTUhvTmNEY01UaHo2X2VabmlQdVFIYkFEQ0ZDejZHNUxHRFFiRXJsNk9JaUhKLU5UQ2xqd2pGdDM4?oc=5",
+   "date": "2026-12-24",
+   "summary": "Samsung Shareholders May Get a New Year's Gift as 75 Trillion Won Return Looms Seoul Economic Daily"
+  },
+  {
+   "id": "90ce2db357",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "Indian Chip Design Startups Seek Taiwan Liaison Desk to Resolve Supply Chain Delays - Sahi",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTTNDZVZxMVc3NFFaS2h2MGlBdFJjcnE1Q2FmeS1HSkJ3OUtUUW9nUEkzNHNOM1NWSFAwNG41SDZTdk9YZm9IbEt6aWg1YUl4S3VCNl9hQnRjYjBRX3RKanNMX20xdmYyZW9BenJVM3NYQ0lHZjVQcWVSS01aTDlNWXd6QzdxcVlGLVVxZjlIREp1Mnd5TGxreC0tUDhhSmlzckQxc3NBM2gzOTBXYWc?oc=5",
+   "date": "2026-12-24",
+   "summary": "Indian Chip Design Startups Seek Taiwan Liaison Desk to Resolve Supply Chain Delays Sahi"
+  },
+  {
+   "id": "0c9d823a11",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "Restaurants panic as parts of Mumbai see gas supply cut - Mumbai Mirror",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTTAxNUhTVEtrOU5lZk9VVF9PbHcyVHJ2TmZ0Qkx3SzJZWVprMldhcGxrdklPOFF1Rk56aEw4RGNFY25ITFd5STZMd21xZmV5OURNZGJZT1h0RFlwVl9hcU95NkFoZVlHVG1XcTYxTEhwQzl5eTJwb3RCbkQ2R3ZIWUtBYjM5cFNBN05DSXdqRU85WERPN3laa0FjYVRQRjVJd3FUbThyWQ?oc=5",
+   "date": "2026-12-24",
+   "summary": "Restaurants panic as parts of Mumbai see gas supply cut Mumbai Mirror"
+  },
+  {
+   "id": "cdcf874f1d",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "Oil shortage threatens progress at the APEC mega-project in Phu Quoc. - Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTWY3R01CcGtMYnhFN3VlMEZSNkk2Z1djREpsem04RDdvVjRmWnkwSXhaMmExamduMFVMYUhhZFNQMVQwX25jYTFmNkVUNHg3clNtNjJWamRnb3R3N1hhVk1lMWNxR2hwWUtKM3NKNmtfd0J1NlNrT3Q0dHhtYUlnZFN0RUJqdjdBc1c5TTZRSUI?oc=5",
+   "date": "2026-12-24",
+   "summary": "Oil shortage threatens progress at the APEC mega-project in Phu Quoc. Vietnam.vn"
+  },
+  {
+   "id": "51dd698484",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "US Department of Labor Updates Forced Labor List, Adding Three New Taiwan Product Categories - VOCO News",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBnTnBEWE1ReVk2cE41eWtGT2Q5aEV5bDhjY3lVZWwxVzd5SWhmT0NYMFJsZUo1YmNlVUZPX1BQYVo3d1dJckFWaUZkSXBNNDVVMXJjS3Vmc2szNzVVVE9MbzVnS20zOUcxQ2F0V3N3cE5YYzNndzRfWXBFcw?oc=5",
+   "date": "2026-12-24",
+   "summary": "US Department of Labor Updates Forced Labor List, Adding Three New Taiwan Product Categories VOCO News"
+  },
+  {
+   "id": "b1e4593b27",
+   "source": "gnews-ems",
+   "topic": "EMS market",
+   "title": "Nvidia Chips Worth USD 600,000 Go Missing From Foxconn Facility, Likely Reached China; 10 Staffer Fired - The Daily Jagran",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNeWEyQVk5VTRiWE44akp4d3c5SVo4Q3pMb0FlbUt2clk5dkZQU09TVmx3WFVvSkdybTluUTlBdFQtUVE1SU1PN2tMQlh6a3ViMmlvYllYNE1Zd2I5WXRJZk01UlZHclB6QzF3N2xmd0dHOWF6Mk9hWUllSjA1WmUzRG9JU09OSzVQdnBYNW01R003T2hrMDF2WkU5Z3MxSHQ5ZVBfdmZkeDdoUV9fcldsWlB6c1VVTTItX0VON2lVMk9va1JFTDRZT0dadi1lUWFCNzRwMVdHX20zZnM3Q1FmeXlKLWNJUk80bWJwdkNET0JPZHY3ZVNXWGtHWHE5SlRzTFdwSGZjc9IBjgJBVV95cUxOS0gzYjFocTVVNGt3Zkx4Z2Zxc0oxNUFPa1pHMHR6cGJOejM1UFpRQ05tcy1EelN6QmlDT3NyY01zSlpaaVhkdmhIU2NqRW1kOXdXME1oLTd2THJMakJiVkVVVGdHTU14SlhLMDdsaFVZVUQ3enlUVjFldXM1MWZraTc2cVA2dHNKMjFocDFZblNtdGxub0lnR19ReTlUWE1ZMkFlN3FON1h0TFdpMHdhZExlbV95WmhzSjJZVERDbGw0ZmtraGNXZHpFem9SY0tCWVV3VUcwTHRXVEp2VWs3bjZrc1RmRkNZN0ZhTk9KR01WTFFGa3NyNGNmOUhTVzJpOGJ6Uko1VmxGMlN0ZUE?oc=5",
+   "date": "2026-12-18",
+   "summary": "Nvidia Chips Worth USD 600,000 Go Missing From Foxconn Facility, Likely Reached China; 10 Staffer Fired The Daily Jagran"
+  },
+  {
+   "id": "87dc0a543f",
+   "source": "gnews-compliance",
+   "topic": "compliance",
+   "title": "Latest ECHA Committee Reports Confirm Direction of Travel on EU REACH PFAS Restriction, Next Step to European Commission - Arnold & Porter",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQb1RtVmhRakNLbWZIQnEwWHVXdjF1UkFuTUtIWjcyVU84RjcxUmwtYkFieDRJQ1NpN29XMEhmcE5yaDRneHRId0xxM2dFYXhod2tKV0gwZUJPb29iLThtMzE5M3M0amxWZEowT1lteWQwSVBURTFkQlA2YWctZUZfTTZWZzVhZlhzbVNzcldQanYwS21pRS14VkQ5VEp5V1p2MVFnQkFoLXBFWXljN0ljRm14OXVkVUxuTEFzT2lHeXctWkdhamhZNEVYU2NMdUlVVnZjYkdpRGpPNldGaHFqWGF2WHA?oc=5",
+   "date": "2026-12-21",
+   "summary": "Latest ECHA Committee Reports Confirm Direction of Travel on EU REACH PFAS Restriction, Next Step to European Commission Arnold & Porter"
+  },
+  {
+   "id": "d0a66c3ef5",
+   "source": "gnews-compliance",
+   "topic": "compliance",
+   "title": "ECHA Sends Final RAC and SEAC Opinions on Proposed PFAS Restriction to the EC - The National Law Review",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWWktMVQ0X29DMWV3M0k2VVRuZEtHNWdKazZHYXh1STh2bXZ2dDJ6VG9tN2lwdWtYcG13MzVaTUU2dGZIWDZzQm1NaTVleFkydE1uRFc4LTVLN2w5OU8wWThaYUZxekFiTmFSeUo3cGhPS2wyeFJLTnhwMndZSXVHZTNNUDBJODF4ejVDZVVlTXFfbkJsR3N1bkFQSjBwVTBWT3fSAacBQVVfeXFMTnBNMlJJS1dLeFpiN1c0cmhOSU9qN2JfaDlvNlN4MVdnc0dwNkduUVRkLWlvUVpXTTZEd0dYSWk4SDhVbE9iS2FCWF9tV2w1ZHBBQXlWWjRLQlowMzZBNXEwODRZVUJxakRhX0MzcmM4N0todVliNGg1RnNMcl9GaVl6TVNRN1UtSUNsOG1EOUlicjZ4TU5pZjhzNlYxX251Rk8tcXdHS0E?oc=5",
+   "date": "2026-12-21",
+   "summary": "ECHA Sends Final RAC and SEAC Opinions on Proposed PFAS Restriction to the EC The National Law Review"
+  },
+  {
+   "id": "017dc281c6",
+   "source": "gnews-compliance",
+   "topic": "compliance",
+   "title": "ECHA Backs EU-Wide PFAS Restriction Including F-Gases - Refindustry",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZnhuNUlvNEhsZXNYY2VIZTVITlpGS2RyWHVmdkZZa0kxclh2WWlkd0o1YVBaMVIzenZoenpmRGd1OWh4cFlxeVA1Rlc1dlBIbjdNOEQ3RWhIVEp6dGpXMDBmZzQ2Nk40RlRycFlRenB3VzUtLUtCMUxWNHZ6dy1jc3IyNkZnVXVFTFpn?oc=5",
+   "date": "2026-12-21",
+   "summary": "ECHA Backs EU-Wide PFAS Restriction Including F-Gases Refindustry"
+  },
+  {
+   "id": "dc7a9a59f0",
+   "source": "gnews-compliance",
+   "topic": "compliance",
+   "title": "HEDA SHELVES Warehouse Racking System: Understanding CE, ISO 9001:2015 and RoHS Certifications - EIN News",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZWRVOTVKVkdpZFhlb09wY25CUXBZTE51MURuMU1tYmJ1MnR0aUhnX2hhWDBTbUJsQWpMdDdack0tTnhtQVZ0dDN0VDVwNy1oUktES3lFM0pDWXdzbDdtTkNjUXluaVJUVnZrOG9mZ01XdGRzMnhCb3hhNHpWMDlMMnZaTERybnVCcE44a1VIWXdRYlc4V2Q2c21sci1icDhHUXBQS0dvc2tYSURpVERwSHN3TnVHYzEzcVdZLVNtNzNYdUdST2IyTDJrUDZpQlU?oc=5",
+   "date": "2026-12-21",
+   "summary": "HEDA SHELVES Warehouse Racking System: Understanding CE, ISO 9001:2015 and RoHS Certifications EIN News"
+  },
+  {
+   "id": "dfe3c0c901",
+   "source": "gnews-compliance",
+   "topic": "compliance",
+   "title": "DigiKey Video Series Spotlights Aerospace & Space Electronics - Design News",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQk9mNW11cE9LMVRlNGdsbXVPMG9NV1ZpZ2JZa3Rjd2FvVlF2MWhyRDFwZDB0X3B1cGtsLUV3Wmw1UnE4dWdXYzdlSURuMnViQ0tIVXd1UW9leDN3ZFNnQ0NyVXBSWXlfekNfalo4bms5V3FYa0ZTRGJDczQyaWNLVkVUck1lbEYwSlNjWEV6OUNyRVhoOGd6WDhIRkgxZVE?oc=5",
+   "date": "2026-12-17",
+   "summary": "DigiKey Video Series Spotlights Aerospace & Space Electronics Design News"
+  },
+  {
+   "id": "28fa40f925",
+   "source": "gnews-compliance",
+   "topic": "compliance",
+   "title": "What 375 projects reveal - Electronic Products & Technology",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBjZ29YZl85U3M0QzRaMHhuZG55MVlwWUJXaG1YUDVUQ2dFU3puYTBiM29Ddy05MDlYUjZHQmRpcFFYbEtIWk5acWZ6X0ZmRno3UWcyQ2VIaExoMkQzZUVyNFJPMA?oc=5",
+   "date": "2026-12-17",
+   "summary": "What 375 projects reveal Electronic Products & Technology"
+  },
+  {
+   "id": "bccfc8d124",
+   "source": "gnews-compliance",
+   "topic": "compliance",
+   "title": "EU advances PFAS restrictions, with exemptions possible for compressor components - CompressorTECH²",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONXROY1gyZ29Ec2tJS1lvYlNOVUx5YUhTSlpYYmFaU0RKOWFfSGFnUmJyTzFRVEJOS2ZqTHVvamREVGNfNEJoRWpnVGgwclpnX2E2amw3dXZ6WDlHYVJKcFJtX21DanE2TmViYm9yZlJXb1BiMFNUbGR2VHIwSFFuWWtOajdPRDlxUmFia0trWTdSQ2R0QzU2ZHFMY0c5TGZIUk5yZHp1MjBRNzE0UnNNYzBhdWktRmJMVkM3eF9lQ1ZtVDl6aUt1RG5Da0VPUQ?oc=5",
+   "date": "2026-12-16",
+   "summary": "EU advances PFAS restrictions, with exemptions possible for compressor components CompressorTECH²"
+  },
+  {
+   "id": "e5e0602420",
+   "source": "gnews-compliance",
+   "topic": "compliance",
+   "title": "Vishay PAL Thin Film Resistor Offers 2W Power in Compact PCB Design - Electronics Media",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdFE1alNSbTltYzlQbmhwRHJNS2NfTExNSkZXRk9ma2dsTnYzSWhlSU1hQWVuT04zNXoyUjlFQkM5TkRXazYycmNSR2lXM1N5c1hZend3YzcwQ2tNbUdNT1lMMG5xWFN1SE9vUDVldUdMSUppN2s0cFpLc3dtUEV4Wg?oc=5",
+   "date": "2026-12-16",
+   "summary": "Vishay PAL Thin Film Resistor Offers 2W Power in Compact PCB Design Electronics Media"
+  },
+  {
+   "id": "61f51f5ba9",
+   "source": "gnews-compliance",
+   "topic": "compliance",
+   "title": "Support for EU-wide restriction on ‘forever chemicals’ – and F-gases must be part of it - eia-international.org",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNHhiYm1ETFVVeWZyMFlvOWRNNkR6b1dpSl9PUzBaVFhyX0U2TmJ6N2FGczVyYTB2WHo2RDhodWU2QUE4amZMdUpyelRwWmpoc1dsT1Z6Ykh6ZnozSkFjdlVVNl92cUhVODY3YVhUZTY4S3p0MEVGZlNpYnZsTDZ4akU5RnB6TnFJSERPMDVhREt0a3M3T3MyOS1VN1AxWjNhYk9HQmVCbE1vcHkxcDNLem1pdWJnQmJ0TUZV?oc=5",
+   "date": "2026-12-15",
+   "summary": "Support for EU-wide restriction on ‘forever chemicals’ – and F-gases must be part of it eia-international.org"
+  },
+  {
+   "id": "b484feebc2",
+   "source": "gnews-compliance",
+   "topic": "compliance",
+   "title": "European Chemicals Agency on PFAS Restriction Proposal - CHEManager",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMHNnVTZsdXl1TGY1X2k2SXpGdkUwQ21kaWJSblI0N1hpUTIyeEZRVC00M3ZVOEVBbjZyei1NdDJRV180aHM2YUx2NnFkM3BkdExTbDU3X054LXRpaVcydFVac18xTkdJbW5NMUxGeDctZWszV1pOd1FLR1lTWk9WMnNMZUtWNWh1UUo2Rms1VE5WR1lNcklJ?oc=5",
+   "date": "2026-12-14",
+   "summary": "European Chemicals Agency on PFAS Restriction Proposal CHEManager"
+  }
+ ],
+ "baseline": []
+}
