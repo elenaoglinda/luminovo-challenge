@@ -1,6 +1,6 @@
 # The Crisis Desk
 
-Tested on 24 December 2026. Status: passes with four changes. The lead example moved from Nexperia to the ceramic capacitor shortage (see "Second test"). Chosen as the bold move and built as version 1 on 24 December 2026. Version 2 followed on 25 December. One of the two reviews is still open.
+Tested on 24 December 2026. Status: passes with four changes. The lead example moved from Nexperia to the ceramic capacitor shortage (see "Second test"). Chosen as the bold move and built as version 1 on 24 December 2026. Version 2 followed on 25 December. Both reviews are done.
 
 ## Version 1
 
@@ -28,9 +28,9 @@ Put in a parts list and a crisis. The desk sorts every part, looks up live stock
 - The safety margin of 5 times the need is our assumption. It can be changed on the page.
 - Reserving a place before a crisis is not built yet. It belongs to the launch plan.
 
-## Version 2, one review open
+## Version 2
 
-Two sources of change: gaps we found ourselves, and the content lead's reaction. What we took from it and what we refused is in [REVIEWS.md](REVIEWS.md). The product engineer has not seen it yet.
+Two sources of change: gaps we found ourselves, and the content lead's reaction. What we took from it and what we refused is in [REVIEWS.md](REVIEWS.md). The product engineer had nothing to add or change.
 
 **Three pages instead of one**
 
@@ -51,6 +51,7 @@ Two sources of change: gaps we found ourselves, and the content lead's reaction.
 **What the second day showed:** on 24 December the distributor had 110 pieces of the scarcest capacitor. On 25 December it had 1,005. The letter went from 55 deliverable units to 502. The second part went from 3,845 pieces to 19,045 and is no longer at risk. So a letter is only true for its date, and the next update is part of the promise.
 
 **Still open**
+- An engineer has to check the suggested backup part. The product engineer's "OK" does not say that this was done.
 - A native speaker who works in purchasing has to read all German pages. A lawyer has to read the invitation.
 - We do not know if the findings page leads to more second meetings. So the impact model still uses the same numbers.
 - The findings page checks the crises on file, not the whole parts list. In real use, Luminovo's own data should do that.

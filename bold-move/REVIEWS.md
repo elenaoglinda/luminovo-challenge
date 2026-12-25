@@ -1,10 +1,12 @@
 # Two reviews of the Crisis Desk
 
-**Status: one of two done.** The content lead reacted on 25 December 2026. The product engineer has not been asked yet. Quotes are word for word from what the reviewer sent. What we make of them is ours.
+**Status: both done.** The content lead and the product engineer reacted on 25 December 2026. Quotes are word for word from what the reviewer sent. What we make of them is ours.
 
-The brief asks for version 1, the reactions of two people and version 2. Version 1 is frozen in `v1/`. The gaps we found ourselves are already closed (see "Version 2, one review open" in `CRISIS-DESK.md`). What changed because of a review is listed below.
+The brief asks for version 1, the reactions of two people and version 2. Version 1 is frozen in `v1/`. The gaps we found ourselves are already closed (see "Version 2" in `CRISIS-DESK.md`). What changed because of a review is listed below.
 
-## How a review runs (10 minutes)
+## How we planned a review (10 minutes)
+
+Both reviewers answered quickly, over Christmas, so neither review ran this way. The plan is still right for the next one.
 
 1. Send [the version 1 letter](v1/letter.pdf), with one sentence: "A manufacturer sends this to its own customer, who asked if they can still deliver." The first review showed that this has to be said. Explain nothing else.
 2. Ask what they think it is and who sends it. Write down their first answer.
@@ -44,21 +46,20 @@ The brief asks for version 1, the reactions of two people and version 2. Version
 
 ## Product engineer
 
-Questions:
+| | |
+|---|---|
+| Date | 25 December 2026, passed on in one sentence |
+| Reaction | It is OK. They have nothing to add or change. |
+| What they saw | Not noted |
+| Our three questions | Not answered |
+
+We changed nothing because of this review.
+
+**What it does not tell us.** An "OK" is not a technical check. These three questions stay open, and an engineer has to answer them before a real letter goes out:
 1. Which finding in the letter is wrong, or could be?
 2. What would you check before you approve the backup part?
 3. Which data in our own product should replace the single distributor?
 
-| | |
-|---|---|
-| Date | |
-| First reaction, in their words | |
-| Answer 1 | |
-| Answer 2 | |
-| Answer 3 | |
-| What we change, and why | |
-| What we do not change, and why | |
+## What we learned from both
 
-## After the second review
-
-Make the changes, print the pages again into `v2/`, and replace "one review open" in `CRISIS-DESK.md`.
+The content lead's reaction changed the most, because it showed a misunderstanding. Neither reviewer is a buyer. The next person to ask is a head of procurement, with their own parts list.

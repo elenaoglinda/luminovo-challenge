@@ -2,7 +2,7 @@
 
 Four parts that work as one system: the radar finds a reason to talk, the sales tool and the battlecard bring proof, the Crisis Desk asks for a parts list, and the impact model shows what it could earn.
 
-Still open: three radar runs, the second review and the video. What was decided and why: [DECISIONS.md](DECISIONS.md), two pages.
+Still open: three radar runs and the video. What was decided and why: [DECISIONS.md](DECISIONS.md), two pages.
 
 ## Running in 10 minutes
 
@@ -75,7 +75,7 @@ Open `sales/index.html` in a browser. It works offline and needs no install. Ent
 - To add a crisis, type `/desk` in Claude Code with a radar item or a news link.
 - Just want to read? In `bold-move/v2/`: the letter, the findings page and the front of the posted invitation, each in English and German. The first version is in `bold-move/v1/`.
 - Who gets it, when and for how much: `bold-move/launch-plan.pdf`, one page.
-- Why this idea, how it was tested and what is still open: `bold-move/CRISIS-DESK.md`. What the first reviewer said, what we changed and what we refused: `bold-move/REVIEWS.md`. The second review is still open.
+- Why this idea, how it was tested and what is still open: `bold-move/CRISIS-DESK.md`. What two reviewers said, what we changed and what we refused: `bold-move/REVIEWS.md`.
 
 ## Use the battlecard
 
