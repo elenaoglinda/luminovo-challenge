@@ -51,13 +51,14 @@ Open `sales/index.html` in a browser. It works offline and needs no install. Ent
 3. Choose a CSV parts list, or copy the table from Excel and paste it. It needs a header row and a column with the makers' part numbers. English and German headers work.
 4. Choose English or German for the letter, and add the case number from the invitation.
 5. Check the parts it flags, add your name and approve the letter. Then print it or save it as a PDF.
+6. Open the tab "Findings for you". It is the page for the buyer: what else is at risk, and what nobody has checked yet.
 
 - Only part numbers leave your computer, to look up stock. Nothing is stored.
 - `python3 bold-move/desk/check.py` tests the rules, the crisis facts, the stock lookup and the server. The rule tests need Node.js or a Mac.
 - To add a crisis, type `/desk` in Claude Code with a radar item or a news link.
-- Just want to read the letter? Open `bold-move/v2/letter-en.pdf` or `letter-de.pdf`. The first version is in `bold-move/v1/`.
+- Just want to read? In `bold-move/v2/`: the letter, the findings page and the front of the posted invitation, each in English and German. The first version is in `bold-move/v1/`.
 - Who gets it, when and for how much: `bold-move/launch-plan.pdf`, one page.
-- Why this idea, how it was tested and what is still open: `bold-move/CRISIS-DESK.md`. The two outside reviews are prepared in `bold-move/REVIEWS.md` and not done yet.
+- Why this idea, how it was tested and what is still open: `bold-move/CRISIS-DESK.md`. What the first reviewer said, what we changed and what we refused: `bold-move/REVIEWS.md`. The second review is still open.
 
 ## Use the battlecard
 
@@ -76,7 +77,7 @@ Start with `messaging/AUDIT.md`. Open `messaging/section.html` in a browser to s
 
 - The Crisis Desk reads stock at one distributor, LCSC. A part that is sold out there may be available elsewhere. In real use, Luminovo's own supplier data should replace it.
 - It reads CSV files and pasted tables, not Excel files.
-- No native speaker has checked its German letter yet.
+- No native speaker has checked its German pages yet.
 - The impact model rests on public averages and on our own guesses. Nobody has tested the Crisis Desk with a buyer.
 - The sales tool recognizes objections by their wording. An unusual phrase can be missed or misread, so it always shows how it understood the buyer.
 - It uses 17 of the 32 case study pages. The others mostly repeat the same proof about faster quotes.

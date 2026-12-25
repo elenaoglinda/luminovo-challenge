@@ -78,5 +78,25 @@ ok("both languages reach the same verdict", cases.map(x => { const a = run(...x,
 ok("no English left in the German letter", cases.map(x => { const b = de(...x, { next: "D" }), t = plain(b.c, b.L).replace(/https?:\S+/g, "").replace(/\(?100V X7R 1206\)?/g, ""); return (ENGLISH.exec(t) || [""])[0]; }), cases.map(() => ""));
 ok("every fact has a German version", CRISES.every(c => c.de && c.facts.every(f => f.de)), true);
 
+// the findings page for the buyer
+const page = (text, crisis, stock, extra) => { const r = run(text, crisis, stock, extra); r.o = otherCrises(r.c, {}); r.F = findings(r.c, r.j, r.o); return r; };
+const M = H + "C1 C2,2,Samsung,CL31B225KCHSNNE,\nC3,1,Samsung,CL10A105KA8NNNC,\nD1,1,Nexperia,BSS84AK-215,\nR1,1,Yageo,RC0603FR-0710KL,\n";
+const MS = [live("CL31B225KCHSNNE", "Samsung", 1005), live("CL10A105KA8NNNC", "Samsung", 9e6), live("BSS84AK-215", "Nexperia", 9e6)];
+const f1 = page(M, caps, MS);
+ok("findings: title", f1.F.title, "We checked two ceramic capacitors in your pump. One deserves a closer look.");
+ok("findings: need and stock, no claim about lost production", f1.F.table[0].found, "You need 2,000. The distributor lists 1,005. That is enough for 502 of 1,000 units.");
+ok("findings: the other crisis is checked too", [f1.F.also.length, f1.F.also[0].items], [1, ["One is in stock but has no confirmed second maker: BSS84AK-215."]]);
+ok("findings: counts only what no check covered", [f1.F.unchecked, f1.F.next.head], [1, "One part type is still unchecked"]);
+ok("findings: the picture shows the risks of both checks", [f1.F.view.riskPieces, f1.F.view.rows.map(r => r.state)], [3, ["short", "covered", "single", "out"]]);
+ok("findings: stock it could not find is not called safe", page(M, caps, MS.slice(0, 2)).F.also[0].items, ["One more line may be affected, but could not be checked."]);
+ok("findings: says when nothing was checked", page(M, caps, []).F.title, "We could not check the ceramic capacitors in your pump yet.");
+ok("findings: nothing at risk", page(H + "C3,1,Samsung,CL10A105KA8NNNC,", caps, [MS[1]]).F.title, "We checked one ceramic capacitor in your pump. There is enough stock today.");
+ok("findings: always warns that production is not judged", cases.every(x => page(...x).F.limits.some(t => /does not show that your production will stop/.test(t))), true);
+ok("findings: names the contact, or says one will follow", [page(M, caps, MS, { contact: "A. Rep, 123" }).F.next.call, f1.F.next.call], ["Your contact: A. Rep, 123.", "Your contact at Luminovo will suggest a date."]);
+ok("findings: a long risk list is cut, and says so", (() => { const many = Array.from({ length: 6 }, (_, i) => "CL31B225KCHSNN" + i), r = page(H + many.map((m, i) => "C" + i + ",1,Samsung," + m + ",").join("\n"), caps, many.map(m => live(m, "Samsung", 5))); return [r.F.table.length, r.F.notes]; })(), [4, ["2 more are in the letter to your customer."]]);
+ok("findings: same shape in German, no English left", cases.concat([[M, caps, MS]]).map(x => { const a = page(...x), b = page(...x, { lang: "de" }); const t = plainFindings(b.c, b.F).replace(/https?:\S+/g, "").replace(/\(?100V X7R 1206\)?/g, ""); return [a.F.table.length === b.F.table.length && a.F.also.length === b.F.also.length && a.F.notes.length === b.F.notes.length && a.F.limits.length === b.F.limits.length, (ENGLISH.exec(t) || [""])[0]]; }), cases.concat([1]).map(() => [true, ""]));
+ok("the CRM note carries what the findings page adds", handover(f1.c, f1.j, f1.F).note.includes("Also checked, Nexperia parts: One is in stock but has no confirmed second maker: BSS84AK-215.\nNot checked: 1 part type"), true);
+ok("the letter says who asked", [plain(f1.c, f1.L).includes("You asked if we can still deliver your 1,000 units."), plain(g.c, g.L).includes("Sie haben gefragt, ob wir Ihre Bestellung noch liefern können.")], [true, true]);
+
 print(bad ? bad + " of " + done + " rule tests failed" : "OK: " + done + " rule tests passed");
 if (bad) throw new Error("rule tests failed");

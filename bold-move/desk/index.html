@@ -92,12 +92,31 @@ details ul{margin:8px 0 0;padding:0;list-style:none;display:grid;gap:6px;font-si
 .lpart b{font-weight:500;overflow-wrap:anywhere;display:block}
 .lpart span{color:var(--muted);font-size:14px}
 .sign{border-top:1px solid var(--ink);padding-top:12px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px}
+.tabs{display:flex;gap:4px;border-bottom:1px solid #bfb2ac}
+.tabs button{border:0;border-radius:6px 6px 0 0;padding:11px 14px;font-size:15px;color:var(--muted)}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--paper)}
+
+/* the findings page: Luminovo's own sheet, so nobody mistakes it for the customer's letter */
+.findings .band{background:var(--ink);color:var(--paper);margin:-44px -48px 0;padding:32px 48px 34px;border-bottom-right-radius:56px;display:grid;gap:20px}
+.band .lhead{font-size:14px;color:#e4d9d5}
+.band .lhead strong{font-size:19px;color:var(--paper)}
+.band .stamp{color:var(--ink);background:var(--lime)}
+.findings .rows b{font-weight:500}
+.findings .rows p{border-top:1px solid var(--line);padding:9px 0}
+.findings .rows p:first-child{border-top:0;padding-top:0}
+.findings .rows span{color:var(--muted);font-size:14px}
+.findings .src{font-size:14px;color:var(--muted)}
+.findings .meet{background:var(--lime);border-radius:8px;padding:16px 20px;display:grid;gap:8px}
+.findings .meet h3{font-size:21px;line-height:26px;margin:0}
+.findings .meet b{font-weight:500}
+.findings .trust{font-size:13.5px;color:var(--muted)}
+.findings .trust h3{color:var(--ink);font-size:15px;margin-bottom:3px}
 .foot{max-width:1240px;margin:0 auto;padding:0 24px 48px;font-size:14px;color:var(--muted)}
 
 @media(max-width:1020px){.wrap{grid-template-columns:minmax(0,1fr);gap:44px}.side{position:static}.top{grid-template-columns:minmax(0,1fr);border-bottom-right-radius:48px}}
-@media(max-width:560px){.wrap{padding:28px 16px 48px}.top{padding:32px 16px 28px}.letter{padding:26px 20px}.grid{grid-template-columns:minmax(0,1fr)}.lpart{grid-template-columns:minmax(0,1fr)}.letter h2{font-size:24px}.answer{font-size:17px}.foot{padding:0 16px 32px}.lhead{flex-direction:column-reverse;gap:12px}}
-@page{size:A4;margin:14mm 17mm}
-@media print{body{background:#fff;print-color-adjust:exact;-webkit-print-color-adjust:exact}.top,.steps,.foot,.actions{display:none!important}.wrap{display:block;padding:0;max-width:none}.side{position:static;display:block}.letter{box-shadow:none;padding:0;gap:11px;font-size:9.8pt;line-height:1.36}.letter li a{white-space:nowrap}.letter h2{font-size:20pt}.letter h3{font-size:12pt;margin-bottom:5px}.letter ul{gap:3px}.lpart{padding:8px 0}.answer{font-size:13pt}.lpart,.sign,.letter figure{break-inside:avoid}.lpart{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}.lhead{flex-direction:row}}
+@media(max-width:560px){.wrap{padding:28px 16px 48px}.top{padding:32px 16px 28px}.letter{padding:26px 20px}.findings .band{margin:-26px -20px 0;padding:24px 20px 26px;border-bottom-right-radius:40px}.grid{grid-template-columns:minmax(0,1fr)}.lpart{grid-template-columns:minmax(0,1fr)}.letter h2{font-size:24px}.answer{font-size:17px}.foot{padding:0 16px 32px}.lhead{flex-direction:column-reverse;gap:12px}}
+@page{size:A4;margin:12mm 17mm}
+@media print{body{background:#fff;print-color-adjust:exact;-webkit-print-color-adjust:exact}.top,.steps,.foot,.actions,.tabs{display:none!important}.findings .band{margin:0;padding:14px 18px 16px;gap:10px;border-radius:0 0 34px 0}.band h2{font-size:19pt}.findings .meet{padding:10px 14px;gap:4px;break-inside:avoid}.findings .meet h3{font-size:14pt;margin:0}.findings .rows p{padding:6px 0}.findings .rows span,.findings .src{font-size:9.2pt}.findings .trust{font-size:8.8pt}.findings .trust h3{font-size:10pt}.wrap{display:block;padding:0;max-width:none}.side{position:static;display:block}.letter{box-shadow:none;padding:0;gap:11px;font-size:9.8pt;line-height:1.36}.letter li a{white-space:nowrap}.letter h2{font-size:20pt}.letter h3{font-size:12pt;margin-bottom:5px}.letter ul{gap:3px}.lpart{padding:8px 0}.answer{font-size:12.4pt}.lpart,.sign,.letter figure{break-inside:avoid}.lpart{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}.lhead{flex-direction:row}}
 </style>
 </head>
 <body>
@@ -166,12 +185,18 @@ details ul{margin:8px 0 0;padding:0;list-style:none;display:grid;gap:6px;font-si
   <section class="sales">
    <h2>For sales, after the letter</h2>
    <blockquote id="say"></blockquote>
+   <label class="f" style="margin-bottom:16px">Luminovo contact, shown on the findings page<input class="in" id="contact" autocomplete="off" maxlength="80" placeholder="Name and phone number"></label>
    <button type="button" id="copyNote">Copy note for the CRM</button>
   </section>
  </div>
 
  <div class="side">
-  <article class="letter" id="letter" aria-label="The letter"></article>
+  <div class="tabs" role="tablist" aria-label="Which page to show">
+   <button type="button" role="tab" id="tabLetter" aria-controls="letter" aria-selected="true">Letter to your customer</button>
+   <button type="button" role="tab" id="tabFindings" aria-controls="findings" aria-selected="false" tabindex="-1">Findings for you</button>
+  </div>
+  <article class="letter" id="letter" role="tabpanel" aria-labelledby="tabLetter"></article>
+  <article class="letter findings" id="findings" role="tabpanel" aria-labelledby="tabFindings" hidden></article>
   <div class="row actions"><button type="button" id="print">Print or save as PDF</button><button type="button" id="copy">Copy as text</button></div>
  </div>
 </main>
@@ -179,6 +204,7 @@ details ul{margin:8px 0 0;padding:0;list-style:none;display:grid;gap:6px;font-si
 
 <script src="crises.js"></script>
 <script src="engine.js"></script>
+<script src="findings.js"></script>
 <script src="saved.js"></script>
 <script>
 const $ = id => document.getElementById(id);
@@ -192,11 +218,13 @@ const EXAMPLE = {
   solar: { en: "solar charge controller", de: "Solarladeregler", file: "solar-charge-controller.csv" },
 };
 let list = null, stock = {}, options = {}, own = {}, pick = {}, ticked = {}, approved = null, checked = null, fromSave = false, job = 0;
+let note = { say: "", note: "" };
+let extra = null; // stock for the other crises on file; null until it is looked up
 
 /* ---- the case as the page knows it now ---- */
 const crisisNow = () => $("crisis").value === "other" ? otherMaker($("maker").value.trim() || "this maker") : CRISES.find(c => c.id === $("crisis").value);
 const caseNow = () => ({ lines: list ? list.lines : [], crisis: crisisNow(), units: Math.max(1, Math.floor(+$("units").value) || 1), margin: Math.max(1, +$("margin").value || 1), stock, own, pick, checked: checked ? moment(checked) : "", approved: approved && { ...approved, date: day(approved.date) },
-  lang: $("lang").value, caseNo: $("caseNo").value.trim(),
+  lang: $("lang").value, caseNo: $("caseNo").value.trim(), contact: $("contact").value.trim(),
   product: $("product").value.trim() || "product", sender: $("sender").value.trim() || "Your company", customer: $("customer").value.trim() || "Your customer",
   date: day(new Date()), next: $("next").value ? day(new Date($("next").value + "T12:00")) : "" });
 
@@ -210,7 +238,7 @@ async function check() {
   const me = ++job, c = caseNow();
   if (!list) return;
   if (c.crisis.id === "other" && !$("maker").value.trim()) { $("status").textContent = "Type the chip maker first."; $("maker").focus(); return; }
-  stock = {}; options = {}; pick = {}; ticked = {}; approved = null; checked = null; fromSave = false;
+  stock = {}; options = {}; pick = {}; ticked = {}; approved = null; checked = null; fromSave = false; extra = null;
   const parts = toCheck(list.lines, c.crisis);
   $("run").disabled = true;
   $("status").textContent = parts.length ? "Checking " + plural(parts.length, "part", "parts") + "…" : "";
@@ -230,6 +258,17 @@ async function check() {
   $("run").disabled = false;
   $("status").textContent = parts.length ? (fromSave ? "Saved check shown." : "Checked live, " + moment(checked, "en") + ".") : "No part in this list is involved.";
   draw();
+  await checkOthers(me);
+}
+/* the findings page also runs the other crises on file. If this lookup fails, those parts count as not checked. */
+async function checkOthers(me) {
+  const parts = [...new Set(CRISES.flatMap(x => toCheck(list.lines, x)))].filter(p => !stock[flat(p)]), got = {};
+  let found = [];
+  try { if (fromSave) throw 0; for (let i = 0; i < parts.length; i += 50) found.push(...(await ask("api/stock", { parts: parts.slice(i, i + 50) })).parts); }
+  catch { found = fromSave ? parts.map(p => SAVED.stock[flat(p)]).filter(Boolean) : []; }
+  if (me !== job) return;
+  found.forEach(f => got[flat(f.part)] = f);
+  extra = got; draw();
 }
 async function findBackups(me) {
   const c = caseNow();
@@ -267,11 +306,14 @@ const count = rows => rows.reduce((n, r) => n + r.qty, 0);
 function draw() {
   const c = caseNow(), j = judge(c);
   drawCrisis(c); drawTop(j); drawParts(c, j); drawLetter(c, j);
+  const seen = list && extra && (checked || !j.scope.some(r => r.part)), others = seen ? otherCrises(c, extra) : [];
+  drawFindings(c, seen ? findings(c, j, others) : null);
+  note = handover(c, j, seen ? findings({ ...c, lang: "en" }, j, others) : null);
   const left = groups(j).filter(g => !ticked[g.id]).length, who = $("name").value.trim() && $("role").value.trim(), named = $("product").value.trim(), ready = list && !$("run").disabled && (checked || !j.scope.some(r => r.part));
   $("approve").disabled = !!approved || !ready || left > 0 || !who || !named || fromSave;
   $("approve").textContent = approved ? "Approved" : "Approve the letter";
   $("todo").textContent = approved ? "Any change turns it back into a draft." : !ready ? "Check the parts first." : fromSave ? "A letter needs a live stock check before it can be approved. Start desk.py." : [left ? plural(left, "part", "parts") + " still to check" : "", named ? "" : "name the product", who ? "" : "add your name and role"].filter(Boolean).join(", ").replace(/^./, x => x.toUpperCase()) + (left || !who || !named ? "." : "");
-  $("say").textContent = "“" + handover(c, j).say + "”";
+  $("say").textContent = "“" + note.say + "”";
 }
 function drawCrisis(c) {
   $("makerBox").hidden = $("crisis").value !== "other";
@@ -358,7 +400,7 @@ function drawLetter(c, j) {
   head.append(from, el("span", "stamp" + (c.approved ? " ok" : ""), c.approved ? T.ok : T.draft)); a.append(head);
   a.append(el("h2", "", L.title));
   if (!list || (j.scope.some(r => r.part) && !checked)) { a.append(el("p", "answer", list ? "The answer appears here once the parts are checked." : "The answer appears here once you put in a parts list.")); return; }
-  a.append(el("p", "answer", L.answer.text));
+  a.append(el("p", "answer", L.asked + " " + L.answer.text));
   const fig = el("figure"), b = el("div", "board"); board(b, j, 4.2); fig.append(b, el("figcaption", "", T.picture(c, j.pieces, j.riskPieces, count(j.covered)))); a.append(fig);
   const part = (t, items) => { if (!items.length) return; const s = el("section"); s.append(el("h3", "", t)); const u = el("ul"); items.forEach(x => u.append(typeof x === "string" ? el("li", "", x) : x)); s.append(u); a.append(s); };
   if (L.table.length) {
@@ -370,6 +412,28 @@ function drawLetter(c, j) {
   part(H.facts, L.facts.map(f => { const li = el("li", "", f.t + " "); li.append(link(f.by, f.url)); return li; }));
   if (L.next) a.append(el("p", "", L.next));
   const s = el("div", "sign"); s.append(el("span", "", c.approved ? T.by(c.approved) : T.notYet), el("span", "", L.made)); a.append(s);
+}
+
+function drawFindings(c, F) {
+  const a = $("findings"), P = PAGE[c.lang] || PAGE.en; a.textContent = ""; a.lang = c.lang;
+  const band = el("div", "band"), head = el("div", "lhead"), from = el("div");
+  from.append(el("strong", "", P.from), P.to + " " + c.sender, el("br"), c.date + (c.caseNo ? ", " + P.ref + " " + c.caseNo : ""), el("br"), P.re(c));
+  head.append(from, el("span", "stamp", P.draft)); band.append(head); a.append(band);
+  if (!F) { a.append(el("p", "answer", list ? "The findings appear here once the parts are checked." : "The findings appear here once you put in a parts list.")); return; }
+  band.append(el("h2", "", F.title));
+  const source = f => { const p = el("p", "src", f.t + " "); p.append(link(f.by, f.url)); return p; };
+  if (F.table.length || F.notes.length || F.fact) {
+    const s = el("section", "rows");
+    F.table.forEach(t => { const p = el("p"); p.append(el("b", "", t.part), " ", el("span", "", t.about), el("br"), t.found + " " + t.alt); s.append(p); });
+    F.notes.forEach(t => s.append(el("p", "", t))); if (F.fact) s.append(source(F.fact)); a.append(s);
+  }
+  F.also.forEach(x => { const s = el("section"), u = el("ul"); s.append(el("h3", "", x.head)); x.items.forEach(t => u.append(el("li", "", t))); s.append(u); if (x.fact) { const p = source(x.fact); p.style.marginTop = "6px"; s.append(p); } a.append(s); });
+  const fig = el("figure"), b = el("div", "board"); board(b, F.view, 3.4); fig.append(b, el("figcaption", "", F.picture)); a.append(fig);
+  const m = el("section", "meet"); m.append(el("h3", "", F.next.head), el("p", "", F.next.text), el("b", "", F.next.call)); a.append(m, source(F.proof));
+  const t = el("section", "trust"); t.append(el("h3", "", P.limits), el("p", "", F.limits.join(" "))); a.append(t);
+}
+function show(which) {
+  [["tabLetter", "letter"], ["tabFindings", "findings"]].forEach(([t, p]) => { const on = p === which; $(t).setAttribute("aria-selected", on); $(t).tabIndex = on ? 0 : -1; $(p).hidden = !on; });
 }
 
 /* ---- input ---- */
@@ -403,13 +467,16 @@ $("paste").onchange = () => { if ($("paste").value.trim() && load($("paste").val
 ["units", "margin"].forEach(i => $(i).onchange = async () => { ticked = {}; approved = null; draw(); await findBackups(job); draw(); $("status").textContent = ""; });
 // an example product is translated with the letter; a name you typed yourself is left alone
 $("lang").onchange = () => { const v = $("product").value, k = Object.values(EXAMPLE).find(x => x.en === v || x.de === v); if (k) $("product").value = k[$("lang").value]; approved = null; draw(); };
+$("contact").oninput = () => draw(); // only on the findings page, so the letter stays approved
+$("tabLetter").onclick = () => show("letter"); $("tabFindings").onclick = () => show("findings");
+["tabLetter", "tabFindings"].forEach((t, i, all) => $(t).onkeydown = e => { if (!/^Arrow(Left|Right)$/.test(e.key)) return; const o = $(all[1 - i]); o.click(); o.focus(); });
 ["product", "sender", "customer", "next", "caseNo"].forEach(i => $(i).oninput = () => { approved = null; draw(); });
 ["name", "role"].forEach(i => $(i).oninput = () => { approved = null; draw(); });
 $("approve").onclick = () => { approved = { name: $("name").value.trim(), role: $("role").value.trim(), date: new Date() }; draw(); };
 $("print").onclick = () => print();
 async function copyText(b, t) { const was = b.textContent; try { await navigator.clipboard.writeText(t); b.textContent = "Copied"; } catch { b.textContent = "Copy failed"; } setTimeout(() => b.textContent = was, 1800); }
-$("copy").onclick = e => { const c = caseNow(), j = judge(c); copyText(e.currentTarget, plain(c, letter(c, j))); };
-$("copyNote").onclick = e => { const c = caseNow(); copyText(e.currentTarget, handover(c, judge(c)).note); };
+$("copy").onclick = e => { const c = caseNow(), j = judge(c); copyText(e.currentTarget, $("findings").hidden || !extra ? plain(c, letter(c, j)) : plainFindings(c, findings(c, j, otherCrises(c, extra)))); };
+$("copyNote").onclick = e => copyText(e.currentTarget, note.note);
 example("battery");
 </script>
 </body>

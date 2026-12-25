@@ -1,6 +1,6 @@
 # The Crisis Desk
 
-Tested on 24 December 2026. Status: passes with four changes. The lead example moved from Nexperia to the ceramic capacitor shortage (see "Second test"). Chosen as the bold move and built as version 1 on 24 December 2026. Version 2 is in progress. The two reviewers have not seen it yet.
+Tested on 24 December 2026. Status: passes with four changes. The lead example moved from Nexperia to the ceramic capacitor shortage (see "Second test"). Chosen as the bold move and built as version 1 on 24 December 2026. Version 2 followed on 25 December. One of the two reviews is still open.
 
 ## Version 1
 
@@ -28,9 +28,17 @@ Put in a parts list and a crisis. The desk sorts every part, looks up live stock
 - The safety margin of 5 times the need is our assumption. It can be changed on the page.
 - Reserving a place before a crisis is not built yet. It belongs to the launch plan.
 
-## Version 2, in progress
+## Version 2, one review open
 
-These changes close gaps we found ourselves. The reactions of the two reviewers are not in yet. They belong in [REVIEWS.md](REVIEWS.md), and version 2 is finished only after them.
+Two sources of change: gaps we found ourselves, and the content lead's reaction. What we took from it and what we refused is in [REVIEWS.md](REVIEWS.md). The product engineer has not seen it yet.
+
+**Three pages instead of one**
+
+| Page | From, to | Job |
+|---|---|---|
+| Letter: [English](v2/letter-en.pdf), [German](v2/letter-de.pdf) | The manufacturer, to its customer | Answer "can you still deliver?" |
+| Findings: [English](v2/findings-en.pdf), [German](v2/findings-de.pdf) | Luminovo, to the buyer | Show what else is at risk and what nobody checked, and get the second meeting |
+| Invitation: [front of the posted letter](v2/invitation.pdf) | Luminovo, to a company that does not know us | Get one parts list. It shows 2,000 capacitors at their real size, and how many were in stock. |
 
 | Gap in version 1 | Now |
 |---|---|
@@ -38,12 +46,14 @@ These changes close gaps we found ourselves. The reactions of the two reviewers 
 | No way to follow a letter to a deal | A case number is on the letter and in the note for the CRM: [letter-en.pdf](v2/letter-en.pdf) |
 | No plan for who gets a place | Decided in the [launch plan](launch-plan.html): 300 chosen companies, 20 places, one round |
 
-**How we know the English letter did not get worse:** 480 test letters came out word for word the same as with the version 1 code (commit 6500575).
+**How we know the English letter did not get worse:** apart from the new first sentence, 480 test letters came out word for word the same as with the version 1 code (commit 6500575).
 
 **What the second day showed:** on 24 December the distributor had 110 pieces of the scarcest capacitor. On 25 December it had 1,005. The letter went from 55 deliverable units to 502. The second part went from 3,845 pieces to 19,045 and is no longer at risk. So a letter is only true for its date, and the next update is part of the promise.
 
 **Still open**
-- A native speaker who works in purchasing has to read the German letter.
+- A native speaker who works in purchasing has to read all German pages. A lawyer has to read the invitation.
+- We do not know if the findings page leads to more second meetings. So the impact model still uses the same numbers.
+- The findings page checks the crises on file, not the whole parts list. In real use, Luminovo's own data should do that.
 - One distributor, backups only for ceramic capacitors, and our own safety margin, as in version 1.
 
 ## The test before building

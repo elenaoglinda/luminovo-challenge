@@ -160,7 +160,7 @@ const german = n => num(n).replace(/,/g, "."), times = x => x.toFixed(1);
 const TXT = {
   en: {
     n: num, thing: c => ({ one: c.thing[0], many: c.thing[1] }), subject: c => c.subject,
-    title: (c, s) => s + ": can we still deliver the " + c.product + "?", re: () => "",
+    title: (c, s) => s + ": can we still deliver the " + c.product + "?", re: () => "", asked: c => "You asked if we can still deliver your " + num(c.units) + (c.units === 1 ? " unit." : " units."),
     order: n => num(n) + " units",
     backup: (risk, picked) => { const them = risk === 1 ? "the part at risk" : "the " + risk + " parts at risk";
       return picked === risk ? (risk === 1 ? " We have found a possible backup for the part at risk, and our engineers are checking it." : " We have found a possible backup for each of the " + risk + " parts at risk, and our engineers are checking them.")
@@ -192,7 +192,7 @@ const TXT = {
   },
   de: {
     n: german, thing: c => c.de, subject: c => c.de.subject,
-    title: (c, s) => s + ": Können wir noch liefern?", re: c => "Produkt: " + c.product + ", " + german(c.units) + (c.units === 1 ? " Einheit" : " Einheiten"),
+    title: (c, s) => s + ": Können wir noch liefern?", re: c => "Produkt: " + c.product + ", " + german(c.units) + (c.units === 1 ? " Einheit" : " Einheiten"), asked: () => "Sie haben gefragt, ob wir Ihre Bestellung noch liefern können.",
     order: n => german(n) + (n === 1 ? " Einheit" : " Einheiten"),
     backup: (risk, picked) => picked === risk ? (risk === 1 ? " Für das gefährdete Teil haben wir einen möglichen Ersatz gefunden. Unsere Technik prüft ihn." : " Für jedes der " + risk + " gefährdeten Teile haben wir einen möglichen Ersatz gefunden. Unsere Technik prüft ihn.")
       : picked ? " Für " + picked + " der " + risk + " gefährdeten Teile haben wir einen möglichen Ersatz. Für die übrigen suchen wir noch."
@@ -258,12 +258,12 @@ function letter(c, j) {
   if (at && j.scope.length) limits.push(T.stock(at));
   if (j.scope.length) limits.push(j.scope.some(r => r.own) ? T.ownYes : T.ownNo);
   if (c.crisis.scope.kind === "maker" && j.scope.length) limits.push(T.origin);
-  return { title: T.title(c, T.subject(c.crisis)), re: T.re(c), answer: answerOf(c, j), table, fine, limits,
+  return { title: T.title(c, T.subject(c.crisis)), re: T.re(c), asked: T.asked(c), answer: answerOf(c, j), table, fine, limits,
     facts: c.crisis.facts.map(f => ({ ...f, t: c.lang === "de" ? f.de : f.t })), next: c.next ? T.next(c.next) : "", made: T.made + (c.caseNo ? ". " + T.ref + " " + c.caseNo : "") };
 }
 
 function plain(c, L) {
-  const T = words(c), H = T.head, out = [c.sender, c.date, "", T.to + ": " + c.customer, ...(L.re ? [L.re] : []), "", L.title, "", L.answer.text, ""];
+  const T = words(c), H = T.head, out = [c.sender, c.date, "", T.to + ": " + c.customer, ...(L.re ? [L.re] : []), "", L.title, "", L.asked, L.answer.text, ""];
   if (L.table.length) out.push(H.attention, ...L.table.map(t => "- " + t.part + " (" + t.about + "): " + t.found + " " + t.doing), "");
   if (L.fine.length) out.push(H.fine, ...L.fine.map(t => "- " + t), "");
   if (L.limits.length) out.push(H.limits, ...L.limits.map(t => "- " + t), "");
@@ -274,12 +274,13 @@ function plain(c, L) {
   return out.join("\n");
 }
 
-/* ---- what sales can use after the letter: only what the check found. Always in English, for the CRM ---- */
-function handover(c, j) {
+/* ---- what sales can use after the letter: only what the check found. Always in English, for the CRM.
+   F: the findings page in English, if there is one ---- */
+function handover(c, j, F) {
   const inScope = j.scope.filter(r => r.part), makers = [...new Set(inScope.map(makerOf).filter(Boolean))];
   const only = c.crisis.scope.kind === "ceramic" && inScope.length > 2 && makers.length === 1;
   const say = only ? "All " + inScope.length + " " + c.crisis.thing[1] + " in this product come from " + makers[0] + ". How many of your other products depend on the same maker?"
     : j.risk.length ? plural(j.risk.length, "part is", "parts are") + " at risk in this one product. Which of your other products use the same " + (j.risk.length === 1 ? "part" : "parts") + "?"
     : "This took one parts list. How long would it take you to answer the same question for all your products?";
-  return { say, note: [...(c.caseNo ? ["Case: " + c.caseNo] : []), "Source: Crisis Desk, " + c.crisis.name, "Company: " + c.sender, "Product: " + c.product + ", " + num(c.units) + " units", "Result: " + answerOf(c, j).short + ". " + j.risk.length + " at risk, " + j.unknown.length + " not confirmed, " + j.covered.length + " covered", "Checked: " + (c.checked || "not yet"), "Ask next: " + say].join("\n") };
+  return { say, note: [...(c.caseNo ? ["Case: " + c.caseNo] : []), "Source: Crisis Desk, " + c.crisis.name, "Company: " + c.sender, "Product: " + c.product + ", " + num(c.units) + " units", "Result: " + answerOf(c, j).short + ". " + j.risk.length + " at risk, " + j.unknown.length + " not confirmed, " + j.covered.length + " covered", "Checked: " + (c.checked || "not yet"), ...(F ? [...F.also.map(a => "Also checked, " + a.what + ": " + a.items.join(" ")), "Not checked: " + plural(F.unchecked, "part type", "part types")] : []), "Ask next: " + say].join("\n") };
 }

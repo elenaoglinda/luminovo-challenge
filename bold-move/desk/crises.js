@@ -48,3 +48,7 @@ const otherMaker = name => ({ id: "other", name: "Supply from " + name, scope: {
   thing: [name + " part", name + " parts"], subject: "Supply from " + name, facts: [],
   de: { subject: "Lieferungen von " + name, one: "Teil von " + name, many: "Teile von " + name, oneOf: "Eines der", oneThere: "eines", more: "weiteres" },
   careful: { t: "There are no checked facts on file about this maker. The letter only reports on your parts, not on the news." } });
+/* One customer result for the findings page. The check opens the page and looks for the words in q. */
+const PROOF = { t: "Swoboda, a supplier of automotive sensors and assemblies, needs about half the time for a risk analysis with Luminovo.",
+  de: "Swoboda, ein Zulieferer für Sensoren und Baugruppen in der Automobilindustrie, braucht mit Luminovo etwa halb so lange für eine Risikoanalyse.",
+  q: "Risk analyses for customer inquiries take around half as long", by: "Swoboda case study", url: "https://luminovo.com/customers/case-studies/swoboda" };

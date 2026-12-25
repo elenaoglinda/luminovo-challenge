@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Invitation to the Crisis Desk, front of the posted letter</title>
+<!-- Page 1 is German, page 2 is the same text in English. The back is letter-de.pdf.
+     Before printing: check the stock again, change need and found below, and the date and numbers in both texts. A lawyer and a native speaker have to read it first. -->
+<style>
+:root{--ink:#1e0500;--muted:#62504d;--bg:#ece4e0;--violet:#a684f8;--lime:#f3ff7a;--display:"Rinter","ABC Social","Helvetica Neue",Helvetica,Arial,sans-serif;--body:"ABC Social","Helvetica Neue",Helvetica,Arial,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 10.6pt/1.42 var(--body);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+article{width:210mm;min-height:297mm;margin:24px auto;background:#fff;padding:14mm 17mm 11mm;display:flex;flex-direction:column;gap:5.2mm}
+p,h1,ol{margin:0}
+.head{display:flex;justify-content:space-between;align-items:flex-start;line-height:1.4}
+.head strong{font:500 14pt/1.2 var(--display);display:block;margin-bottom:3mm}
+.case{background:var(--lime);border-radius:4px;padding:1.4mm 2.6mm;font-weight:500;font-size:9.5pt}
+.fill{background:#e6dcfd}
+h1{font:400 23pt/1.12 var(--display);text-wrap:balance}
+li{text-wrap:pretty}
+svg{display:block;width:175mm;height:76mm}
+figure{margin:0}
+figcaption{font-size:9pt;color:var(--muted);margin-top:1.8mm}
+ol{padding-left:5mm;display:grid;gap:1.2mm}
+.ask{font:400 14.5pt/1.3 var(--display)}
+.call{border-top:1px solid var(--ink);padding-top:3.4mm}
+.call b{font-weight:500}
+.fine{font-size:8.3pt;line-height:1.4;color:var(--muted);margin-top:auto}
+@page{size:A4;margin:0}
+@media print{body{background:#fff}article{margin:0;height:297mm;min-height:0;break-after:page}article:last-of-type{break-after:auto}}
+@media screen and (max-width:830px){article{width:auto;min-height:0;margin:0 0 16px;padding:24px 16px}svg{width:100%;height:auto}h1{font-size:19pt}}
+</style>
+</head>
+<body>
+<article lang="de">
+ <div class="head">
+  <p><strong>Luminovo</strong><span class="fill">[Vorname Nachname]</span>, Leitung Einkauf<br><span class="fill">[Firma, Adresse]</span></p>
+  <span class="case">Fall CD-014</span>
+ </div>
+ <h1>1.000 Batteriesteuerungen brauchen 2.000 dieser Kondensatoren. Wir haben 1.005 gefunden.</h1>
+ <figure><svg role="img" aria-label="2.000 Kondensatoren in Originalgröße, 1.005 davon auf Lager"></svg>
+ <figcaption>2.000 Kondensatoren in Originalgröße, 3,2 × 1,6 mm. Schwarz: auf Lager. Violett: nicht auf Lager.</figcaption></figure>
+ <p>Das ist nicht Ihr Produkt, sondern ein Beispiel mit öffentlicher Stückliste. Am 25.&nbsp;Dezember 2026 hatte der geprüfte Distributor genug für 502 von 1.000 Einheiten, wegen eines einzigen Teils.</p>
+ <p class="ask">Wenn Teile knapp werden, fragt Ihr Kunde: „Können Sie noch liefern?“ Wir helfen Ihnen, noch am selben Tag zu antworten.</p>
+ <ol>
+  <li>Sie bringen eine Stückliste mit, in ein Gespräch von 30 Minuten.</li>
+  <li>Wir prüfen die Teile, die gerade knapp sind, und suchen nach Ersatz.</li>
+  <li>Sie bekommen zwei Seiten: die Antwort für Ihren Kunden, die Sie freigeben, und unsere Ergebnisse für Sie.</li>
+ </ol>
+ <p>Eine fertige Antwort sehen Sie auf der Rückseite.</p>
+ <p class="call"><b>Wir prüfen 20 Stücklisten bis zum 9. April. Für Sie ist das kostenlos.</b><br><span class="fill">[Name, Telefonnummer]</span>. Bitte nennen Sie den Fall CD-014.</p>
+ <p class="fine">Nur Teilenummern verlassen den Rechner, um den Bestand abzufragen. Ihre Liste speichern wir nicht. Ihren Namen haben wir von <span class="fill">[Quelle]</span>. Sie möchten keine Post von uns? Schreiben Sie an <span class="fill">[Adresse]</span>, dann streichen wir Sie von der Liste.</p>
+</article>
+
+<article lang="en">
+ <div class="head">
+  <p><strong>Luminovo</strong><span class="fill">[First name, last name]</span>, Head of Procurement<br><span class="fill">[Company, address]</span></p>
+  <span class="case">Case CD-014</span>
+ </div>
+ <h1>1,000 battery controllers need 2,000 of these capacitors. We found 1,005.</h1>
+ <figure><svg role="img" aria-label="2,000 capacitors at actual size, 1,005 of them in stock"></svg>
+ <figcaption>2,000 capacitors at actual size, 3.2 × 1.6 mm. Black: in stock. Violet: not in stock.</figcaption></figure>
+ <p>This isn’t your product. It’s an example with a public parts list. On 25&nbsp;December 2026, the distributor we checked had enough for 502 of 1,000 units, because of one single part.</p>
+ <p class="ask">When parts get short, your customer asks: “Can you still deliver?” We help you answer the same day.</p>
+ <ol>
+  <li>You bring one parts list to a 30-minute call.</li>
+  <li>We check the parts that are short right now, and look for alternatives.</li>
+  <li>You get two pages: the answer for your customer, which you approve, and our findings for you.</li>
+ </ol>
+ <p>There is a finished answer on the back.</p>
+ <p class="call"><b>We check 20 parts lists until 9 April. It costs you nothing.</b><br><span class="fill">[Name, phone number]</span>. Please mention case CD-014.</p>
+ <p class="fine">Only part numbers leave the computer, to look up stock. We don’t store your list. We have your name from <span class="fill">[source]</span>. Don’t want letters from us? Write to <span class="fill">[address]</span> and we’ll take you off the list.</p>
+</article>
+<script>
+// one rectangle per capacitor, in millimetres: size 1206 is 3.2 x 1.6 mm
+const need = 2000, found = 1005, across = 50;
+document.querySelectorAll("svg").forEach(s => {
+  s.setAttribute("viewBox", "0 0 175 " + (need / across) * 1.9);
+  const path = (from, to) => { let d = ""; for (let i = from; i < to; i++) d += "M" + ((i % across) * 3.5).toFixed(1) + " " + (Math.floor(i / across) * 1.9).toFixed(1) + "h3.2v1.6h-3.2z"; return d; };
+  [[0, found, "#1e0500"], [found, need, "#a684f8"]].forEach(([a, b, c]) => { const p = document.createElementNS("http://www.w3.org/2000/svg", "path"); p.setAttribute("d", path(a, b)); p.setAttribute("fill", c); s.append(p); });
+});
+</script>
+</body>
+</html>

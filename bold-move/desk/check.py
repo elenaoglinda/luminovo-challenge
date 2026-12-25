@@ -12,7 +12,7 @@ from radar import get, norm, text  # noqa: E402
 
 
 def rules():
-    files = [HERE / f for f in ("crises.js", "engine.js", "test.js")]
+    files = [HERE / f for f in ("crises.js", "engine.js", "findings.js", "test.js")]
     mac = "/System/Library/Frameworks/JavaScriptCore.framework/Versions/Current/Helpers/jsc"
     if Path(mac).exists():
         cmd = [mac, *map(str, files)]
