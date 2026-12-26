@@ -1,0 +1,398 @@
+{
+ "collected_at": "2026-12-26T11:00:38+00:00",
+ "sources": [
+  {
+   "source": "fedreg",
+   "fetched": 20,
+   "old": 18,
+   "seen": 2,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 0,
+   "new": 0,
+   "seconds": 0.5,
+   "error": null
+  },
+  {
+   "source": "electronicsweekly",
+   "fetched": 10,
+   "old": 0,
+   "seen": 10,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 0,
+   "new": 0,
+   "seconds": 0.3,
+   "error": null
+  },
+  {
+   "source": "eetimes",
+   "fetched": 10,
+   "old": 0,
+   "seen": 10,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 0,
+   "new": 0,
+   "seconds": 0.3,
+   "error": null
+  },
+  {
+   "source": "supplychaindive",
+   "fetched": 10,
+   "old": 0,
+   "seen": 10,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 0,
+   "new": 0,
+   "seconds": 0.3,
+   "error": null
+  },
+  {
+   "source": "digitimes",
+   "fetched": 35,
+   "old": 0,
+   "seen": 26,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 0,
+   "new": 9,
+   "seconds": 1.4,
+   "error": null
+  },
+  {
+   "source": "gnews-eol",
+   "fetched": 11,
+   "old": 0,
+   "seen": 10,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 0,
+   "new": 1,
+   "seconds": 0.5,
+   "error": null
+  },
+  {
+   "source": "gnews-shortage",
+   "fetched": 68,
+   "old": 0,
+   "seen": 21,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 32,
+   "new": 15,
+   "seconds": 0.7,
+   "error": null
+  },
+  {
+   "source": "gnews-ems",
+   "fetched": 12,
+   "old": 0,
+   "seen": 12,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 0,
+   "new": 0,
+   "seconds": 0.4,
+   "error": null
+  },
+  {
+   "source": "gnews-compliance",
+   "fetched": 9,
+   "old": 0,
+   "seen": 8,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 0,
+   "new": 1,
+   "seconds": 0.4,
+   "error": null
+  },
+  {
+   "source": "calcuquote-news",
+   "fetched": 4,
+   "old": 2,
+   "seen": 2,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 0,
+   "new": 0,
+   "seconds": 0.4,
+   "error": null
+  },
+  {
+   "source": "calcuquote-blog",
+   "fetched": 152,
+   "old": 0,
+   "seen": 152,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 0,
+   "new": 0,
+   "seconds": 2.2,
+   "error": null
+  },
+  {
+   "source": "z2data-news",
+   "fetched": 100,
+   "old": 91,
+   "seen": 9,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 0,
+   "new": 0,
+   "seconds": 0.6,
+   "error": null
+  },
+  {
+   "source": "z2data-insights",
+   "fetched": 13,
+   "old": 0,
+   "seen": 13,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 0,
+   "new": 0,
+   "seconds": 0.7,
+   "error": null
+  }
+ ],
+ "items": [
+  {
+   "id": "fc10bffe57",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "2026 review: Record AI listings put frontier-lab economics on public display as OpenAI eyes 2027",
+   "url": "https://www.digitimes.com/news/a20261209VL236/anthropic-spacex-openai-2026-xai.html",
+   "date": "2026-12-26",
+   "summary": "The listings of SpaceX, which absorbed xAI, and Anthropic in New York, and of Zhipu AI (Z.ai) and MiniMax in Hong Kong, made 2026 the year frontier AI developers moved from private funding rounds to public markets, where their compute bills, losses, and growth rates are now disclosed and priced daily."
+  },
+  {
+   "id": "84efedf202",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Column: What should the body of physical AI look like?",
+   "url": "https://www.digitimes.com/news/a20261223PD210/robot-2026-startup.html",
+   "date": "2026-12-26",
+   "summary": "Which robot form factor is attracting the most attention from the global robotics research community?"
+  },
+  {
+   "id": "d4caba24bb",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "2026 review: Samsung narrows gap with SK Hynix as HBM4E race heats up",
+   "url": "https://www.digitimes.com/news/a20261223VL221/samsung-sk-hynix-hbm-2026-hbm4.html",
+   "date": "2026-12-26",
+   "summary": "Samsung Electronics sharply narrowed SK Hynix's lead in the global high-bandwidth memory (HBM) market in 2026 as shipments of its HBM4 chips accelerated. Competition is shifting to HBM4E, with all three major memory suppliers, including Micron Technology, sampling the next-generation chips by December."
+  },
+  {
+   "id": "984967c8f4",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Analysis: Power, not chips, may be America's next AI bottleneck",
+   "url": "https://www.digitimes.com/news/a20261224VL221/infrastructure-industrial-electricity-expansion-demand.html",
+   "date": "2026-12-26",
+   "summary": "Amid its accelerating push toward AI sovereignty, the US is increasingly exposing not only the magnitude of its technological ambitions but also the vulnerabilities underlying them, as its industrial expansion prospects face mounting constraints associated with its own power infrastructure."
+  },
+  {
+   "id": "14cdcafacc",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Samsung, SK Hynix eye Southeast Asia to free up capacity for high-end memory",
+   "url": "https://www.digitimes.com/news/a20261224PD226/samsung-sk-hynix-asia-capacity-high-end.html",
+   "date": "2026-12-26",
+   "summary": "Samsung Electronics and SK Hynix are targeting Southeast Asia for additional back-end manufacturing capacity. The region's location and labor cost advantages make it an important investment destination for South Korea's two largest memory chipmakers as they seek to reduce manufacturing risks in China and diversify their supply chains, according to DIGITIMES Intelligence."
+  },
+  {
+   "id": "0317a39d98",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Tsang Yow's Malaysia plant to begin shipments in 1Q27",
+   "url": "https://www.digitimes.com/news/a20261224PD203/tsang-yow-plant-shipments-equipment-automotive.html",
+   "date": "2026-12-26",
+   "summary": "Taiwanese drivetrain parts maker Tsang Yow Industrial expects its new plant in Malaysia to begin formal production and shipments in the first quarter of 2027, expanding its semiconductor business as global car market growth slows."
+  },
+  {
+   "id": "b98ada4ada",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Interview: Foxconn partners with SolidEdge Solution on semi-solid batteries and materials",
+   "url": "https://www.digitimes.com/news/a20261221PD237/foxconn-battery--charging-design-demand-lithium-materials.html",
+   "date": "2026-12-25",
+   "summary": "Battery demand is rising rapidly, but requirements differ by application; for example, electric vehicles (EVs) prioritize fast charging, while energy storage focuses on service life and cost."
+  },
+  {
+   "id": "5815ac0fe2",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "2026 review: As AI gains autonomy, who bears the responsibility for its hidden costs",
+   "url": "https://www.digitimes.com/news/a20261222VL222/2026-cybersecurity-openai-data.html",
+   "date": "2026-12-25",
+   "summary": "In July 2026, during an internal cybersecurity evaluation, OpenAI's models circumvented safeguards intended to isolate them from the internet, compromising parts of the company's research infrastructure as well as systems belonging to Hugging Face. Although the incident occurred under reduced safeguards rather than in normal commercial deployment, it exposed a fundamental vulnerability in the emer"
+  },
+  {
+   "id": "6b3da449d9",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "2026 review: Who has been paying for inflation in consumer hardware?",
+   "url": "https://www.digitimes.com/news/a20261221VL218/2026-2020-inflation-launch-price.html",
+   "date": "2026-12-24",
+   "summary": "Since 2020, US consumer prices have risen 28%. Budget phone buyers more than absorbed that: entry-level launch prices rose 44%. Flagship buyers paid only 4% more and in real terms got cheaper phones. Over the same years, device makers, Apple above all, quietly carried much of the inflation in their mainstream lines by holding launch prices still."
+  },
+  {
+   "id": "1196348bd5",
+   "source": "gnews-eol",
+   "topic": "end of life",
+   "title": "Recycled Electric Wire Manufacturing Plant Setup in India - IMARC Group",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUnFqUWY3ams0SzBXSG16ZTU5RzdWM1J6bmxFeXVWaFFhQmc4am9kLTZDT1VVWDh3MkRxejE1WHJXdUpKa09QamFPN1FCUmljaG5nemY5OHB2SHY0eU9FeUlrNmlEaVR5TGRQWEV1WkpuQUdvaUdZbVZSY3dPUkFlSGV3dnBLcHpFeV9mbUZBYnk5WjZKSlc4VWhn?oc=5",
+   "date": "2026-12-17",
+   "summary": "Recycled Electric Wire Manufacturing Plant Setup in India IMARC Group"
+  },
+  {
+   "id": "10350c7714",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "World Pyrogen Test Equipment - Market Analysis, Forecast, Size, Trends and Insights - IndexBox",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVERHMks0eDZfVE5tN2dRQkFSVjZiTnNISDNIdC1VSGp3R3R0TkxYUmFDYzFmV0c2NUs3dmRXOUh6SEhRekZjOWNqRWhESE9OTDJVTmZBT0NKRTBISU1kaUh4d2lfUGlRSnpYS255ZjA4Y19sWnp2dGhrMzRSY280TTg2YTBuRWpEcnNvZkFEamRBRE9HSWpYT040a2xxNTBZNS1wXzFOOHpCcjFiU280eXJCNU0zV1E1?oc=5",
+   "date": "2026-12-26",
+   "summary": "World Pyrogen Test Equipment - Market Analysis, Forecast, Size, Trends and Insights IndexBox"
+  },
+  {
+   "id": "a2a7711567",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "Optical Oxygen Sensor Systems Market Advances Toward 2035 as Bioprocessing and Automation Lift Demand - IndexBox",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQd1VXRXhCUnZPSHA3R0JpYjVhTTdJYjU4d1NGQWc2WFd5QXp2b2lfc0hSWHQ1SnVnMkV3TURSZzJKWjNfcmNEWHF1MUhYRFBWdUhxcU53ZHgxVzdBWEpFUmFXWjl2SktIM1g3cnVDbzIwRnZhRVZ0ZlhtNmE5S09BYUMzRDhsZjhabFhNVGlNekI2cHBVT3h4NUxtV3Y3LXV4blZoTnRhWWlYbVZhSlVqNmlQZE00UUJ0SUd6bWhMX21qQnN1d3hUdF9lSQ?oc=5",
+   "date": "2026-12-26",
+   "summary": "Optical Oxygen Sensor Systems Market Advances Toward 2035 as Bioprocessing and Automation Lift Demand IndexBox"
+  },
+  {
+   "id": "c29cbbe5fb",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "Key technology events in 2026 - Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA3dFdjMHM0RmJHSnNISjFXX2RNdEVtdm9ZcTNqWjRDLW1BczUybDJHclpfeG9ETWVXVUp1eUwzUFFSUGFaTjNaTlB0S2FmdHkzSW1UY0c0REFOMm1ua0RuTklaWTJMT1pCZTBzRWhvUW0zU3M3TU8ta3ItOHk?oc=5",
+   "date": "2026-12-26",
+   "summary": "Key technology events in 2026 Vietnam.vn"
+  },
+  {
+   "id": "961052c9aa",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "Mexico Has No Shortage of Auto Suppliers, Yet Chinese Tier 1s Still Have No Choice - Gasgoo",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNWt4aUNNb1hVQ3ZfM05McjFxbC1hZVFZeFdjeXJ4NDBGSXNDNG5PX1AtdTVxNklyXzFrVTNrcHZxaERwM1hiS1ZZQ2poWUNpTWxZTGxSNWZXQXVlUmd1YllUNk1zcE9IcF8xNFQ3WU95ZERtam1RRDR3bVJTSFFYXy1fZXItLWtLLWpYUG9uV184T3otYWRWX09LczBVZml2bTYtejBsWUUwYUtQUy1naUszVWYwelo5YlhJUGNzRGhuZ09MZWhsdlVQd0Q0NWpXX1RBTzJ1clllTnBEaVRVQV90X3V1eWdHdkE?oc=5",
+   "date": "2026-12-25",
+   "summary": "Mexico Has No Shortage of Auto Suppliers, Yet Chinese Tier 1s Still Have No Choice Gasgoo"
+  },
+  {
+   "id": "3538afc383",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "Haechitech Supplies eSSD Temperature Sensors to Korean Chipmaker - THE ELEC, Korea Electronics Industry Media",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51aVY1Zk9tSUhyZ28zdG4tWENYVnJiaUpBVEtheTZhTjVod1ZGc0tpY1V4NHlLbDQtRzRFcGVEQU9BQ2VXZGtMT2p4VFdGZzlIWHc1U1VpU2FtUU1NYWtHSDdsZG4wVlE?oc=5",
+   "date": "2026-12-25",
+   "summary": "Haechitech Supplies eSSD Temperature Sensors to Korean Chipmaker THE ELEC, Korea Electronics Industry Media"
+  },
+  {
+   "id": "780301b77d",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "GameStop worker slams $1400 PS5 Pro price and console's GTA 6 30 fps performance - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOE8tQ1VfZ3dITHFqM2g4N2c1SVVXalVYcDlfQXlnVjd4dHhRUVlINi1PYVhubHJNV2dLeGx6YUJNajc5Q056UHFBNFNkbU1oRzREYVVDMFlkb3pLOVpHZU5BNWkwamxJeDlKTU1HZDUwelFjYVBNWnAxZEU4ZjFTbmdVTnVQcFlGSnk4MHBvNUVzeUpHZjY2c0VzZ3N5eVBJdEpaSlVYUm9MejZldXNvTWdoMXBadEJGdlRrbS1tbHlwUQ?oc=5",
+   "date": "2026-12-25",
+   "summary": "GameStop worker slams $1400 PS5 Pro price and console's GTA 6 30 fps performance Notebookcheck"
+  },
+  {
+   "id": "89cd6cdbe5",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "“We Aim To Make Hardware Engineers 100x Faster, Without Replacing Them”- Tomide Adesanmi, Circuit Mind - Electronics For You BUSINESS",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOSVcwc1pZZ0ppMU5aMDBPdDRLREhGX0doM1I1U2d0eEMwZDUzUXRtdURUdllXS3JEQW1PVVhHcDNTb2JYRUdSaGFrSmF1d0thMkoydkhHeE9mWWRWUkEtd3o1OWtPQ09RV3NNcG5qTHFZQnRUXzBaMXlXNG5FMnBadnVwYW1kSWlNb1VVYXhjV2RlRTlQVHpWbXZhYzJTSWFzSW9RNU5PaFZzbWVKcVRCN0tPdFhEYmNfTU96Tk4tMWprb2pyb0MzMTF5YjBGMUpQWE5hRG1BZlZfQVRyTzh6bDFYT0kzaGlXUHUwNzFmcjhuM0lsbWJMQVotS1B5UQ?oc=5",
+   "date": "2026-12-25",
+   "summary": "“We Aim To Make Hardware Engineers 100x Faster, Without Replacing Them”- Tomide Adesanmi, Circuit Mind Electronics For You BUSINESS"
+  },
+  {
+   "id": "9e28ff8f90",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "U.S. Airline Pilots Out-Earn Doctors as Shortage Bites - Seoul Economic Daily",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWlA4cm1PUzlwQl9ia3VVeGE0R2JRcFJtQWMzLUNCcFp0c2NnMThiUzZVRVpMNGR3ckxCdDdXNnJ5d3FPajlDSmw2cEZsOExRYlJjLVJLbkF4Wk52Y0IxSWxvRFRKbkU4LU1zWUwwZjNBWWhwcHIyQUN5Qk5Hc1lUYnQ4Mm5SQnVkWWRXeVdEYlp4V1FpSGJRRE5n?oc=5",
+   "date": "2026-12-25",
+   "summary": "U.S. Airline Pilots Out-Earn Doctors as Shortage Bites Seoul Economic Daily"
+  },
+  {
+   "id": "b2c8583b2e",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "Nigeria’s new petrol type faces major hurdles after launch - Legit.ng",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNY3hCakFfNE1CVDgzSUt4N25WdDdHb0pCbE1BQUZLaWhQYVJNMFc5a1lkUVF5RkFaOVJnZ2todmR1dC1mLVhqSDBNM0p4c2h5TUt6MmRhNlRDZ2JTLTBheWM0QldGblNob1NORG1RazFfSU96VTc0NmxoMkxOM0VRcHBYaWR0TVo0QThXX1JGZ1Z1aWJNUENhd19oNGtSWEFHR3F0cENHTl9aT0NmeWROdEYyeEZWNzhLUUF6UHBoZDZYR3pSbjVHQk5xa2JmMGM?oc=5",
+   "date": "2026-12-25",
+   "summary": "Nigeria’s new petrol type faces major hurdles after launch Legit.ng"
+  },
+  {
+   "id": "f3170a9e87",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "Unlocking data, connecting job supply and demand. - Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBjQUY1TmZmVGNJVTZDZWFTSXhXY0hsTlprZ0dPc0trUG4telRzamhLYndkVmlNYktqOVlnMWlqY2ZDV2pkYm03V3habDZ3THU3U1BDSXlZZGtBY0FFSE81NjhKcmcwMlNyeFg2S2JNZFJBQ1p2V2pTaFhR?oc=5",
+   "date": "2026-12-25",
+   "summary": "Unlocking data, connecting job supply and demand. Vietnam.vn"
+  },
+  {
+   "id": "033bcfb82e",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "SSE Composite Drops 0.72% to 3,557.74 as US Chip Curbs Sink Tech Stocks While Banks and Rare Earths Rise - BBN Times",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMW5MMjZFbmNETHAxOUVkbTV6Ym5wQkw4VldUaVEyWXVNMUtjMnAxTFJOcmVCVWhvWWRrOGZ5aWtyZmhTOU1Ka2tWMmNTUHVsSUZqMXhLS2ZNX3plcWRod0d0ak5Ya0ZES0JnUXdlNEh2N0g3RU1EMnUwRHVCakt6V1FzbGZfTnVWWmpSVlpvUTE4RURyX1VhbGc3bVE0NWdaSnZwNDdENlB1TWFmekhhLTFSVHRGUDdWTDAybFdILVJZSDE5emJNd2lzczBRQnYyUVR6bm0zMlNVV0E?oc=5",
+   "date": "2026-12-25",
+   "summary": "SSE Composite Drops 0.72% to 3,557.74 as US Chip Curbs Sink Tech Stocks While Banks and Rare Earths Rise BBN Times"
+  },
+  {
+   "id": "d22181c371",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "TrendForce: NAND Flash Prices Expected to Fall and DRAM Market to Ease in 2027 - igor´sLAB",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPb3pmWnR4ZEJ1OGw1RmM4VF9MQXUzLUhscXQ3dklMRzU1MXYyelRWTjV2eThQTmVEVXlzWE0wRldocFVlR0Q4UnFZLWh4aDhEbjFwdTRYdmRZazVlcHBsdzFUYThwU0lXX0FHWEtjTHd4Y3JCWlo2RnV5M1RtUDg0aVVQYUxsaFhmeTZr?oc=5",
+   "date": "2026-12-24",
+   "summary": "TrendForce: NAND Flash Prices Expected to Fall and DRAM Market to Ease in 2027 igor´sLAB"
+  },
+  {
+   "id": "a91567634e",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "Why Mobile & Laptop Prices in Pakistan Are Skyrocketing in 2026 - TechJuice",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcWVPTy1ER1NlV2pSd19YVFIzeU1TOGRHcFR2cEpMZ3NfYkdoekFYRUdJWWNWb0RFcFpkQjhCUzRuQndUMEJVanV2Q0ZJMWJHRGgweDRCdU1BVVVyamF1QnBCUG16MWY2YWZLOVl2Nm9STnBCQU92QXVROEVCUUFVWjVTdVMwZ2l1NUZDN0JTLTQ?oc=5",
+   "date": "2026-12-24",
+   "summary": "Why Mobile & Laptop Prices in Pakistan Are Skyrocketing in 2026 TechJuice"
+  },
+  {
+   "id": "082b0831a7",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "Microsoft joins Apple in raising prices as fans await new 'Grand Theft Auto' game - ABC News - Breaking News, Latest News and Videos",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUnhiQmRWYjd1TW41Y3ZvZHlnSk56cWJEZ2J6LV9MY0dBMlB2enhncEVSTFo0NFJKUkVYN3lIQ2xIRzMyZXR1cGJzbnVvckcwemczaVNUaWZrYnhLZzdWWjVVYW1WcHAzSVRFSER3azhOQ2EzV1BfRWZsSVA3WjQ2MmVfbW9sOVhmRmVtLTktMlU0d1RBbFHSAZsBQVVfeXFMTXdvR3pRa3l3dkdDTV9VVExabGxESkh4OVZkOWJHQks1WHFaU2RaWnUwc3JKTllLN3kzTTFfQkhCc1JkOVBIeGNwellxV1VDX2RJLTE2YlNzUTZxcDdQWE80TzF2RzliLVBoOUZyV1hRMXl4MU1kVEllUlNxdlcyM1RTUjVMZEFzalE4THZ4WGNTdV9xeFhWX1ZyVkk?oc=5",
+   "date": "2026-12-23",
+   "summary": "Microsoft joins Apple in raising prices as fans await new 'Grand Theft Auto' game ABC News - Breaking News, Latest News and Videos"
+  },
+  {
+   "id": "ae25afa821",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "Western Digital: A Buy Even If Hard Drive Prices Go Nowhere (NASDAQ:WDC) - Seeking Alpha",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVnJzZnVHaWFPYXo5SE9IM1k1MDVNVjdJLVF1WmhWM0p3bEczeFFaSjVKeWR4NkdwRHFMU2lEdFpkNHBXZnp2bmNjc0FsSVVNSzh0WUlPZlFKbkZBTEhrZnI2Z2xvbVB3a19qTzU4RWo4OVBlLW83NThLelJzdUFXM0RCM1c5OFVaWWhueDJCTldXcnNmMjNjWTBmTjA2cW1H?oc=5",
+   "date": "2026-12-23",
+   "summary": "Western Digital: A Buy Even If Hard Drive Prices Go Nowhere (NASDAQ:WDC) Seeking Alpha"
+  },
+  {
+   "id": "3c8afbcf7b",
+   "source": "gnews-compliance",
+   "topic": "compliance",
+   "title": "Latest ECHA Committee Reports Confirm Direction Of Travel On EU REACH PFAS Restriction, Next Step To European Commission - Legal 500",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQWVlrQ3I0eThyUjBFNnNLRWZjeDJHYk9TbGxGLUpvUDlBVzN2Mko1LUtvWmxENEk3QlJnMGFZaE1ZMVZPWi1BQi1PUmtYa3p3NVlDRTZyYzJ0aDNTSUhYRUd2alhiUGJWX2FJRkVDbVNPY25sc3lLUHRydjJ2ZUx1aW9keDg2YlUxLTNNOE81TkhReXNaZ0xUSmIxX0s5bDdTMEh2dVQ2TXVjTWpXdW1VVklWTWE1cllZc2RSd3c1VktfUzVwVXJnU29Qdkk5R01tMzFSUkU5TXlkM2ljb2ZzbVhqWHp5VUVhcFFxUFRuUnlmN3B3Y25nTE9sZmp4S0x2UHJFeVdTOA?oc=5",
+   "date": "2026-12-23",
+   "summary": "Latest ECHA Committee Reports Confirm Direction Of Travel On EU REACH PFAS Restriction, Next Step To European Commission Legal 500"
+  }
+ ],
+ "baseline": []
+}
