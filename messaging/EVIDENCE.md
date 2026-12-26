@@ -79,7 +79,7 @@ Buyer: anyone comparing vendors.
 - "Luminovo is the only software on the market that can determine PCB specifications and query prices in real time." ([partner page](https://luminovo.com/platform/partners))
 - "No \"production\" module to complete all the process from quote to delivery on one place" ([user review](https://www.softwareadvice.com/product/521291-Luminovo/reviews/))
 
-The "4.8 on Capterra" in the homepage hero has thin support. Software Advice, a sister site, shows 4.8 from nine reviews. All nine are from December 2024 and all were invited with a small reward. Capterra shows the same, 4.8 from nine reviews, checked by hand on 24 December because it blocks our script.
+The "4.8 on Capterra" in the homepage hero has thin support. It rests on nine reviews, and Software Advice, a sister site, shows the same nine. All are from December 2024. Luminovo invited every reviewer, and each got a small reward. CalcuQuote has the same 4.8, from five reviews written in 2026 without a reward ([Capterra](https://www.capterra.com/p/10029628/QuoteCQ/)). These sites block our script, so the pages were read in a browser on 27 December 2026.
 - "This reviewer was invited by the software vendor to submit an honest review and offered a nominal incentive as a thank you." ([Software Advice](https://www.softwareadvice.com/product/521291-Luminovo/reviews/))
 
 ### 6. "Live from 180+" includes partners that answer by hand
@@ -97,6 +97,18 @@ Buyer: first-time visitor.
 - "Luminovo is the electronics supply chain platform that empowers electronics teams to stay on top of their electronics category, find savings, reduce supply risk, and quote faster" ([electronica 2026](https://exhibitors.electronica.de/exhibitor-portal/2026/list-of-exhibitors/exhibitordetails/luminovo-gmbh/?elb=809.1100.9148.1.111))
 
 The trade fair text says what a team gets. The homepage headline doesn't.
+
+### 8. AI faces stand next to the customer rating
+Buyer: anyone who works with electronics every day.
+
+- "Some images and videos on this site are AI-generated." ([footer](https://luminovo.com/))
+- "4.8 on Capterra · 400+ customers" ([top of the homepage](https://luminovo.com/))
+
+Three small faces stand right in front of that line. Their files are called "avatar-ai-1" to "avatar-ai-3".
+
+**How we counted:** the site keeps its AI pictures in a folder called "people-ai". On 27 December 2026 we opened all 377 English pages in the sitemap and looked for that folder in the page itself, without menu and footer. It was on 329 pages, with 16 different pictures. All 32 case studies have one, near the end.
+
+**In the factory:** in [this picture](https://luminovo.com/images/brand/people-ai/production-engineer-smt-line.webp) and [this one](https://luminovo.com/images/brand/people-ai/hardware-engineer-workbench.webp) someone holds a bare circuit board. No antistatic coat or wrist strap can be seen.
 
 ## Smaller contradictions
 

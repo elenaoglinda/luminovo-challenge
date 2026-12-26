@@ -76,6 +76,24 @@ Sources:
 
 **How to tell if it works:** compare demo requests from manufacturers on this page for 30 days before and after, and count clicks on the three stories.
 
+## One more suggestion: real people instead of AI pictures
+
+- "Some images and videos on this site are AI-generated." ([footer](https://luminovo.com/))
+- "4.8 on Capterra · 400+ customers", right next to three AI faces ([top of the homepage](https://luminovo.com/))
+
+On 27 December 2026, 329 of 377 English pages showed at least one of the same 16 AI pictures, menus not counted. All 32 customer stories have one. On the [quoting page](https://luminovo.com/platform/quoting-intelligence), the same woman appears under "Negotiations" and again right below, under "Customer portal".
+
+**Who it puts off:** people who know what an electronics factory looks like. In two of the pictures someone holds a bare circuit board, with no antistatic coat or wrist strap in sight. And a face next to a customer rating looks like a customer. These three are nobody.
+
+**Fix:**
+1. **Real photos first.** Customers who agree, and Luminovo's own people. The careers page already has photos of the team.
+2. **Stock photos where there are none.** Someone who knows a factory floor picks them, or they repeat the same mistakes.
+3. **No stock faces next to a rating or a customer number.** There, only real customers, or no faces at all.
+
+Start with the three faces at the top of the homepage. They are the smallest change and do the most harm.
+
+This is a judgment. We have no data that the pictures cost leads.
+
 ## Close, but not in the top three
 
 Leuze's 17% is a saving an analysis found. The homepage says "identified", which is right. The cost engineering page says "lower production cost", which goes too far. That takes a change of a few words, not a new message.
