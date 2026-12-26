@@ -60,6 +60,8 @@ GUIDE = {
  "datalink-revenue-growth": ["Three years into using Luminovo", "40% to 63%"],
  "intus-elektronik": ["we lose significantly fewer projects"],
  "lacon": ["helped us win more proposals"],
+ "tq-group": ["audit readiness is available at any time without preparation"],
+ "grossenbacher-systeme-ag": ["the transparency and audit readiness we’re building now"],
  "nova-engineering": ["one of their biggest customers on the customer portal"],
 }
 

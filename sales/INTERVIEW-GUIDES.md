@@ -37,8 +37,9 @@ Plan 45 minutes for each interview. **Ask the backup questions every time.** You
 | Backup 3 | Which bid did you win because you knew the cost early? | "What did your customer say was the reason?" |
 | Results | How much did you find, and how much is in the books? | "Over one year, or the life of the product?" |
 | Results, to finance | How did you check that number? | "What did you compare it with? Would you sign it?" |
+| Results, to finance | In which month had it paid for itself? | "Does that include the hours your own team put in?" |
 
-The questions are in the order of the call, because finance joins at the end. Backup 4 has no question of its own: the first rollout question covers it.
+The questions are in the order of the call, because finance joins at the end. For a medical device maker, add [three more](#if-the-customer-makes-medical-devices). Backup 4 has no question of its own: the first rollout question covers it.
 
 ### If finance doesn't confirm the savings
 
@@ -63,6 +64,37 @@ None of these needs finance to approve a savings total. They are in the order we
 **Why the saved delivery comes first:** if we can't prove the buyer's cost problem, we prove the supply problem. The proof is dates, not money.
 
 **What no backup can do:** prove that it paid for itself. Deal C asks exactly that. Alps Alpine says so, but nobody from finance confirms it.
+
+### If the customer makes medical devices
+
+This part is for buyers like deal C. They want to see a medical device maker, a passed audit and their money back within a year. No public story shows the first two. [TQ Group](https://luminovo.com/customers/case-studies/tq-group) and [Grossenbacher](https://luminovo.com/customers/case-studies/grossenbacher-systeme-ag) say that they are ready for audits, but both build for others, and neither reports a result.
+
+**Plan 60 minutes and invite one more person:** whoever led the last audit, usually from quality. They join before finance does.
+
+**One week before:**
+- Check that the audit took place after they started with Luminovo. If not, leave out the audit questions.
+- Ask who did the audit, and if we may name them.
+- Ask quality to approve the text as well.
+
+| Part | Question | If the answer is vague |
+|---|---|---|
+| Audit | Which records did the auditor ask for, and which of them came from Luminovo? | "Can you show us one?" |
+| Audit | How long did it take to prepare, compared with the audit before? | "How many people, and how many days?" |
+| Audit | What did the auditor find about suppliers or parts? | "Is that in the report? May we say so?" |
+
+| We may write, if it's true | We never write |
+|---|---|
+| "The records were ready in [number] days. Before, it took [number] weeks." | "They passed because of Luminovo." |
+| "The auditor had no findings about suppliers." | "Luminovo makes you ready for any audit." |
+
+The auditor judges the company, not our software. If there was a finding about suppliers or parts, we leave the audit out of the story.
+
+**What we can use afterwards:**
+- **Audit and finance both confirmed:** the best version of the missing case study. It answers all three points of deal C.
+- **Only the audit:** a story for medical device makers. It says nothing about money.
+- **Only finance:** still the missing case study, without the audit.
+
+**Ask first:** we don't know of a medical device maker that uses Luminovo. Customer success has to find one.
 
 ## Guide 2: Contract manufacturer (EMS)
 

@@ -23,7 +23,7 @@ G2 asked buyers of all kinds of software, not electronics teams. So this points 
 | A passed audit | Auditors judge the company, not its software. TQ Group and Grossenbacher already cover being ready for one. |
 | One more contract manufacturer | They already have most of the 32 stories. |
 
-**Would it win deal C?** Only in part. It answers "money back within a year". It answers "a medical device maker" only if the customer is one. The audit stays a question for a person.
+**Would it win deal C?** Only in part. It answers "money back within a year". It answers "a medical device maker" only if the customer is one. The audit stays a question for a person. If the customer makes medical devices, the guide has [three extra questions](INTERVIEW-GUIDES.md#if-the-customer-makes-medical-devices), so one interview could cover all three.
 
 ## How to get it
 
