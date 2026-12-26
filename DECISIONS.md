@@ -23,7 +23,6 @@ I turned down five ideas before this one ([DROPPED.md](bold-move/DROPPED.md)). S
 
 | Cut | Why |
 |---|---|
-| Interview guide for contract manufacturers | They have most of the 32 public stories already. The [questions for the missing story](sales/MISSING-STORY.md) are there. |
 | 15 of the 32 case studies in the sales tool | They mostly repeat the proof about faster quotes. |
 | SiliconExpert as second competitor | Its site blocks automated reading. We did not work around that and used Z2Data. |
 | A second stock source | Five others refused or did not answer automated lookups. In real use, Luminovo's own data replaces it. |

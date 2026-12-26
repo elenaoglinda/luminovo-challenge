@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Open every source page and confirm that the quotes in data.js and MISSING-STORY.md are really there.
-Also count the public case studies again, because MISSING-STORY.md says what none of them shows."""
+Also count the public case studies again, because MISSING-STORY.md and INTERVIEW-GUIDES.md say what none of them shows."""
 import concurrent.futures, re, shutil, subprocess, sys
 from pathlib import Path
 sys.dont_write_bytecode = True
@@ -47,6 +47,23 @@ note = (Path(__file__).parent / "MISSING-STORY.md").read_text()
 claims = re.findall(r'^- "(.+?)" \(\[.+?\]\((https?://\S+?)\)\)', note, re.M)
 
 
+guide = (Path(__file__).parent / "INTERVIEW-GUIDES.md").read_text()
+# INTERVIEW-GUIDES.md tells these stories in its own words. These are the words on the page behind each one.
+GUIDE = {
+ "ids-imaging-developments-systems": ["We have to be able to deliver"],
+ "swoboda": ["short-term bottlenecks become easier to avoid"],
+ "leuze": ["benchmark of 44 items", "10% savings potential"],
+ "fluidra": ["cross-referenced against EMS-reported costs"],
+ "alps-alpine": ["so that we can win the business"],
+ "nordes-ems": ["could cost us real money or even a customer", "helps us win a project"],
+ "sigmatron-international": ["We thought we understood our true burdened labor rates", "a core team of four"],
+ "datalink-revenue-growth": ["Three years into using Luminovo", "40% to 63%"],
+ "intus-elektronik": ["we lose significantly fewer projects"],
+ "lacon": ["helped us win more proposals"],
+ "nova-engineering": ["one of their biggest customers on the customer portal"],
+}
+
+
 def flat(s):
     return re.sub(r"\W+", "", norm(s)).lower()
 
@@ -56,6 +73,15 @@ def claim(c):
         return [] if flat(c[0]) in flat(text(get(c[1]))) else [f"MISSING-STORY.md: not on {c[1]}: {c[0]}"]
     except Exception as e:
         return [f"MISSING-STORY.md: did not open: {c[1]} ({e})"]
+
+
+def told_in_guide(item):
+    sid, words = item
+    try:
+        page = flat(text(get(BASE + sid)))
+    except Exception as e:
+        return [f"INTERVIEW-GUIDES.md: did not open: {sid} ({e})"]
+    return [f"INTERVIEW-GUIDES.md: not on {sid}: {w}" for w in words if flat(w) not in page]
 
 
 def story(sid):
@@ -71,15 +97,21 @@ def story(sid):
 
 ids = sorted(set(re.findall(r"/customers/case-studies/([a-z0-9-]+)", get(BASE.rstrip("/")))))
 with concurrent.futures.ThreadPoolExecutor(8) as pool:
-    first, second, third = pool.map(check, jobs), pool.map(claim, claims), pool.map(story, ids)
+    first, second, third, fourth = pool.map(check, jobs), pool.map(claim, claims), pool.map(story, ids), pool.map(told_in_guide, GUIDE.items())
     res, told, all_ = list(first), [b for r in second for b in r], list(third)
+    told += [b for r in fourth for b in r]
 bad = rules() + [b for r, _ in res for b in r] + told
 bad += [f"{s}: could not read the story ({f})" for s, k, f in all_ if not k]
 makers = [s for s, k, _ in all_ if k in ("OEM", "Automotive supplier")]
 speaks = [s for s, k, f in all_ if k and f]
 if f"all {len(ids)} public stories" not in note or len(makers) != 5:
     bad.append(f"MISSING-STORY.md is out of date: {len(ids)} stories, {len(makers)} from manufacturers")
+if f"all {len(ids)} public stories" not in guide:
+    bad.append(f"INTERVIEW-GUIDES.md is out of date: there are {len(ids)} stories now. Read the new ones first")
+linked = set(re.findall(r"/customers/case-studies/([a-z0-9-]+)", guide))
+if linked != set(GUIDE):
+    bad.append("INTERVIEW-GUIDES.md: stories without a check: " + ", ".join(sorted(linked ^ set(GUIDE))))
 if speaks:
     bad.append("MISSING-STORY.md is out of date: finance appears in " + ", ".join(speaks))
-print("\n".join(bad) or f"OK: {sum(n for _, n in res)} quotes found on {len(jobs)} pages\nOK: {len(claims)} claims about the missing story, {len(ids)} stories read, {len(makers)} from manufacturers, none mentions finance")
+print("\n".join(bad) or f"OK: {sum(n for _, n in res)} quotes found on {len(jobs)} pages\nOK: {len(claims)} claims about the missing story, {len(ids)} stories read, {len(makers)} from manufacturers, none mentions finance\nOK: {len(GUIDE)} stories behind the interview guides")
 sys.exit(bool(bad))

@@ -35,18 +35,13 @@ Steps 1 and 2 cost a few hours. They don't compete with the Crisis Desk for the 
 
 ## What to ask
 
-Invite two people: the buyer and someone from finance.
+Invite two people: the buyer and someone from finance. The questions, and the follow-ups for vague answers, are in [the interview guide for manufacturers](INTERVIEW-GUIDES.md#guide-1-manufacturer-oem).
 
-| Part | Question | If the answer is vague |
-|---|---|---|
-| Before | What did this product cost to build, and who worked that out? | "Which month is that number from?" |
-| Before | What went wrong because you saw the cost too late? | "Can you name one project?" |
-| Decision | Who had to say yes, and what did finance want to see? | "What was their hardest question?" |
-| Decision | What else did you look at? | "Why did you not choose it?" |
-| Rollout | What was the first thing that worked, and when? | "How many weeks after you signed?" |
-| Rollout | What was harder than expected? | "What would you do differently?" |
-| Results | How much did you find, and how much is in the books? | "Over one year, or the life of the product?" |
-| Results, to finance | How did you check that number? | "What did you compare it with? Would you sign it?" |
+## If finance says no
+
+Then we need a different story, not a softer number. The first backup is **a delivery that was saved**: one part, followed from the first warning to the day it arrived. Production confirms it with dates, so finance doesn't have to approve an amount. The guide has three more.
+
+No backup proves that it paid for itself. That's why the confirmed amount stays the one missing story.
 
 ## Rules for the number
 

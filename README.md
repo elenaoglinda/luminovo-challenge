@@ -2,7 +2,7 @@
 
 Four parts that work as one system: the radar finds a reason to talk, the sales tool and the battlecard bring proof, the Crisis Desk asks for a parts list, and the impact model shows what it could earn.
 
-Still open: three radar runs and the video. What was decided and why: [DECISIONS.md](DECISIONS.md), two pages.
+Still open: the last radar runs and the video. What was decided and why: [DECISIONS.md](DECISIONS.md), two pages.
 
 ## Running in 10 minutes
 
@@ -60,6 +60,7 @@ Open `sales/index.html` in a browser. It works offline and needs no install. Ent
 - If the tool does not know an objection, it says so. Then type `/deal` in Claude Code with the industry, contact and objection.
 - The three test deals and where a person steps in: `sales/DEALS.md`.
 - The one case study that is missing, why, and how to get it: `sales/MISSING-STORY.md`.
+- Two interview guides, for a manufacturer and a contract manufacturer, with backup goals: `sales/INTERVIEW-GUIDES.md`.
 
 ## Use the Crisis Desk
 
