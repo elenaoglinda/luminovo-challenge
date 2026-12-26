@@ -15,6 +15,8 @@ Ideally a medical device maker. But the confirmed number matters more than the i
 
 G2 asked buyers of all kinds of software, not electronics teams. So this points in one direction, but proves nothing about Luminovo's own deals.
 
+**Finance has doubted such numbers before.** In a 2017 survey by the consultancy Protiviti, half of the finance people said that only 20 percent of the claimed savings reach the bottom line ([Protiviti](https://blog.protiviti.com/2018/01/08/perception-vs-reality-procurements-true-value-comes-savings/)). The survey is old, and the post doesn't say how many people answered. A newer one, from August 2026, asked 2,005 procurement leaders but nobody in finance: 61% call the relationship collaborative, yet keep separate scorecards ([CFO.com](https://www.cfo.com/news/one-in-10-chief-procurement-officers-have-no-shared-metrics-with-cfos-agiloft/830524/)). Both sites block our script, so the pages were read in a browser on 27 December 2026.
+
 ## Why not another story
 
 | Other option | Why it comes second |

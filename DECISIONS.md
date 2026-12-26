@@ -8,7 +8,7 @@ Draft of 25 December 2026, after two of the five radar runs.
 
 **The demo page.** The question "How soon will we see results?" is answered with "up to a year". The year is about ERP projects, but it stands where people decide whether to book. The fix is a few lines of text, and it helps every visitor who already wants to talk.
 
-Then one rule for quote times, then the hidden customer stories for manufacturers. Quotes and new texts: [AUDIT.md](messaging/AUDIT.md).
+Then one rule for quote times, then the hidden customer stories for manufacturers. I would also replace the AI-generated pictures: real people first, stock photos where there are none. Three AI faces stand next to the customer rating on the homepage. Quotes and new texts: [AUDIT.md](messaging/AUDIT.md).
 
 The agent also wanted "savings found are sold as savings made" in the top three. I took it out. The homepage says "identified", which is correct. Where other pages go further, a few words fix it.
 
@@ -25,7 +25,7 @@ I turned down five ideas before this one ([DROPPED.md](bold-move/DROPPED.md)). S
 |---|---|
 | 15 of the 32 case studies in the sales tool | They mostly repeat the proof about faster quotes. |
 | SiliconExpert as second competitor | Its site blocks automated reading. We did not work around that and used Z2Data. |
-| A second stock source | Five others refused or did not answer automated lookups. In real use, Luminovo's own data replaces it. |
+| A second stock source | Five others refused or did not answer automated lookups. Read in a browser, they changed the picture (see below). |
 | Live connections to HubSpot, Slack or n8n | The brief allows public information only. |
 
 ## Where the system fails
@@ -33,6 +33,7 @@ I turned down five ideas before this one ([DROPPED.md](bold-move/DROPPED.md)). S
 - **It misses news.** Run 1 missed the EU chemicals agency's final opinions on restricting PFAS. The search matched the everyday word "reach". The error stays in the log.
 - **It takes a page at its word.** One stock index showed 114,912 pieces of a capacitor that had 110. The desk now trusts only the live page.
 - **It sees less than a person.** The script read one of seven slides on the procurement page, and the agent wrote that five voices were all there is. Clicking through the page showed the mistake.
+- **It takes one seller for the whole market.** Our example letter calls a capacitor at risk because one distributor had too few. Two days later, Farnell alone had 52,505. The real problem is the next order, which takes up to 61 weeks. Before a real letter goes out, a person has to check more sellers.
 - **Its answers age overnight.** The same capacitor went from 110 to 1,005 pieces in a day. A letter is true for its date only.
 - **It hears words, not meaning.** Given five new objections, the sales tool misread two. "Our auditors never accept savings" got an answer about audits. Both are fixed and tested, but a new phrase can still fool it.
 - **Checked is not the same as true.** The checks confirm that a quote is still on its page. They cannot tell if the claim is right.

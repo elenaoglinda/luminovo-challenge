@@ -32,7 +32,7 @@ Open `impact/index.html`. It works offline. Change any number in a box, or switc
 1. Open this folder in Claude Code.
 2. Type `/radar`.
 
-It collects new items from the public sources in `radar/sources.json`, decides on each one, checks its own evidence, and writes `report.md` in a new folder under `radar/runs/`.
+It collects new items from the public sources in `radar/sources.json`, decides on each one, checks its own evidence, and writes `report.md` in a new folder under `radar/runs/`. What a person found in sources that block it: `radar/READ-BY-HAND.md`.
 
 To try new input, add a news feed to the list in `radar/sources.json` and run it again. For example:
 
@@ -82,18 +82,18 @@ Open `sales/index.html` in a browser. It works offline and needs no install. Ent
 
 Open `battlecard/calcuquote.pdf`, or `battlecard/calcuquote.html` in a browser. It is one page for sales reps, and every underlined phrase opens its source.
 
-- `python3 battlecard/check.py` confirms that the words behind each claim are still on the source pages. It cannot tell you whether a claim is still true in the product.
+- `python3 battlecard/check.py` confirms that the words behind each claim are still on the source pages. It cannot tell you whether a claim is still true in the product. Capterra blocks scripts, so those claims are listed as not checked. They were read in a browser on 27 December 2026.
 - How it was made, what marketing should fix and what is still open: `battlecard/NOTES.md`.
 
 ## Read the messaging audit
 
 Start with `messaging/AUDIT.md`. Open `messaging/section.html` in a browser to see the rewritten website section.
 
-`messaging/EVIDENCE.md` lists what works, what doesn't and where pages contradict each other, each with a quote and a link. `python3 messaging/check.py` confirms that the quotes are still on the pages. One review site blocks scripts, so its three quotes are listed as not checked.
+`messaging/EVIDENCE.md` lists what works, what doesn't and where pages contradict each other, each with a quote and a link. `python3 messaging/check.py` confirms that the quotes are still on the pages. One review site blocks scripts, so its three quotes are listed as not checked. They were read in a browser on 27 December 2026.
 
 ## Known limits
 
-- The Crisis Desk reads stock at one distributor, LCSC. A part that is sold out there may be available elsewhere. In real use, Luminovo's own supplier data should replace it.
+- The Crisis Desk reads stock at one distributor, LCSC. A part that is short there may be easy to buy elsewhere. That is the case for the capacitor in our example letter (see `bold-move/CRISIS-DESK.md`). In real use, Luminovo's own supplier data should replace it.
 - It reads CSV files and pasted tables, not Excel files.
 - No native speaker has checked its German pages yet.
 - The impact model rests on public averages and on our own guesses. Nobody has tested the Crisis Desk with a buyer.

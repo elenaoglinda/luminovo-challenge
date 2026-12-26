@@ -50,7 +50,24 @@ Two sources of change: gaps we found ourselves, and the content lead's reaction.
 
 **What the second day showed:** on 24 December the distributor had 110 pieces of the scarcest capacitor. On 25 December it had 1,005. The letter went from 55 deliverable units to 502. The second part went from 3,845 pieces to 19,045 and is no longer at risk. So a letter is only true for its date, and the next update is part of the promise.
 
+**What five more sellers showed:** on 27 December the scarcest capacitor was looked up in a browser, at sellers that refuse automated lookups. The order needs 2,000 pieces.
+
+| Seller | In stock | A new order takes |
+|---|---|---|
+| [Future Electronics](https://www.futureelectronics.com/p/passives--capacitors--ceramic-capacitors--multilayer-ceramic-capacitors/cl31b225kchsnne-samsung-electro-mechanics-5050148) | 758,000 | More than 52 weeks |
+| [Farnell UK](https://uk.farnell.com/samsung-electro-mechanics/cl31b225kchsnne/cap-2-2uf-100v-mlcc-1206/dp/3013529) | 52,505 | 23 weeks |
+| [Arrow](https://www.arrow.com/en/products/cl31b225kchsnne/samsung-electro-mechanics.html) | 15,697 | 52 weeks |
+| [DigiKey](https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL31B225KCHSNNE/3888796) | 0 | 61 weeks |
+| [TME](https://www.tme.eu/en/details/cl31b225kchsnne-0/mlcc-smd-capacitors/samsung/cl31b225kchsnne/) | Withdrawn from sale | Not shown |
+
+So our example letter is too gloomy. "Not the full order yet" was true for the one distributor it names, but any of the first three sellers could cover the order. The shortage is still real: whoever runs out now waits months, often more than a year. The better answer to the customer is "Yes, if we buy now."
+
+We don't count the totals on Octopart. It showed other numbers for DigiKey and Arrow than the shops themselves.
+
+**What has to change before a real letter goes out:** a person looks at two more sellers for every part at risk, and the desk counts what they find. The [posted letter](v2/invitation.pdf) needs it too. It calls capacitors "not in stock" that are only missing at one distributor. This is not built yet.
+
 **Still open**
+- A second seller for every part at risk, as described above.
 - An engineer has to check the suggested backup part. The product engineer's "OK" does not say that this was done.
 - A native speaker who works in purchasing has to read all German pages. A lawyer has to read the invitation.
 - We do not know if the findings page leads to more second meetings. So the impact model still uses the same numbers.
@@ -111,7 +128,7 @@ Answer: the product uses three Nexperia parts. All three were in stock that day,
 
 An engineer has to approve either swap. Samsung's own pages list both parts as in mass production, so they are not being phased out.
 
-**Limits:** stock comes from one distributor. Four others and Octopart refused or did not answer automated lookups. Low stock at one seller does not prove a shortage of that part.
+**Limits:** stock comes from one distributor. Four others and Octopart refused or did not answer automated lookups. Low stock at one seller does not prove a shortage of that part, and on 27 December it turned out not to be one (see "What five more sellers showed").
 
 **Other options looked at:**
 - STMicroelectronics: long lead times and a reported price rise on 1 January 2027, not confirmed by ST (search results only). This product has no ST parts.
