@@ -8,7 +8,7 @@ Draft of 25 December 2026, after two of the five radar runs.
 
 **The demo page.** The question "How soon will we see results?" is answered with "up to a year". The year is about ERP projects, but it stands where people decide whether to book. The fix is a few lines of text, and it helps every visitor who already wants to talk.
 
-Then one rule for quote times, then the hidden customer stories for manufacturers. I would also replace the AI-generated pictures: real people first, stock photos where there are none. Three AI faces stand next to the customer rating on the homepage. Quotes and new texts: [AUDIT.md](messaging/AUDIT.md).
+Then one rule for quote times, then the hidden customer stories for manufacturers. I would also replace the AI-generated pictures: real people first, stock photos where there are none. Three AI faces stand next to the customer rating on the homepage. And some errors need fixing today: four blog posts show broken tables, and the American Quoter page has a typo in its headline. Quotes and new texts: [AUDIT.md](messaging/AUDIT.md).
 
 The agent also wanted "savings found are sold as savings made" in the top three. I took it out. The homepage says "identified", which is correct. Where other pages go further, a few words fix it.
 

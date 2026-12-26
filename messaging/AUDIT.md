@@ -94,6 +94,30 @@ Start with the three faces at the top of the homepage. They are the smallest cha
 
 This is a judgment. We have no data that the pictures cost leads.
 
+## Errors to fix right away
+
+On 27 December 2026 we searched all 377 English pages in the sitemap and looked at the errors that visitors see most in a browser.
+
+| Page | What is wrong |
+|---|---|
+| [American Quoter](https://luminovo.com/american-quoter), a campaign page | The headline has no space: `BOM?Try` less than a day. The comparison shows `&lt;1 day` instead of "<1 day". |
+| [American Quoter in German](https://luminovo.com/de/american-quoter) | The same code: `&lt;1 Tag` |
+| Blog: [supplier relationships](https://luminovo.com/resources/blog/supplier-relationship-management-electronics) | The table is broken. Every cell is a line of its own, between bars and `---`. |
+| Blog: [component procurement for OEMs](https://luminovo.com/resources/blog/electronic-component-procurement-oems) | Same broken table: `---` |
+| Blog: [quoting in Excel](https://luminovo.com/resources/blog/manufacturing-quoting-software-excel) | Same broken table: `---` |
+| Blog: [common BOM errors](https://luminovo.com/resources/blog/common-bom-errors-oem-vs-ems) | Same broken table: `---`. The sentence before it promises a summary. |
+| Event: [IPC APEX 2025](https://luminovo.com/events/ipc-apex-expo-2025) | A doubled word: `access access` |
+| [German reseller terms](https://luminovo.com/legal/gtc/reseller/de) | A doubled word: `die die Bereitstellung` |
+| Partner profiles: [1](https://luminovo.com/ambassador/francois-laverdet) `advantage.The`, [2](https://luminovo.com/ambassador/yannik-pilger) `companies.We`, [3](https://luminovo.com/ambassador/helmut-fischer) `involved.Simbiosis`, [4](https://luminovo.com/ambassador/manuel-raventos) `markets.We`, [5](https://luminovo.com/platform/partners/pcb-express) `performance.Our` | No space between two sentences |
+
+**Start with the campaign page.** The errors are in its headline and in the line that is supposed to convince: how fast a quote is done.
+
+**Then the four tables.** They look exactly the same, so they probably share one cause. Other blog posts have working tables, so the blog can show them. One of the four posts is about errors in parts lists, which makes a broken table look worse.
+
+**So it doesn't happen again:** search every page for `---` and `&lt;` before it goes live. A script can do that.
+
+The German blog has none of these broken tables, and we found no dead links inside the site. This was a search for typical errors, not a full proofread.
+
 ## Close, but not in the top three
 
 Leuze's 17% is a saving an analysis found. The homepage says "identified", which is right. The cost engineering page says "lower production cost", which goes too far. That takes a change of a few words, not a new message.
