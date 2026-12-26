@@ -98,5 +98,35 @@ ok("findings: same shape in German, no English left", cases.concat([[M, caps, MS
 ok("the CRM note carries what the findings page adds", handover(f1.c, f1.j, f1.F).note.includes("Also checked, Nexperia parts: One is in stock but has no confirmed second maker: BSS84AK-215.\nNot checked: 1 part type"), true);
 ok("the letter says who asked", [plain(f1.c, f1.L).includes("You asked if we can still deliver your 1,000 units."), plain(g.c, g.L).includes("Sie haben gefragt, ob wir Ihre Bestellung noch liefern können.")], [true, true]);
 
+// other sellers: one shop is not the market
+const at = (seller, stock, weeks) => ({ seller, stock, weeks: weeks || 0 }), CAP = "CL31B225KCHSNNE";
+const with2 = (first, extra, o) => run(C1, caps, [first], { more: { [CAP]: extra }, looked: "27 December 2026", ...o });
+const three = [at("Future Electronics", 758000, 52), at("Farnell", 52505, 23), at("Arrow", 15697, 52)];
+const b0 = with2(live(CAP, "Samsung", 0), three);
+ok("sellers: sold out at the first, enough at others means buy now", [b0.states[0], b0.a.level, b0.j.risk.length, b0.j.rows[0].look], ["buy", "buy", 0, 0]);
+ok("sellers: the answer", b0.a.text, "Yes, if we buy now. There are enough ceramic capacitors in stock for all 1,000 units. We have to buy one type from other distributors. If it sells out, a new delivery can take 52 weeks.");
+ok("sellers: the row in the letter", [b0.L.table[0].found, b0.L.table[0].doing], ["In stock at Future Electronics, Farnell and Arrow.", "A new delivery can take 52 weeks."]);
+ok("sellers: the letter says who was asked and when", b0.L.limits[0], "Stock was checked at LCSC on 24 December 2026. For 1 part, we also looked at Future Electronics, Farnell and Arrow on 27 December 2026. Stock changes every day, and nothing is reserved yet.");
+ok("sellers: the same day is not said twice", with2(live(CAP, "Samsung", 0), three, { looked: "24 December 2026" }).L.limits[0].split("December").length, 2);
+ok("sellers: a shortage needs two more looks", [[], [at("Arrow", 0)], [at("Arrow", 0), at("TME", 0)]].map(x => with2(live(CAP, "Samsung", 110), x).j.rows[0].look), [2, 1, 0]);
+ok("sellers: low stock needs them too, enough stock does not", [2000, 10000].map(n => run(C1, caps, [live(CAP, "Samsung", n)]).j.rows[0].look), [2, 0]);
+ok("sellers: zero everywhere is said plainly", with2(live(CAP, "Samsung", 0), [at("Arrow", 0), at("TME", 0)]).a.text.startsWith("Not yet. One of the ceramic capacitors is sold out at every distributor we checked."), true);
+ok("sellers: stock is added up", [with2(live(CAP, "Samsung", 110), [at("Arrow", 890), at("TME", 0)]).j.units, with2(live(CAP, "Samsung", 110), [at("Arrow", 1890)]).states[0]], [500, "thin"]);
+ok("sellers: the first shop alone is enough, so nothing to rush", with2(live(CAP, "Samsung", 2000), [at("Arrow", 9e6, 52)]).states[0], "covered");
+ok("sellers: own stock closes the gap", with2(live(CAP, "Samsung", 0), three, { own: { [CAP]: 2000 } }).states[0], "covered");
+const gone = { part: CAP, problem: "Not found at LCSC. It may be sold out there, or never sold there." }, broken = { part: CAP, problem: "The stock check failed: timeout" };
+ok("sellers: not found at LCSC, found elsewhere", [with2(gone, []).states[0], with2(gone, []).j.rows[0].look, with2(gone, three).states[0], with2(gone, [at("Arrow", 0), at("TME", 0)]).states[0]], ["unknown", 2, "buy", "unknown"]);
+ok("sellers: a failed lookup is not counted as a look", with2(broken, [at("Arrow", 500)]).j.rows[0].why, "500 pieces in stock at Arrow. Enough for 250 of 1,000 units.");
+ok("sellers: more stock never replaces a second maker", run(H + "D1,1,Nexperia,BSS84AK-215,", nexperia, [live("BSS84AK-215", "Nexperia", 0)], { more: { [flat("BSS84AK-215")]: three } }).states[0], "single");
+ok("sellers: German", de(C1, caps, [live(CAP, "Samsung", 0)], { more: { [CAP]: three }, looked: "27. Dezember 2026" }).a.text, "Ja, wenn wir jetzt kaufen. Es gibt genug Keramikkondensatoren für alle 1.000 Einheiten. Für einen Typ brauchen wir andere Distributoren. Ist er ausverkauft, kann eine neue Lieferung 52 Wochen dauern.");
+ok("sellers: the CRM note says it", handover(b0.c, b0.j).note.includes("Result: Yes, if you buy now. 0 at risk, 1 to buy now, 0 not confirmed, 0 covered"), true);
+const f2 = page(M, caps, [live(CAP, "Samsung", 0), ...MS.slice(1)], { more: { [CAP]: three }, looked: "27 December 2026" });
+ok("sellers: findings page", [f2.F.title, f2.F.table[0].found], ["We checked two ceramic capacitors in your pump. One has to be bought now.", "You need 2,000. The first distributor has none. Future Electronics, Farnell and Arrow have 826,202. If they sell out, a new delivery can take 52 weeks."]);
+ok("sellers: findings page names what was looked at", f2.F.limits.slice(0, 2), ["The stock is from the distributor LCSC, on 24 December 2026. For one part, a person also looked at Future Electronics, Farnell and Arrow on 27 December 2026.", "Your own stock and your supplier contracts are not included."]);
+const pairs = [[0, three], [110, [at("Arrow", 890), at("TME", 0)]], [110, [at("Arrow", 2500, 1)]], [0, [at("Arrow", 0), at("TME", 0)]], [0, [at("Arrow", 9e6)]]];
+ok("sellers: same shape in German, no English left", pairs.map(([n, x]) => { const go = o => page(M, caps, [live(CAP, "Samsung", n), ...MS.slice(1)], { more: { [CAP]: x }, looked: "D", ...o }), a = go({}), b = go({ lang: "de" });
+  const t = (plain(b.c, b.L) + plainFindings(b.c, b.F) + words(b.c).picture(b.c, 9, 1, 2, 3)).replace(/https?:\S+/g, "").replace(/Future Electronics|\(?100V X7R 1206\)?/g, "");
+  return [a.a.level === b.a.level && a.L.table.length === b.L.table.length && a.L.limits.length === b.L.limits.length && a.F.limits.length === b.F.limits.length && a.F.table.length === b.F.table.length, (ENGLISH.exec(t) || [""])[0]]; }), pairs.map(() => [true, ""]));
+
 print(bad ? bad + " of " + done + " rule tests failed" : "OK: " + done + " rule tests passed");
 if (bad) throw new Error("rule tests failed");

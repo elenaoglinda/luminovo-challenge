@@ -9,65 +9,65 @@ const SAVED = {
    "part": "CL10B224KA8NNNC",
    "maker": "Samsung Electro-Mechanics",
    "about": "220nF ±10% 25V Ceramic Capacitor X7R 0603",
-   "stock": 432600,
+   "stock": 430600,
    "url": "https://www.lcsc.com/product-detail/C21120.html",
-   "checked": "2026-12-24T15:06:00+00:00"
+   "checked": "2026-12-26T22:59:21+00:00"
   },
   "CL31A476MPHNNNE": {
    "part": "CL31A476MPHNNNE",
    "maker": "Samsung Electro-Mechanics",
    "about": "47uF ±20% 10V Ceramic Capacitor X5R 1206",
-   "stock": 3845,
+   "stock": 0,
    "url": "https://www.lcsc.com/product-detail/C96123.html",
-   "checked": "2026-12-24T15:06:00+00:00"
+   "checked": "2026-12-26T22:59:21+00:00"
   },
   "CL10B104KC8NNNC": {
    "part": "CL10B104KC8NNNC",
    "maker": "Samsung Electro-Mechanics",
    "about": "100nF ±10% 100V Ceramic Capacitor X7R 0603",
-   "stock": 295950,
+   "stock": 290750,
    "url": "https://www.lcsc.com/product-detail/C15725.html",
-   "checked": "2026-12-24T15:06:00+00:00"
+   "checked": "2026-12-26T22:59:21+00:00"
   },
   "CL10A225KP8NNNC": {
    "part": "CL10A225KP8NNNC",
    "maker": "Samsung Electro-Mechanics",
    "about": "2.2uF ±10% 10V Ceramic Capacitor X5R 0603",
-   "stock": 133550,
+   "stock": 111300,
    "url": "https://www.lcsc.com/product-detail/C1607.html",
-   "checked": "2026-12-24T15:06:00+00:00"
+   "checked": "2026-12-26T22:59:21+00:00"
   },
   "CL31B225KCHSNNE": {
    "part": "CL31B225KCHSNNE",
    "maker": "Samsung Electro-Mechanics",
    "about": "2.2uF ±10% 100V Ceramic Capacitor X7R 1206",
-   "stock": 110,
+   "stock": 0,
    "url": "https://www.lcsc.com/product-detail/C170101.html",
-   "checked": "2026-12-24T15:06:00+00:00"
+   "checked": "2026-12-26T22:59:21+00:00"
   },
   "CL31B105KCHNNNE": {
    "part": "CL31B105KCHNNNE",
    "maker": "Samsung Electro-Mechanics",
    "about": "1uF ±10% 100V Ceramic Capacitor X7R 1206",
-   "stock": 227160,
+   "stock": 518830,
    "url": "https://www.lcsc.com/product-detail/C13832.html",
-   "checked": "2026-12-24T15:06:00+00:00"
+   "checked": "2026-12-26T22:59:21+00:00"
   },
   "CL10C101JC8NNNC": {
    "part": "CL10C101JC8NNNC",
    "maker": "Samsung Electro-Mechanics",
    "about": "100pF ±5% 100V Ceramic Capacitor C0G 0603",
-   "stock": 61200,
+   "stock": 53300,
    "url": "https://www.lcsc.com/product-detail/C296717.html",
-   "checked": "2026-12-24T15:06:00+00:00"
+   "checked": "2026-12-26T22:59:21+00:00"
   },
   "CL10A105KA8NNNC": {
    "part": "CL10A105KA8NNNC",
    "maker": "Samsung Electro-Mechanics",
    "about": "1uF ±10% 25V Ceramic Capacitor X5R 0603",
-   "stock": 5949920,
+   "stock": 5849910,
    "url": "https://www.lcsc.com/product-detail/C5673.html",
-   "checked": "2026-12-24T15:06:00+00:00"
+   "checked": "2026-12-26T22:59:21+00:00"
   },
   "AEK1010470M100R": {
    "part": "AEK1010470M100R",
@@ -77,33 +77,33 @@ const SAVED = {
    "part": "CL21A106KPFNNNE",
    "maker": "Samsung Electro-Mechanics",
    "about": "10uF ±10% 10V Ceramic Capacitor X5R 0805",
-   "stock": 570120,
+   "stock": 494600,
    "url": "https://www.lcsc.com/product-detail/C17024.html",
-   "checked": "2026-12-24T15:06:00+00:00"
+   "checked": "2026-12-26T22:59:21+00:00"
   },
   "PMEG10010ELRX": {
    "part": "PMEG10010ELRX",
    "maker": "Nexperia",
    "about": "Diode 100V 1A Surface Mount SOD-123W",
-   "stock": 14025,
+   "stock": 13485,
    "url": "https://www.lcsc.com/product-detail/C179426.html",
-   "checked": "2026-12-24T15:06:01+00:00"
+   "checked": "2026-12-26T22:59:22+00:00"
   },
   "PMEG10030ELPX": {
    "part": "PMEG10030ELPX",
    "maker": "Nexperia",
    "about": "Diode 1 Independent 100V 3A Surface Mount SOD-128",
-   "stock": 36805,
+   "stock": 36150,
    "url": "https://www.lcsc.com/product-detail/C5260346.html",
-   "checked": "2026-12-24T15:06:01+00:00"
+   "checked": "2026-12-26T22:59:22+00:00"
   },
   "BAT46W7F": {
    "part": "BAT46W-7-F",
    "maker": "DIODES",
    "about": "1 Independent 100V 450mV@10mA 150mA SOD-123 Single Diodes RoHS",
-   "stock": 23450,
+   "stock": 23315,
    "url": "https://www.lcsc.com/product-detail/C83152.html",
-   "checked": "2026-12-24T15:06:01+00:00"
+   "checked": "2026-12-26T22:59:22+00:00"
   },
   "BAT46WHE3TP": {
    "part": "BAT46WHE3-TP",
@@ -113,17 +113,17 @@ const SAVED = {
    "part": "ESD5B5.0ST1G",
    "maker": "onsemi",
    "about": "nan",
-   "stock": 200740,
+   "stock": 198620,
    "url": "https://www.lcsc.com/product-detail/C93623.html",
-   "checked": "2026-12-24T15:06:01+00:00"
+   "checked": "2026-12-26T22:59:22+00:00"
   },
   "PESD2CANFD24VTR": {
    "part": "PESD2CANFD24V-TR",
    "maker": "ElecSuper",
    "about": "42VC Clamp 8A Ipp ESD DIODE SOT-23",
-   "stock": 57560,
+   "stock": 57260,
    "url": "https://www.lcsc.com/product-detail/C39832198.html",
-   "checked": "2026-12-24T15:06:02+00:00"
+   "checked": "2026-12-26T22:59:22+00:00"
   },
   "ESDONCAN1LT": {
    "part": "ESDONCAN1LT",
@@ -135,23 +135,23 @@ const SAVED = {
    "about": "1 Independent 100V 550mV@1.5A 2.1A DO-221AD Single Diodes RoHS",
    "stock": 58,
    "url": "https://www.lcsc.com/product-detail/C3760174.html",
-   "checked": "2026-12-24T15:06:02+00:00"
+   "checked": "2026-12-26T22:59:23+00:00"
   },
   "MMSZ4685T1G": {
    "part": "MMSZ4685T1G",
    "maker": "onsemi",
    "about": "Zener Diode Independent 3.6V 500mW Surface Mount SOD-123",
-   "stock": 7900,
+   "stock": 7840,
    "url": "https://www.lcsc.com/product-detail/C66886.html",
-   "checked": "2026-12-24T15:06:02+00:00"
+   "checked": "2026-12-26T22:59:23+00:00"
   },
   "SMCJ70A": {
    "part": "SMCJ70A",
    "maker": "R+O",
    "about": "113VC Clamp 13.3A Ipp TVS DIODE SMC(DO-214AB)",
-   "stock": 8160,
+   "stock": 7960,
    "url": "https://www.lcsc.com/product-detail/C42371546.html",
-   "checked": "2026-12-24T15:06:02+00:00"
+   "checked": "2026-12-26T22:59:23+00:00"
   },
   "SMCJ70A13F": {
    "part": "SMCJ70A-13-F",
@@ -159,15 +159,15 @@ const SAVED = {
    "about": "113VC Clamp 13.3A Ipp TVS DIODE SMC",
    "stock": 2300,
    "url": "https://www.lcsc.com/product-detail/C135194.html",
-   "checked": "2026-12-24T15:06:03+00:00"
+   "checked": "2026-12-26T22:59:23+00:00"
   },
   "MMSZ5246B7F": {
    "part": "MMSZ5246B-7-F",
    "maker": "DIODES",
    "about": "Zener Diode Independent 16V 370mW Surface Mount SOD-123",
-   "stock": 8980,
+   "stock": 8960,
    "url": "https://www.lcsc.com/product-detail/C74710.html",
-   "checked": "2026-12-24T15:06:03+00:00"
+   "checked": "2026-12-26T22:59:23+00:00"
   },
   "MMSZ5246BHE308": {
    "part": "MMSZ5246B-HE3-08",
@@ -177,17 +177,17 @@ const SAVED = {
    "part": "BZT52C5V1S-7-F",
    "maker": "DIODES",
    "about": "Zener Diode Independent 5.1V 200mW Surface Mount SOD-323",
-   "stock": 26780,
+   "stock": 26660,
    "url": "https://www.lcsc.com/product-detail/C151348.html",
-   "checked": "2026-12-24T15:06:03+00:00"
+   "checked": "2026-12-26T22:59:24+00:00"
   },
   "MURS360": {
    "part": "MURS360",
-   "maker": "LGE",
-   "about": "50ns 600V 1 Independent 1.25V@3A 3A SMC Single Diodes ",
-   "stock": 590,
-   "url": "https://www.lcsc.com/product-detail/C5186089.html",
-   "checked": "2026-12-24T15:06:03+00:00"
+   "maker": "SMC",
+   "about": "50ns 1 Independent 600V 1.25V@3A 3A SMC Single Diodes RoHS",
+   "stock": 630,
+   "url": "https://www.lcsc.com/product-detail/C499770.html",
+   "checked": "2026-12-26T22:59:24+00:00"
   },
   "MMSZ5267BT1G": {
    "part": "MMSZ5267BT1G",
@@ -195,7 +195,7 @@ const SAVED = {
    "about": "Zener Diode Independent 75V 500mW Surface Mount SOD-123",
    "stock": 4220,
    "url": "https://www.lcsc.com/product-detail/C80160.html",
-   "checked": "2026-12-24T15:06:03+00:00"
+   "checked": "2026-12-26T22:59:24+00:00"
   },
   "662024231722": {
    "part": "662024231722",
@@ -205,9 +205,9 @@ const SAVED = {
    "part": "B4B-PH-SM4-TB(LF)(SN)",
    "maker": "JST",
    "about": "Connector Header 4 position 2mm Pitch 2A Surface Mount,Vertical -25℃~+85℃",
-   "stock": 7585,
+   "stock": 6755,
    "url": "https://www.lcsc.com/product-detail/C160354.html",
-   "checked": "2026-12-24T15:06:04+00:00"
+   "checked": "2026-12-26T22:59:24+00:00"
   },
   "620304124022": {
    "part": "620304124022",
@@ -219,15 +219,15 @@ const SAVED = {
    "about": "USB 2.0 1 12P -40℃~+85℃ Surface Mount, Right Angle SMD USB, DVI, HDMI Connector Assemblies RoHS",
    "stock": 0,
    "url": "https://www.lcsc.com/product-detail/C3020560.html",
-   "checked": "2026-12-24T15:06:04+00:00"
+   "checked": "2026-12-26T22:59:24+00:00"
   },
   "B3BPHSM4TBLFSN": {
    "part": "B3B-PH-SM4-TB(LF)(SN)",
    "maker": "JST",
    "about": "Connector Header 3 position 2mm Pitch 2A Surface Mount,Vertical -25℃~+85℃",
-   "stock": 5125,
+   "stock": 4950,
    "url": "https://www.lcsc.com/product-detail/C160353.html",
-   "checked": "2026-12-24T15:06:04+00:00"
+   "checked": "2026-12-26T22:59:25+00:00"
   },
   "620303124022": {
    "part": "620303124022",
@@ -237,9 +237,9 @@ const SAVED = {
    "part": "B2B-PH-SM4-TB(LF)(SN)",
    "maker": "JST",
    "about": "Connector Header 2 position 2mm Pitch 2A Surface Mount,Vertical -25℃~+85℃",
-   "stock": 100525,
+   "stock": 110895,
    "url": "https://www.lcsc.com/product-detail/C160352.html",
-   "checked": "2026-12-24T15:06:04+00:00"
+   "checked": "2026-12-26T22:59:25+00:00"
   },
   "620302124022": {
    "part": "620302124022",
@@ -249,9 +249,9 @@ const SAVED = {
    "part": "SRN8040-220M",
    "maker": "BOURNS",
    "about": "2.2A 22uH ±20% 100mΩ 2.2A SMD,8.2x7.9mm Fixed Inductors RoHS",
-   "stock": 568,
+   "stock": 563,
    "url": "https://www.lcsc.com/product-detail/C2041547.html",
-   "checked": "2026-12-24T15:06:05+00:00"
+   "checked": "2026-12-26T22:59:25+00:00"
   },
   "NR8040T220M": {
    "part": "NR8040T220M",
@@ -261,9 +261,9 @@ const SAVED = {
    "part": "LTST-C190KRKT",
    "maker": "LITEON",
    "about": "Red 639nm LED Indication - Discrete 2V 0603",
-   "stock": 225920,
+   "stock": 218880,
    "url": "https://www.lcsc.com/product-detail/C94869.html",
-   "checked": "2026-12-24T15:06:05+00:00"
+   "checked": "2026-12-26T22:59:25+00:00"
   },
   "LTSTC190KGKT": {
    "part": "LTST-C190KGKT",
@@ -271,7 +271,7 @@ const SAVED = {
    "about": "Yellow Green 574nm LED Indication - Discrete 2V 0603",
    "stock": 0,
    "url": "https://www.lcsc.com/product-detail/C125094.html",
-   "checked": "2026-12-24T15:06:05+00:00"
+   "checked": "2026-12-26T22:59:25+00:00"
   },
   "225852E": {
    "part": "225852-E",
@@ -291,47 +291,47 @@ const SAVED = {
    "about": "N-Channel 100V 2.3A 2.4W Surface Mount SOT-223",
    "stock": 4,
    "url": "https://www.lcsc.com/product-detail/C258216.html",
-   "checked": "2026-12-24T15:06:06+00:00"
+   "checked": "2026-12-26T22:59:26+00:00"
   },
   "IPT012N08N5": {
    "part": "IPT012N08N5",
    "maker": "Infineon",
    "about": "N-Channel 80V 375W HSOF-8",
-   "stock": 1885,
+   "stock": 1870,
    "url": "https://www.lcsc.com/product-detail/C531199.html",
-   "checked": "2026-12-24T15:06:06+00:00"
+   "checked": "2026-12-26T22:59:26+00:00"
   },
   "HYG012N08NS1TA": {
    "part": "HYG012N08NS1TA",
    "maker": "HUAYI",
    "about": "N-Channel 80V 420A 428.5W Surface Mount TOLL",
-   "stock": 576,
+   "stock": 2,
    "url": "https://www.lcsc.com/product-detail/C2923686.html",
-   "checked": "2026-12-24T15:06:06+00:00"
+   "checked": "2026-12-26T22:59:27+00:00"
   },
   "BSS84AK215": {
    "part": "BSS84AK,215",
    "maker": "Nexperia",
    "about": "P-Channel 50V 180mA 420mW Surface Mount SOT-23",
-   "stock": 80860,
+   "stock": 65340,
    "url": "https://www.lcsc.com/product-detail/C127273.html",
-   "checked": "2026-12-24T15:06:05+00:00"
+   "checked": "2026-12-26T22:59:26+00:00"
   },
   "ZXMP10A17GTA": {
    "part": "ZXMP10A17GTA",
    "maker": "DIODES",
    "about": "P-Channel 100V 2.4A 2W Surface Mount SOT-223",
-   "stock": 1474,
+   "stock": 1455,
    "url": "https://www.lcsc.com/product-detail/C32998.html",
-   "checked": "2026-12-24T15:06:06+00:00"
+   "checked": "2026-12-26T22:59:26+00:00"
   },
   "IRFL9110TRPBF": {
    "part": "IRFL9110TRPBF",
    "maker": "VISHAY",
    "about": "P-Channel 100V 0.69A 3.1W Surface Mount SOT-223",
-   "stock": 2212,
+   "stock": 1,
    "url": "https://www.lcsc.com/product-detail/C727523.html",
-   "checked": "2026-12-24T15:06:06+00:00"
+   "checked": "2026-12-26T22:59:27+00:00"
   },
   "RC2010JK0720RL": {
    "part": "RC2010JK-0720RL",
@@ -339,71 +339,71 @@ const SAVED = {
    "about": "20Ω 750mW 200V Thick Film Resistor ±100ppm/℃ ±5% 2010 Chip Resistor - Surface Mount RoHS",
    "stock": 6620,
    "url": "https://www.lcsc.com/product-detail/C163344.html",
-   "checked": "2026-12-24T15:06:06+00:00"
+   "checked": "2026-12-26T22:59:27+00:00"
   },
   "RC1206FR07100RL": {
    "part": "RC1206FR-07100RL",
    "maker": "YAGEO",
    "about": "100Ω 250mW 200V Thick Film Resistor ±100ppm/℃ ±1% 1206 Chip Resistor - Surface Mount RoHS",
-   "stock": 1242600,
+   "stock": 1238900,
    "url": "https://www.lcsc.com/product-detail/C137392.html",
-   "checked": "2026-12-24T15:06:07+00:00"
+   "checked": "2026-12-26T22:59:27+00:00"
   },
   "RC0603FR07100RL": {
    "part": "RC0603FR-07100RL",
    "maker": "YAGEO",
    "about": "100mW 100Ω 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip Resistor - Surface Mount RoHS",
-   "stock": 4997600,
+   "stock": 4849600,
    "url": "https://www.lcsc.com/product-detail/C105588.html",
-   "checked": "2026-12-24T15:06:06+00:00"
+   "checked": "2026-12-26T22:59:27+00:00"
   },
   "RC0603FR070RL": {
    "part": "RC0603FR-070RL",
    "maker": "YAGEO",
    "about": "0Ω 100mW 75V Thick Film Resistor ±1% 0603 Chip Resistor - Surface Mount RoHS",
-   "stock": 8253000,
+   "stock": 8023000,
    "url": "https://www.lcsc.com/product-detail/C100044.html",
-   "checked": "2026-12-24T15:06:07+00:00"
+   "checked": "2026-12-26T22:59:27+00:00"
   },
   "RC0603FR071KL": {
    "part": "RC0603FR-071KL",
    "maker": "YAGEO",
    "about": "100mW 1kΩ 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip Resistor - Surface Mount RoHS",
-   "stock": 8114600,
+   "stock": 7914200,
    "url": "https://www.lcsc.com/product-detail/C22548.html",
-   "checked": "2026-12-24T15:06:06+00:00"
+   "checked": "2026-12-26T22:59:27+00:00"
   },
   "RC0603FR071ML": {
    "part": "RC0603FR-071ML",
    "maker": "YAGEO",
    "about": "100mW 1MΩ 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip Resistor - Surface Mount RoHS",
-   "stock": 2841900,
+   "stock": 2817400,
    "url": "https://www.lcsc.com/product-detail/C105578.html",
-   "checked": "2026-12-24T15:06:07+00:00"
+   "checked": "2026-12-26T22:59:27+00:00"
   },
   "RC1206FR0710RL": {
    "part": "RC1206FR-0710RL",
    "maker": "YAGEO",
    "about": "10Ω 250mW 200V Thick Film Resistor ±1% ±200ppm/℃ 1206 Chip Resistor - Surface Mount RoHS",
-   "stock": 868950,
+   "stock": 859500,
    "url": "https://www.lcsc.com/product-detail/C108080.html",
-   "checked": "2026-12-24T15:06:07+00:00"
+   "checked": "2026-12-26T22:59:28+00:00"
   },
   "RC0603FR075K1L": {
    "part": "RC0603FR-075K1L",
    "maker": "YAGEO",
    "about": "100mW 5.1kΩ 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip Resistor - Surface Mount RoHS",
-   "stock": 4302400,
+   "stock": 4258400,
    "url": "https://www.lcsc.com/product-detail/C105580.html",
-   "checked": "2026-12-24T15:06:07+00:00"
+   "checked": "2026-12-26T22:59:27+00:00"
   },
   "RC0603FR0782KL": {
    "part": "RC0603FR-0782KL",
    "maker": "YAGEO",
    "about": "100mW 82kΩ 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip Resistor - Surface Mount RoHS",
-   "stock": 1059300,
+   "stock": 1057900,
    "url": "https://www.lcsc.com/product-detail/C137678.html",
-   "checked": "2026-12-24T15:06:07+00:00"
+   "checked": "2026-12-26T22:59:28+00:00"
   },
   "NTCG163JF103FT1SRC0603FR0710KL": {
    "part": "NTCG163JF103FT1S,RC0603FR-0710KL",
@@ -413,41 +413,41 @@ const SAVED = {
    "part": "RC0603FR-0735K7L",
    "maker": "YAGEO",
    "about": "100mW 35.7kΩ 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip Resistor - Surface Mount RoHS",
-   "stock": 9900,
+   "stock": 10000,
    "url": "https://www.lcsc.com/product-detail/C273796.html",
-   "checked": "2026-12-24T15:06:08+00:00"
+   "checked": "2026-12-26T22:59:28+00:00"
   },
   "RC0603FR072K2L": {
    "part": "RC0603FR-072K2L",
    "maker": "YAGEO",
    "about": "100mW 2.2kΩ 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip Resistor - Surface Mount RoHS",
-   "stock": 3381800,
+   "stock": 3349600,
    "url": "https://www.lcsc.com/product-detail/C114662.html",
-   "checked": "2026-12-24T15:06:07+00:00"
+   "checked": "2026-12-26T22:59:28+00:00"
   },
   "RC0603FR0752K3L": {
    "part": "RC0603FR-0752K3L",
    "maker": "YAGEO",
    "about": "52.3kΩ 100mW 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip Resistor - Surface Mount RoHS",
-   "stock": 107900,
+   "stock": 106300,
    "url": "https://www.lcsc.com/product-detail/C185323.html",
-   "checked": "2026-12-24T15:06:08+00:00"
+   "checked": "2026-12-26T22:59:28+00:00"
   },
   "RC0603FR0710ML": {
    "part": "RC0603FR-0710ML",
    "maker": "YAGEO",
    "about": "100mW 10MΩ 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip Resistor - Surface Mount RoHS",
-   "stock": 3243900,
+   "stock": 3234400,
    "url": "https://www.lcsc.com/product-detail/C114606.html",
-   "checked": "2026-12-24T15:06:08+00:00"
+   "checked": "2026-12-26T22:59:29+00:00"
   },
   "RC0603FR0747RL": {
    "part": "RC0603FR-0747RL",
    "maker": "YAGEO",
    "about": "100mW 47Ω 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip Resistor - Surface Mount RoHS",
-   "stock": 1511600,
+   "stock": 1506900,
    "url": "https://www.lcsc.com/product-detail/C114623.html",
-   "checked": "2026-12-24T15:06:08+00:00"
+   "checked": "2026-12-26T22:59:28+00:00"
   },
   "WSLP5931L3000FEA": {
    "part": "WSLP5931L3000FEA",
@@ -461,25 +461,25 @@ const SAVED = {
    "part": "RC0603FR-0768KL",
    "maker": "YAGEO",
    "about": "68kΩ 100mW 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip Resistor - Surface Mount RoHS",
-   "stock": 698100,
+   "stock": 696600,
    "url": "https://www.lcsc.com/product-detail/C114633.html",
-   "checked": "2026-12-24T15:06:09+00:00"
+   "checked": "2026-12-26T22:59:29+00:00"
   },
   "RC0603FR0762RL": {
    "part": "RC0603FR-0762RL",
    "maker": "YAGEO",
    "about": "62Ω 100mW 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip Resistor - Surface Mount RoHS",
-   "stock": 214800,
+   "stock": 214300,
    "url": "https://www.lcsc.com/product-detail/C245989.html",
-   "checked": "2026-12-24T15:06:09+00:00"
+   "checked": "2026-12-26T22:59:29+00:00"
   },
   "RC0603FR07470RL": {
    "part": "RC0603FR-07470RL",
    "maker": "YAGEO",
    "about": "100mW 470Ω 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip Resistor - Surface Mount RoHS",
-   "stock": 575000,
+   "stock": 559300,
    "url": "https://www.lcsc.com/product-detail/C114669.html",
-   "checked": "2026-12-24T15:06:09+00:00"
+   "checked": "2026-12-26T22:59:29+00:00"
   },
   "PWR163S2540R0FE": {
    "part": "PWR163S-25-40R0FE",
@@ -491,31 +491,31 @@ const SAVED = {
    "about": "Tactile Switch SPST 160gf 3.8mm Gull Wing 4.5mm x 4.5mm Surface Mount",
    "stock": 0,
    "url": "https://www.lcsc.com/product-detail/C2886899.html",
-   "checked": "2026-12-24T15:06:09+00:00"
+   "checked": "2026-12-26T22:59:30+00:00"
   },
   "SN65HVD230DR": {
    "part": "SN65HVD230DR",
    "maker": "TI",
    "about": "3V~3.6V CAN Transceiver 1Mbps SOIC-8 Drivers, Receivers, Transceivers RoHS",
-   "stock": 0,
+   "stock": 30422,
    "url": "https://www.lcsc.com/product-detail/C12084.html",
-   "checked": "2026-12-24T15:06:09+00:00"
+   "checked": "2026-12-26T22:59:30+00:00"
   },
   "SN65HVD230QDR": {
    "part": "SN65HVD230QDR",
    "maker": "TI",
    "about": "3V~3.6V CAN Transceiver 1Mbps SOIC-8 Drivers, Receivers, Transceivers RoHS",
-   "stock": 432,
+   "stock": 484,
    "url": "https://www.lcsc.com/product-detail/C16468.html",
-   "checked": "2026-12-24T15:06:10+00:00"
+   "checked": "2026-12-26T22:59:30+00:00"
   },
   "SN65HVD75DR": {
    "part": "SN65HVD75DR",
    "maker": "TI",
    "about": "1/1 Transceiver Half RS422, RS485 SOIC-8",
-   "stock": 11353,
+   "stock": 11049,
    "url": "https://www.lcsc.com/product-detail/C57928.html",
-   "checked": "2026-12-24T15:06:10+00:00"
+   "checked": "2026-12-26T22:59:30+00:00"
   },
   "ISL3178E": {
    "part": "ISL3178E",
@@ -525,49 +525,49 @@ const SAVED = {
    "part": "LMR38010SDDAR",
    "maker": "TI",
    "about": "Buck Switching Regulator IC Adjustable 1 Output 1A SOPowerPAD-8",
-   "stock": 4780,
+   "stock": 9333,
    "url": "https://www.lcsc.com/product-detail/C5219310.html",
-   "checked": "2026-12-24T15:06:10+00:00"
+   "checked": "2026-12-26T22:59:30+00:00"
   },
   "LMR38020SDDAR": {
    "part": "LMR38020SDDAR",
    "maker": "TI",
    "about": "2.2MHz Step-down type Adjustable 2A 1V~75V SOP-8-EP Voltage Regulators - DC DC Switching Regulators RoHS",
-   "stock": 8257,
+   "stock": 8350,
    "url": "https://www.lcsc.com/product-detail/C3192337.html",
-   "checked": "2026-12-24T15:06:10+00:00"
+   "checked": "2026-12-26T22:59:31+00:00"
   },
   "BQ76952PFBR": {
    "part": "BQ76952PFBR",
    "maker": "TI",
    "about": "Battery Protection IC Battery Monitoring IC Lithium Battery LiFePO4 Battery TQFP-48(7x7)",
-   "stock": 8128,
+   "stock": 8496,
    "url": "https://www.lcsc.com/product-detail/C2862742.html",
-   "checked": "2026-12-24T15:06:10+00:00"
+   "checked": "2026-12-26T22:59:30+00:00"
   },
   "ESP32C3MINI1N4": {
    "part": "ESP32-C3-MINI-1-N4",
    "maker": "ESPRESSIF",
    "about": "2.4GHz ESP32-C3FN4 On-board PCB Antenna -98dBm SMD,16.6x13.2mm RF Transceiver Modules and Modems RoHS",
-   "stock": 0,
+   "stock": 10610,
    "url": "https://www.lcsc.com/product-detail/C2838502.html",
-   "checked": "2026-12-24T15:06:10+00:00"
+   "checked": "2026-12-26T22:59:30+00:00"
   },
   "CC0805KKX7R9BB105": {
    "part": "CC0805KKX7R9BB105",
    "maker": "YAGEO",
    "about": "1uF ±10% 50V Ceramic Capacitor X7R 0805",
-   "stock": 284740,
+   "stock": 236640,
    "url": "https://www.lcsc.com/product-detail/C91185.html",
-   "checked": "2026-12-24T15:06:11+00:00"
+   "checked": "2026-12-26T22:59:30+00:00"
   },
   "GRM21BR61E106KA73L": {
    "part": "GRM21BR61E106KA73L",
    "maker": "muRata",
    "about": "10uF ±10% 25V Ceramic Capacitor X5R 0805",
-   "stock": 161300,
+   "stock": 165440,
    "url": "https://www.lcsc.com/product-detail/C84416.html",
-   "checked": "2026-12-24T15:06:11+00:00"
+   "checked": "2026-12-26T22:59:30+00:00"
   },
   "B32529C224J": {
    "part": "B32529C224J",
@@ -583,7 +583,7 @@ const SAVED = {
    "about": "4.7uF X7S ±10% 100V 1210 Ceramic Capacitors RoHS",
    "stock": 1415,
    "url": "https://www.lcsc.com/product-detail/C710758.html",
-   "checked": "2026-12-24T15:06:11+00:00"
+   "checked": "2026-12-26T22:59:30+00:00"
   },
   "885012107018": {
    "part": "885012107018",
@@ -597,9 +597,9 @@ const SAVED = {
    "part": "EEU-FR1V681",
    "maker": "PANASONIC",
    "about": "680uF 35V Aluminum Electrolytic Capacitors Through Hole,D10xL20mm 10000hrs@105℃",
-   "stock": 308,
+   "stock": 278,
    "url": "https://www.lcsc.com/product-detail/C178718.html",
-   "checked": "2026-12-24T15:06:12+00:00"
+   "checked": "2026-12-26T22:59:31+00:00"
   },
   "SZBZX84C12LT3G": {
    "part": "SZBZX84C12LT3G",
@@ -607,7 +607,7 @@ const SAVED = {
    "about": "1 Independent 11.4V~12.7V 12V SOT-23 Single Zener Diodes RoHS",
    "stock": 20995,
    "url": "https://www.lcsc.com/product-detail/C896932.html",
-   "checked": "2026-12-24T15:06:12+00:00"
+   "checked": "2026-12-26T22:59:32+00:00"
   },
   "BZX84C127F": {
    "part": "BZX84C12-7-F",
@@ -615,15 +615,15 @@ const SAVED = {
    "about": "Zener Diode Independent 12V 350mW Surface Mount SOT-23",
    "stock": 150,
    "url": "https://www.lcsc.com/product-detail/C85186.html",
-   "checked": "2026-12-24T15:06:12+00:00"
+   "checked": "2026-12-26T22:59:32+00:00"
   },
   "1N4148W7F": {
    "part": "1N4148W-7-F",
    "maker": "DIODES",
    "about": "Diode Independent 100V 300mA Surface Mount SOD-123",
-   "stock": 531100,
+   "stock": 519540,
    "url": "https://www.lcsc.com/product-detail/C83528.html",
-   "checked": "2026-12-24T15:06:11+00:00"
+   "checked": "2026-12-26T22:59:32+00:00"
   },
   "SZBZX84C47LT1G": {
    "part": "SZBZX84C47LT1G",
@@ -635,7 +635,7 @@ const SAVED = {
    "about": "Zener Diode Independent 47V 350mW Surface Mount SOT-23",
    "stock": 0,
    "url": "https://www.lcsc.com/product-detail/C2760580.html",
-   "checked": "2026-12-24T15:06:12+00:00"
+   "checked": "2026-12-26T22:59:32+00:00"
   },
   "BAS7004LT1G": {
    "part": "BAS70-04LT1G",
@@ -643,7 +643,7 @@ const SAVED = {
    "about": "Diode Array 1 Pair Series Connection 70V Surface Mount SOT-23",
    "stock": 3800,
    "url": "https://www.lcsc.com/product-detail/C150242.html",
-   "checked": "2026-12-24T15:06:12+00:00"
+   "checked": "2026-12-26T22:59:32+00:00"
   },
   "NRVTS260ESFT1G": {
    "part": "NRVTS260ESFT1G",
@@ -651,23 +651,23 @@ const SAVED = {
    "about": "1 Independent 60V 650mV@2A 2A SOD-123FL Single Diodes RoHS",
    "stock": 1620,
    "url": "https://www.lcsc.com/product-detail/C223581.html",
-   "checked": "2026-12-24T15:06:13+00:00"
+   "checked": "2026-12-26T22:59:32+00:00"
   },
   "PMEG6020ER": {
    "part": "PMEG6020ER",
    "maker": "Shikues",
    "about": "Diode Independent 60V 2A Surface Mount SOD-123FL",
-   "stock": 101210,
+   "stock": 100990,
    "url": "https://www.lcsc.com/product-detail/C2687553.html",
-   "checked": "2026-12-24T15:06:13+00:00"
+   "checked": "2026-12-26T22:59:33+00:00"
   },
   "SS14FL": {
    "part": "SS14FL",
    "maker": "Shikues",
    "about": "Diode Independent 40V 1A Surface Mount SMAF",
-   "stock": 4960,
+   "stock": 4880,
    "url": "https://www.lcsc.com/product-detail/C111580.html",
-   "checked": "2026-12-24T15:06:13+00:00"
+   "checked": "2026-12-26T22:59:33+00:00"
   },
   "PMEG4010EGWX": {
    "part": "PMEG4010EGWX",
@@ -677,33 +677,33 @@ const SAVED = {
    "part": "SS16FP",
    "maker": "onsemi",
    "about": "Diode 60V 1A Surface Mount SOD-123HE",
-   "stock": 5585,
+   "stock": 5625,
    "url": "https://www.lcsc.com/product-detail/C894427.html",
-   "checked": "2026-12-24T15:06:13+00:00"
+   "checked": "2026-12-26T22:59:33+00:00"
   },
   "DFLS1607": {
    "part": "DFLS160-7",
    "maker": "DIODES",
    "about": "1 Independent 60V 500mV@1A 1A PowerDI-123 Single Diodes RoHS",
-   "stock": 11535,
+   "stock": 11385,
    "url": "https://www.lcsc.com/product-detail/C177023.html",
-   "checked": "2026-12-24T15:06:13+00:00"
+   "checked": "2026-12-26T22:59:33+00:00"
   },
   "0287025PXCN": {
    "part": "0287025.PXCN",
    "maker": "Littelfuse",
    "about": "1kA@32V Blade Fuse 25A 32V Fuses RoHS",
-   "stock": 4520,
+   "stock": 4510,
    "url": "https://www.lcsc.com/product-detail/C116701.html",
-   "checked": "2026-12-24T15:06:13+00:00"
+   "checked": "2026-12-26T22:59:33+00:00"
   },
   "0ZCJ0050AF2E": {
    "part": "0ZCJ0050AF2E",
    "maker": "Bel Fuse",
    "about": "Polymeric PTC Resettable Fuse 24V 500mA Surface Mount 1206",
-   "stock": 13030,
+   "stock": 12830,
    "url": "https://www.lcsc.com/product-detail/C5118830.html",
-   "checked": "2026-12-24T15:06:14+00:00"
+   "checked": "2026-12-26T22:59:33+00:00"
   },
   "54602908LF": {
    "part": "54602-908LF",
@@ -721,9 +721,9 @@ const SAVED = {
    "part": "LQM21PN4R7NGRD",
    "maker": "muRata",
    "about": "800mA 4.7uH ±30% 288mΩ Multilayer inductor 0805 Fixed Inductors RoHS",
-   "stock": 45,
+   "stock": 15,
    "url": "https://www.lcsc.com/product-detail/C397305.html",
-   "checked": "2026-12-24T15:06:14+00:00"
+   "checked": "2026-12-26T22:59:34+00:00"
   },
   "NR6045T470M": {
    "part": "NR6045T470M",
@@ -731,7 +731,7 @@ const SAVED = {
    "about": "1.1A 47uH ±20% 1.3A 286mΩ SMD,6x6mm Fixed Inductors RoHS",
    "stock": 5,
    "url": "https://www.lcsc.com/product-detail/C223092.html",
-   "checked": "2026-12-24T15:06:14+00:00"
+   "checked": "2026-12-26T22:59:34+00:00"
   },
   "SRR6045TA470Y": {
    "part": "SRR6045TA-470Y",
@@ -743,7 +743,7 @@ const SAVED = {
    "about": "120° Red, Emerald Green 20mA 2.1V SMD3528-4P LED Indication - Discrete RoHS",
    "stock": 1915,
    "url": "https://www.lcsc.com/product-detail/C913096.html",
-   "checked": "2026-12-24T15:06:14+00:00"
+   "checked": "2026-12-26T22:59:34+00:00"
   },
   "VLMKG3400GS08": {
    "part": "VLMKG3400-GS08",
@@ -751,7 +751,7 @@ const SAVED = {
    "about": "Red, Green 643nm 572nm LED Indication - Discrete 2.6V SMD3528-4P",
    "stock": 670,
    "url": "https://www.lcsc.com/product-detail/C5224081.html",
-   "checked": "2026-12-24T15:06:15+00:00"
+   "checked": "2026-12-26T22:59:34+00:00"
   },
   "BUK98180100ACUX": {
    "part": "BUK98180-100A/CUX",
@@ -763,7 +763,7 @@ const SAVED = {
    "about": "N-Channel 100V 1.7A 2W Surface Mount SOT-223",
    "stock": 7224,
    "url": "https://www.lcsc.com/product-detail/C154506.html",
-   "checked": "2026-12-24T15:06:15+00:00"
+   "checked": "2026-12-26T22:59:34+00:00"
   },
   "IPA045N10N3G": {
    "part": "IPA045N10N3G",
@@ -777,33 +777,33 @@ const SAVED = {
    "part": "CRE2512-FZ-R002E-3",
    "maker": "BOURNS",
    "about": "3W 2mΩ ±50ppm/℃ ±1% 2512 Chip Resistor - Surface Mount RoHS",
-   "stock": 820,
+   "stock": 825,
    "url": "https://www.lcsc.com/product-detail/C840614.html",
-   "checked": "2026-12-24T15:06:15+00:00"
+   "checked": "2026-12-26T22:59:35+00:00"
   },
   "RC0805FR073R3L": {
    "part": "RC0805FR-073R3L",
    "maker": "YAGEO",
    "about": "125mW 3.3Ω 150V Thick Film Resistor ±1% ±200ppm/℃ 0805 Chip Resistor - Surface Mount RoHS",
-   "stock": 29350,
+   "stock": 27800,
    "url": "https://www.lcsc.com/product-detail/C137531.html",
-   "checked": "2026-12-24T15:06:16+00:00"
+   "checked": "2026-12-26T22:59:35+00:00"
   },
   "RC1206FR074R7L": {
    "part": "RC1206FR-074R7L",
    "maker": "YAGEO",
    "about": "250mW 4.7Ω 200V Thick Film Resistor ±1% ±200ppm/℃ 1206 Chip Resistor - Surface Mount RoHS",
-   "stock": 172100,
+   "stock": 171500,
    "url": "https://www.lcsc.com/product-detail/C137258.html",
-   "checked": "2026-12-24T15:06:16+00:00"
+   "checked": "2026-12-26T22:59:35+00:00"
   },
   "NTCG163JF103FT1S": {
    "part": "NTCG163JF103FT1S",
    "maker": "TDK",
    "about": "NTC Thermistor 10kΩ Surface Mount 0603",
-   "stock": 40700,
+   "stock": 40595,
    "url": "https://www.lcsc.com/product-detail/C406719.html",
-   "checked": "2026-12-24T15:06:16+00:00"
+   "checked": "2026-12-26T22:59:35+00:00"
   },
   "MOV10D820K": {
    "part": "MOV-10D820K",
@@ -813,25 +813,25 @@ const SAVED = {
    "part": "BC846BLT1G",
    "maker": "onsemi",
    "about": "Bipolar (BJT) Transistor NPN 65V 100mA 100MHz 300mW Surface Mount SOT-23",
-   "stock": 193180,
+   "stock": 193080,
    "url": "https://www.lcsc.com/product-detail/C82477.html",
-   "checked": "2026-12-24T15:06:16+00:00"
+   "checked": "2026-12-26T22:59:36+00:00"
   },
   "BC856BLT1G": {
    "part": "BC856BLT1G",
    "maker": "onsemi",
    "about": "Bipolar (BJT) Transistor PNP 65V 100mA 100MHz 225mW Surface Mount SOT-23",
-   "stock": 248010,
+   "stock": 247810,
    "url": "https://www.lcsc.com/product-detail/C165609.html",
-   "checked": "2026-12-24T15:06:16+00:00"
+   "checked": "2026-12-26T22:59:36+00:00"
   },
   "INA186A1IDCKR": {
    "part": "INA186A1IDCKR",
    "maker": "TI",
    "about": "1 50uV -200mV~40V 0.3V/us 150dB 500pA 48uA 25V/V SC-70-6 Instrumentation, Op Amps, Buffer Amps RoHS",
-   "stock": 1683,
+   "stock": 1679,
    "url": "https://www.lcsc.com/product-detail/C2058311.html",
-   "checked": "2026-12-24T15:06:16+00:00"
+   "checked": "2026-12-26T22:59:36+00:00"
   },
   "LM5107MAXNOPB": {
    "part": "LM5107MAX/NOPB",
@@ -841,25 +841,25 @@ const SAVED = {
    "part": "LMR16006XDDCR",
    "maker": "TI",
    "about": "700kHz Step-down type Adjustable 600mA 765mV~55V SOT-6 Voltage Regulators - DC DC Switching Regulators RoHS",
-   "stock": 56014,
+   "stock": 58447,
    "url": "https://www.lcsc.com/product-detail/C87080.html",
-   "checked": "2026-12-24T15:06:17+00:00"
+   "checked": "2026-12-26T22:59:36+00:00"
   },
   "STM32G431CBT6": {
    "part": "STM32G431CBT6",
    "maker": "ST",
    "about": "ARM Cortex-M4F 32 Bit 170MHz LQFP-48(7x7) Microcontrollers RoHS",
-   "stock": 5446,
+   "stock": 5761,
    "url": "https://www.lcsc.com/product-detail/C529355.html",
-   "checked": "2026-12-24T15:06:17+00:00"
+   "checked": "2026-12-26T22:59:36+00:00"
   },
   "TCAN334DR": {
    "part": "TCAN334DR",
    "maker": "TI",
    "about": "CAN Transceiver 3V~3.6V 1Mbps SOIC-8 Drivers, Receivers, Transceivers RoHS",
-   "stock": 558,
+   "stock": 557,
    "url": "https://www.lcsc.com/product-detail/C2871143.html",
-   "checked": "2026-12-24T15:06:17+00:00"
+   "checked": "2026-12-26T22:59:37+00:00"
   },
   "W25Q80DVSNIG": {
    "part": "W25Q80DVSNIG",
@@ -873,9 +873,9 @@ const SAVED = {
    "part": "CSTNE8M00GH5C000R0",
    "maker": "muRata",
    "about": "8MHz 33pF 40Ω SMD3213-3P Resonators RoHS",
-   "stock": 15910,
+   "stock": 7745,
    "url": "https://www.lcsc.com/product-detail/C341525.html",
-   "checked": "2026-12-24T15:06:17+00:00"
+   "checked": "2026-12-26T22:59:37+00:00"
   }
  },
  "backups": {
@@ -884,17 +884,17 @@ const SAVED = {
     "part": "TCC0603X7R224K500CT",
     "maker": "CCTC",
     "about": "220nF ±10% 50V Ceramic Capacitor X7R 0603",
-    "stock": 402800,
+    "stock": 393700,
     "url": "https://www.lcsc.com/product-detail/C344195.html",
-    "checked": "2026-12-24T15:06:18+00:00"
+    "checked": "2026-12-26T22:59:38+00:00"
    },
    {
     "part": "CC0603KRX7R9BB224",
     "maker": "YAGEO",
     "about": "220nF ±10% 50V Ceramic Capacitor X7R 0603",
-    "stock": 172100,
+    "stock": 167050,
     "url": "https://www.lcsc.com/product-detail/C107083.html",
-    "checked": "2026-12-24T15:06:18+00:00"
+    "checked": "2026-12-26T22:59:38+00:00"
    },
    {
     "part": "0603B224K250CT",
@@ -902,33 +902,33 @@ const SAVED = {
     "about": "220nF ±10% 25V Ceramic Capacitor X7R 0603",
     "stock": 165350,
     "url": "https://www.lcsc.com/product-detail/C335532.html",
-    "checked": "2026-12-24T15:06:18+00:00"
+    "checked": "2026-12-26T22:59:38+00:00"
    }
   ],
   "CL31A476MPHNNNE": [
    {
-    "part": "EMK316BBJ476ML-T",
-    "maker": "Taiyo Yuden",
-    "about": "47uF ±20% 16V Ceramic Capacitor X5R 1206",
-    "stock": 79675,
-    "url": "https://www.lcsc.com/product-detail/C385907.html",
-    "checked": "2026-12-24T15:06:19+00:00"
-   },
-   {
     "part": "GRM31CR61A476KE15L",
     "maker": "muRata",
     "about": "47uF ±10% 10V Ceramic Capacitor X5R 1206",
-    "stock": 74920,
+    "stock": 79895,
     "url": "https://www.lcsc.com/product-detail/C426659.html",
-    "checked": "2026-12-24T15:06:19+00:00"
+    "checked": "2026-12-26T22:59:39+00:00"
+   },
+   {
+    "part": "EMK316BBJ476ML-T",
+    "maker": "Taiyo Yuden",
+    "about": "47uF ±20% 16V Ceramic Capacitor X5R 1206",
+    "stock": 78740,
+    "url": "https://www.lcsc.com/product-detail/C385907.html",
+    "checked": "2026-12-26T22:59:39+00:00"
    },
    {
     "part": "CGA1206X5R476M250NT",
     "maker": "HRE",
     "about": "47uF ±20% 25V Ceramic Capacitor X5R 1206",
-    "stock": 61030,
+    "stock": 53955,
     "url": "https://www.lcsc.com/product-detail/C6119973.html",
-    "checked": "2026-12-24T15:06:19+00:00"
+    "checked": "2026-12-26T22:59:39+00:00"
    }
   ],
   "CL10B104KC8NNNC": [
@@ -936,25 +936,25 @@ const SAVED = {
     "part": "0603B104K101NT",
     "maker": "FH",
     "about": "100nF ±10% 100V Ceramic Capacitor X7R 0603",
-    "stock": 498300,
+    "stock": 464750,
     "url": "https://www.lcsc.com/product-detail/C88219.html",
-    "checked": "2026-12-24T15:06:20+00:00"
-   },
-   {
-    "part": "HMK107B7104KAHT",
-    "maker": "Taiyo Yuden",
-    "about": "100nF ±10% 100V Ceramic Capacitor X7R 0603 AEC-Q200",
-    "stock": 224280,
-    "url": "https://www.lcsc.com/product-detail/C268011.html",
-    "checked": "2026-12-24T15:06:20+00:00"
+    "checked": "2026-12-26T22:59:39+00:00"
    },
    {
     "part": "TCC0603X7R104K101CT",
     "maker": "CCTC",
     "about": "100nF ±10% 100V Ceramic Capacitor X7R 0603",
-    "stock": 223950,
+    "stock": 224350,
     "url": "https://www.lcsc.com/product-detail/C696916.html",
-    "checked": "2026-12-24T15:06:20+00:00"
+    "checked": "2026-12-26T22:59:39+00:00"
+   },
+   {
+    "part": "HMK107B7104KAHT",
+    "maker": "Taiyo Yuden",
+    "about": "100nF ±10% 100V Ceramic Capacitor X7R 0603 AEC-Q200",
+    "stock": 224060,
+    "url": "https://www.lcsc.com/product-detail/C268011.html",
+    "checked": "2026-12-26T22:59:39+00:00"
    }
   ],
   "CL10A225KP8NNNC": [
@@ -962,25 +962,25 @@ const SAVED = {
     "part": "CC0603KRX7R6BB225",
     "maker": "YAGEO",
     "about": "2.2uF ±10% 10V Ceramic Capacitor X7R 0603",
-    "stock": 289500,
+    "stock": 284800,
     "url": "https://www.lcsc.com/product-detail/C513691.html",
-    "checked": "2026-12-24T15:06:21+00:00"
+    "checked": "2026-12-26T22:59:41+00:00"
    },
    {
     "part": "FCC0603X225K250CT",
     "maker": "FOJAN",
     "about": "2.2uF ±10% 25V Ceramic Capacitor X5R 0603",
-    "stock": 250600,
+    "stock": 250550,
     "url": "https://www.lcsc.com/product-detail/C5137596.html",
-    "checked": "2026-12-24T15:06:21+00:00"
+    "checked": "2026-12-26T22:59:41+00:00"
    },
    {
     "part": "GRM188R61H225KE11D",
     "maker": "muRata",
     "about": "2.2uF ±10% 50V Ceramic Capacitor X5R 0603",
-    "stock": 203400,
+    "stock": 200580,
     "url": "https://www.lcsc.com/product-detail/C162273.html",
-    "checked": "2026-12-24T15:06:21+00:00"
+    "checked": "2026-12-26T22:59:41+00:00"
    }
   ],
   "CL31B225KCHSNNE": [
@@ -988,25 +988,25 @@ const SAVED = {
     "part": "CC1206KKX7R0BB225",
     "maker": "YAGEO",
     "about": "2.2uF ±10% 100V Ceramic Capacitor X7R 1206",
-    "stock": 1631625,
+    "stock": 1626145,
     "url": "https://www.lcsc.com/product-detail/C577211.html",
-    "checked": "2026-12-24T15:06:22+00:00"
+    "checked": "2026-12-26T22:59:41+00:00"
    },
    {
     "part": "TCC1206X7R225K101HT",
     "maker": "CCTC",
     "about": "2.2uF ±10% 100V Ceramic Capacitor X7R 1206",
-    "stock": 74060,
+    "stock": 134030,
     "url": "https://www.lcsc.com/product-detail/C7393990.html",
-    "checked": "2026-12-24T15:06:22+00:00"
+    "checked": "2026-12-26T22:59:41+00:00"
    },
    {
     "part": "1206B225K101CT",
     "maker": "Walsin",
     "about": "2.2uF ±10% 100V Ceramic Capacitor X7R 1206",
-    "stock": 2735,
+    "stock": 2720,
     "url": "https://www.lcsc.com/product-detail/C5122251.html",
-    "checked": "2026-12-24T15:06:22+00:00"
+    "checked": "2026-12-26T22:59:41+00:00"
    }
   ],
   "CL31B105KCHNNNE": [
@@ -1014,25 +1014,25 @@ const SAVED = {
     "part": "CC1206KKX7R0BB105",
     "maker": "YAGEO",
     "about": "1uF ±10% 100V Ceramic Capacitor X7R 1206",
-    "stock": 106375,
+    "stock": 102915,
     "url": "https://www.lcsc.com/product-detail/C70463.html",
-    "checked": "2026-12-24T15:06:23+00:00"
+    "checked": "2026-12-26T22:59:42+00:00"
    },
    {
     "part": "TCC1206X7R105K101HT",
     "maker": "CCTC",
     "about": "1uF ±10% 100V Ceramic Capacitor X7R 1206",
-    "stock": 46170,
+    "stock": 48500,
     "url": "https://www.lcsc.com/product-detail/C282823.html",
-    "checked": "2026-12-24T15:06:23+00:00"
+    "checked": "2026-12-26T22:59:42+00:00"
    },
    {
     "part": "1206B105K101NT",
     "maker": "FH",
     "about": "1uF ±10% 100V Ceramic Capacitor X7R 1206",
-    "stock": 42940,
+    "stock": 46580,
     "url": "https://www.lcsc.com/product-detail/C91151.html",
-    "checked": "2026-12-24T15:06:23+00:00"
+    "checked": "2026-12-26T22:59:42+00:00"
    }
   ],
   "CL10C101JC8NNNC": [
@@ -1040,25 +1040,25 @@ const SAVED = {
     "part": "CC0603JRNPO0BN101",
     "maker": "YAGEO",
     "about": "100pF ±5% 100V Ceramic Capacitor NP0 0603",
-    "stock": 799100,
+    "stock": 796800,
     "url": "https://www.lcsc.com/product-detail/C107033.html",
-    "checked": "2026-12-24T15:06:24+00:00"
+    "checked": "2026-12-26T22:59:43+00:00"
    },
    {
     "part": "TCC0603COG101J101CT",
     "maker": "CCTC",
     "about": "100pF ±5% 100V Ceramic Capacitor C0G 0603",
-    "stock": 117600,
+    "stock": 113500,
     "url": "https://www.lcsc.com/product-detail/C282495.html",
-    "checked": "2026-12-24T15:06:24+00:00"
+    "checked": "2026-12-26T22:59:43+00:00"
    },
    {
     "part": "0603CG101J101NT",
     "maker": "FH",
     "about": "100pF ±5% 100V Ceramic Capacitor C0G 0603",
-    "stock": 93500,
+    "stock": 89500,
     "url": "https://www.lcsc.com/product-detail/C44567.html",
-    "checked": "2026-12-24T15:06:24+00:00"
+    "checked": "2026-12-26T22:59:43+00:00"
    }
   ],
   "CL10A105KA8NNNC": [
@@ -1066,25 +1066,25 @@ const SAVED = {
     "part": "0603B105K500NT",
     "maker": "FH",
     "about": "1uF ±10% 50V Ceramic Capacitor X7R 0603",
-    "stock": 1235420,
+    "stock": 1076840,
     "url": "https://www.lcsc.com/product-detail/C90540.html",
-    "checked": "2026-12-24T15:06:24+00:00"
+    "checked": "2026-12-26T22:59:43+00:00"
    },
    {
     "part": "UMK107BJ105KA-T",
     "maker": "Taiyo Yuden",
     "about": "1uF ±10% 50V Ceramic Capacitor X5R 0603",
-    "stock": 607500,
+    "stock": 607120,
     "url": "https://www.lcsc.com/product-detail/C92848.html",
-    "checked": "2026-12-24T15:06:24+00:00"
+    "checked": "2026-12-26T22:59:44+00:00"
    },
    {
     "part": "TCC0603X7R105K250CT",
     "maker": "CCTC",
     "about": "1uF ±10% 25V Ceramic Capacitor X7R 0603",
-    "stock": 289640,
+    "stock": 265340,
     "url": "https://www.lcsc.com/product-detail/C380328.html",
-    "checked": "2026-12-24T15:06:25+00:00"
+    "checked": "2026-12-26T22:59:44+00:00"
    }
   ],
   "CL21A106KPFNNNE": [
@@ -1092,25 +1092,17 @@ const SAVED = {
     "part": "FCC0805X106K100FT",
     "maker": "FOJAN",
     "about": "10uF ±10% 10V Ceramic Capacitor X5R 0805",
-    "stock": 1540050,
+    "stock": 1530600,
     "url": "https://www.lcsc.com/product-detail/C5137471.html",
-    "checked": "2026-12-24T15:06:25+00:00"
-   },
-   {
-    "part": "TCC0805X7R106K160FT",
-    "maker": "CCTC",
-    "about": "10uF ±10% 16V Ceramic Capacitor X7R 0805",
-    "stock": 393340,
-    "url": "https://www.lcsc.com/product-detail/C380347.html",
-    "checked": "2026-12-24T15:06:26+00:00"
+    "checked": "2026-12-26T22:59:44+00:00"
    },
    {
     "part": "GRM21BR61H106KE43L",
     "maker": "muRata",
     "about": "10uF ±10% 50V Ceramic Capacitor X5R 0805",
-    "stock": 382005,
+    "stock": 360395,
     "url": "https://www.lcsc.com/product-detail/C440198.html",
-    "checked": "2026-12-24T15:06:25+00:00"
+    "checked": "2026-12-26T22:59:44+00:00"
    }
   ],
   "CC0805KKX7R9BB105": [
@@ -1118,25 +1110,25 @@ const SAVED = {
     "part": "TCC0805X7R105K500DTS",
     "maker": "CCTC",
     "about": "1uF ±10% 50V Ceramic Capacitor X7R 0805",
-    "stock": 1205200,
+    "stock": 1208900,
     "url": "https://www.lcsc.com/product-detail/C344178.html",
-    "checked": "2026-12-24T15:06:27+00:00"
-   },
-   {
-    "part": "CL21B105KBFNNNE",
-    "maker": "Samsung Electro-Mechanics",
-    "about": "1uF ±10% 50V Ceramic Capacitor X7R 0805",
-    "stock": 970500,
-    "url": "https://www.lcsc.com/product-detail/C28323.html",
-    "checked": "2026-12-24T15:06:27+00:00"
+    "checked": "2026-12-26T22:59:45+00:00"
    },
    {
     "part": "FCC0805B105K500FT",
     "maker": "FOJAN",
     "about": "1uF ±10% 50V Ceramic Capacitor X7R 0805",
-    "stock": 940900,
+    "stock": 853300,
     "url": "https://www.lcsc.com/product-detail/C5137478.html",
-    "checked": "2026-12-24T15:06:27+00:00"
+    "checked": "2026-12-26T22:59:45+00:00"
+   },
+   {
+    "part": "CL21B105KBFNNNE",
+    "maker": "Samsung Electro-Mechanics",
+    "about": "1uF ±10% 50V Ceramic Capacitor X7R 0805",
+    "stock": 391810,
+    "url": "https://www.lcsc.com/product-detail/C28323.html",
+    "checked": "2026-12-26T22:59:45+00:00"
    }
   ],
   "GRM21BR61E106KA73L": [
@@ -1144,25 +1136,25 @@ const SAVED = {
     "part": "CL21A106KAYNNNE",
     "maker": "Samsung Electro-Mechanics",
     "about": "10uF ±10% 25V Ceramic Capacitor X5R 0805",
-    "stock": 1769480,
+    "stock": 1772460,
     "url": "https://www.lcsc.com/product-detail/C15850.html",
-    "checked": "2026-12-24T15:06:27+00:00"
+    "checked": "2026-12-26T22:59:45+00:00"
    },
    {
     "part": "FCC0805X106K250FT",
     "maker": "FOJAN",
     "about": "10uF ±10% 25V Ceramic Capacitor X5R 0805",
-    "stock": 515900,
+    "stock": 741120,
     "url": "https://www.lcsc.com/product-detail/C5137488.html",
-    "checked": "2026-12-24T15:06:27+00:00"
+    "checked": "2026-12-26T22:59:45+00:00"
    },
    {
     "part": "HGC0805R5106K500NSLJ",
     "maker": "Chinocera",
     "about": "10uF ±10% 50V Ceramic Capacitor X5R 0805",
-    "stock": 285260,
+    "stock": 262565,
     "url": "https://www.lcsc.com/product-detail/C22367830.html",
-    "checked": "2026-12-24T15:06:27+00:00"
+    "checked": "2026-12-26T22:59:46+00:00"
    }
   ],
   "GRJ32DC72A475KE11L": [
@@ -1170,25 +1162,25 @@ const SAVED = {
     "part": "HMK325C7475KN-TE",
     "maker": "Taiyo Yuden",
     "about": "4.7uF ±10% 100V Ceramic Capacitor X7S 1210",
-    "stock": 82440,
+    "stock": 73460,
     "url": "https://www.lcsc.com/product-detail/C697607.html",
-    "checked": "2026-12-24T15:06:28+00:00"
+    "checked": "2026-12-26T22:59:46+00:00"
    },
    {
     "part": "1210B475K101NT",
     "maker": "FH",
     "about": "4.7uF ±10% 100V Ceramic Capacitor X7R 1210",
-    "stock": 23215,
+    "stock": 21985,
     "url": "https://www.lcsc.com/product-detail/C2840282.html",
-    "checked": "2026-12-24T15:06:28+00:00"
+    "checked": "2026-12-26T22:59:46+00:00"
    },
    {
     "part": "FS32X475K101EGG",
     "maker": "PSA",
     "about": "4.7uF ±10% 100V Ceramic Capacitor X7R 1210",
-    "stock": 6995,
+    "stock": 6525,
     "url": "https://www.lcsc.com/product-detail/C381466.html",
-    "checked": "2026-12-24T15:06:28+00:00"
+    "checked": "2026-12-26T22:59:46+00:00"
    }
   ]
  }

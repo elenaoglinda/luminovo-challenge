@@ -25,6 +25,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 .piece{display:block;flex:none;border-radius:1px;background:transparent;box-shadow:inset 0 0 0 1px #7d6963}
 .piece.covered{background:var(--paper);box-shadow:none}
 .piece.short,.piece.thin,.piece.single{background:var(--violet);box-shadow:0 0 0 2px var(--ink),0 0 0 3px var(--violet)}
+.piece.buy{background:var(--paper);box-shadow:0 0 0 2px var(--ink),0 0 0 3px var(--violet)}
 .piece.unknown{box-shadow:inset 0 0 0 1px var(--violet);background:repeating-linear-gradient(45deg,var(--violet) 0 1px,transparent 1px 3px)}
 .legend{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:20px;font-size:14px;color:#e4d9d5}
 .legend span{display:inline-flex;align-items:center;gap:9px}
@@ -60,9 +61,17 @@ button:disabled{background:transparent;border-color:var(--line);color:var(--mute
 .part h3{font-size:18px;line-height:24px;overflow-wrap:anywhere}
 .chip{font-weight:500;font-size:13px;line-height:16px;border-radius:4px;padding:4px 8px;background:var(--violet);white-space:nowrap}
 .chip.covered{background:var(--paper)}
+.chip.buy{background:var(--lime)}
 .chip.unknown{background:transparent;box-shadow:inset 0 0 0 1px var(--violet)}
 .tick{display:flex;gap:10px;align-items:center;font-weight:500;font-size:15px;cursor:pointer;min-height:28px}
 .tick input{width:20px;height:20px;margin:0;accent-color:var(--ink);flex:none}
+.tick:has(input:disabled){color:var(--muted);cursor:not-allowed}
+.sellers{border:0;margin:0;padding:0;min-width:0;display:grid;gap:10px}
+.sellers legend{padding:0;font-weight:500;font-size:14px;margin-bottom:6px}
+.sellers ul{list-style:none;margin:0;padding:0;font-size:15px}
+.sellers li{display:flex;justify-content:space-between;align-items:center;gap:12px;border-top:1px solid var(--line);padding:4px 0}
+.sellers li button{border-color:transparent;text-decoration:underline;text-underline-offset:3px}
+.sellers .add{display:grid;gap:10px;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) minmax(0,1fr) auto;align-items:end}
 details{margin-top:14px;font-size:15px}
 summary{cursor:pointer;font-weight:500;padding:4px 0}
 details ul{margin:8px 0 0;padding:0;list-style:none;display:grid;gap:6px;font-size:14px}
@@ -83,6 +92,7 @@ details ul{margin:8px 0 0;padding:0;list-style:none;display:grid;gap:6px;font-si
 .letter .piece{box-shadow:inset 0 0 0 1px #cbbfb9}
 .letter .piece.covered{background:var(--ink);box-shadow:none}
 .letter .piece.short,.letter .piece.thin,.letter .piece.single{background:var(--violet);box-shadow:0 0 0 1.5px #fff,0 0 0 2.5px var(--violet)}
+.letter .piece.buy{background:var(--ink);box-shadow:0 0 0 1.5px #fff,0 0 0 2.5px var(--violet)}
 .letter .piece.unknown{box-shadow:inset 0 0 0 1px var(--violet)}
 .letter figure{margin:0}
 .letter figcaption{margin-top:10px;font-size:13px;color:var(--muted)}
@@ -114,7 +124,7 @@ details ul{margin:8px 0 0;padding:0;list-style:none;display:grid;gap:6px;font-si
 .foot{max-width:1240px;margin:0 auto;padding:0 24px 48px;font-size:14px;color:var(--muted)}
 
 @media(max-width:1020px){.wrap{grid-template-columns:minmax(0,1fr);gap:44px}.side{position:static}.top{grid-template-columns:minmax(0,1fr);border-bottom-right-radius:48px}}
-@media(max-width:560px){.wrap{padding:28px 16px 48px}.top{padding:32px 16px 28px}.letter{padding:26px 20px}.findings .band{margin:-26px -20px 0;padding:24px 20px 26px;border-bottom-right-radius:40px}.grid{grid-template-columns:minmax(0,1fr)}.lpart{grid-template-columns:minmax(0,1fr)}.letter h2{font-size:24px}.answer{font-size:17px}.foot{padding:0 16px 32px}.lhead{flex-direction:column-reverse;gap:12px}}
+@media(max-width:560px){.wrap{padding:28px 16px 48px}.top{padding:32px 16px 28px}.letter{padding:26px 20px}.findings .band{margin:-26px -20px 0;padding:24px 20px 26px;border-bottom-right-radius:40px}.grid{grid-template-columns:minmax(0,1fr)}.sellers .add{grid-template-columns:repeat(2,minmax(0,1fr))}.sellers .add label:first-child{grid-column:1/-1}.lpart{grid-template-columns:minmax(0,1fr)}.letter h2{font-size:24px}.answer{font-size:17px}.foot{padding:0 16px 32px}.lhead{flex-direction:column-reverse;gap:12px}}
 @page{size:A4;margin:12mm 17mm}
 @media print{body{background:#fff;print-color-adjust:exact;-webkit-print-color-adjust:exact}.top,.steps,.foot,.actions,.tabs{display:none!important}.findings .band{margin:0;padding:14px 18px 16px;gap:10px;border-radius:0 0 34px 0}.band h2{font-size:19pt}.findings .meet{padding:10px 14px;gap:4px;break-inside:avoid}.findings .meet h3{font-size:14pt;margin:0}.findings .rows p{padding:6px 0}.findings .rows span,.findings .src{font-size:9.2pt}.findings .trust{font-size:8.8pt}.findings .trust h3{font-size:10pt}.wrap{display:block;padding:0;max-width:none}.side{position:static;display:block}.letter{box-shadow:none;padding:0;gap:11px;font-size:9.8pt;line-height:1.36}.letter li a{white-space:nowrap}.letter h2{font-size:20pt}.letter h3{font-size:12pt;margin-bottom:5px}.letter ul{gap:3px}.lpart{padding:8px 0}.answer{font-size:12.4pt}.lpart,.sign,.letter figure{break-inside:avoid}.lpart{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}.lhead{flex-direction:row}}
 </style>
@@ -200,6 +210,7 @@ details ul{margin:8px 0 0;padding:0;list-style:none;display:grid;gap:6px;font-si
   <div class="row actions"><button type="button" id="print">Print or save as PDF</button><button type="button" id="copy">Copy as text</button></div>
  </div>
 </main>
+<datalist id="sellerNames"><option value="Farnell"><option value="Arrow"><option value="Future Electronics"><option value="DigiKey"><option value="Mouser"><option value="TME"></datalist>
 <footer class="foot">A working demo for Luminovo’s product marketing challenge, not an official Luminovo service. Example lists: Libre Solar, open hardware under CERN-OHL-W 2.0. Company names in the example are made up.</footer>
 
 <script src="crises.js"></script>
@@ -210,7 +221,7 @@ details ul{margin:8px 0 0;padding:0;list-style:none;display:grid;gap:6px;font-si
 const $ = id => document.getElementById(id);
 const el = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
 const link = (txt, url) => { const a = el("a", "", txt); a.href = url; a.target = "_blank"; a.rel = "noopener"; return a; };
-const LABEL = { short: "Too little stock", thin: "Low stock", single: "No second maker", unknown: "Not confirmed", covered: "Covered" };
+const LABEL = { short: "Too little stock", thin: "Low stock", single: "No second maker", buy: "Buy now", unknown: "Not confirmed", covered: "Covered" };
 const day = (d, l) => d.toLocaleDateString((l || $("lang").value) === "de" ? "de-DE" : "en-GB", { day: "numeric", month: "long", year: "numeric" });
 const moment = (d, l) => day(d, l) + ", " + d.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" }) + ((l || $("lang").value) === "de" ? " Uhr" : "");
 const EXAMPLE = {
@@ -219,11 +230,16 @@ const EXAMPLE = {
 };
 let list = null, stock = {}, options = {}, own = {}, pick = {}, ticked = {}, approved = null, checked = null, fromSave = false, job = 0;
 let note = { say: "", note: "" };
+let order = []; // parts keep their place while someone works on them, so nothing is typed into the wrong one
+let more = {}, typed = {}; // other sellers per part, as a person entered them; and what is still in the form
+const SEARCH = [["Farnell", "https://de.farnell.com/search?st="], ["Arrow", "https://www.arrow.com/en/products/search?q="]];
 let extra = null; // stock for the other crises on file; null until it is looked up
 
 /* ---- the case as the page knows it now ---- */
+// the oldest look counts, so the letter never makes a number look fresher than it is
+const lookedOn = () => { const t = Object.values(more).flat().map(x => +x.at); return t.length ? day(new Date(Math.min(...t))) : ""; };
 const crisisNow = () => $("crisis").value === "other" ? otherMaker($("maker").value.trim() || "this maker") : CRISES.find(c => c.id === $("crisis").value);
-const caseNow = () => ({ lines: list ? list.lines : [], crisis: crisisNow(), units: Math.max(1, Math.floor(+$("units").value) || 1), margin: Math.max(1, +$("margin").value || 1), stock, own, pick, checked: checked ? moment(checked) : "", approved: approved && { ...approved, date: day(approved.date) },
+const caseNow = () => ({ lines: list ? list.lines : [], crisis: crisisNow(), units: Math.max(1, Math.floor(+$("units").value) || 1), margin: Math.max(1, +$("margin").value || 1), stock, own, pick, more, looked: lookedOn(), checked: checked ? moment(checked) : "", approved: approved && { ...approved, date: day(approved.date) },
   lang: $("lang").value, caseNo: $("caseNo").value.trim(), contact: $("contact").value.trim(),
   product: $("product").value.trim() || "product", sender: $("sender").value.trim() || "Your company", customer: $("customer").value.trim() || "Your customer",
   date: day(new Date()), next: $("next").value ? day(new Date($("next").value + "T12:00")) : "" });
@@ -238,7 +254,7 @@ async function check() {
   const me = ++job, c = caseNow();
   if (!list) return;
   if (c.crisis.id === "other" && !$("maker").value.trim()) { $("status").textContent = "Type the chip maker first."; $("maker").focus(); return; }
-  stock = {}; options = {}; pick = {}; ticked = {}; approved = null; checked = null; fromSave = false; extra = null;
+  stock = {}; options = {}; pick = {}; ticked = {}; order = []; approved = null; checked = null; fromSave = false; extra = null;
   const parts = toCheck(list.lines, c.crisis);
   $("run").disabled = true;
   $("status").textContent = parts.length ? "Checking " + plural(parts.length, "part", "parts") + "…" : "";
@@ -252,6 +268,7 @@ async function check() {
   found.forEach(f => stock[flat(f.part)] = f);
   const times = found.map(f => f.checked).filter(Boolean).sort();
   if (times.length) checked = new Date(times[0]);
+  else if (!fromSave && found.some(f => /^Not found at LCSC/.test(f.problem || ""))) checked = new Date(); // looked, and nothing was there
   draw();
   await findBackups(me);
   if (me !== job) return;
@@ -273,7 +290,7 @@ async function checkOthers(me) {
 async function findBackups(me) {
   const c = caseNow();
   if (c.crisis.scope.kind !== "ceramic") return;
-  const rows = judge(c).risk.filter(r => r.info && !options[r.id]);
+  const j = judge(c), rows = [...j.risk, ...j.buy].filter(r => r.info && r.info.about && !options[r.id]);
   if (rows.length) $("status").textContent = "Looking for backups…";
   await Promise.all(rows.map(async r => {
     let b;
@@ -325,22 +342,23 @@ function drawCrisis(c) {
 function drawTop(j) {
   board($("board"), j, innerWidth < 560 ? 4.4 : 6.5);
   const g = $("legend"); g.textContent = "";
-  [["short", "at risk", j.risk], ["unknown", "not confirmed", j.unknown], ["covered", "enough stock", j.covered], ["out", "not involved", j.out]].forEach(([s, t, rows]) => { if (!rows.length) return; const x = el("span"), p = el("i", "piece " + s); p.style.cssText = "width:15px;height:7px"; x.append(p, num(count(rows)) + " " + t); g.append(x); });
+  [["short", "at risk", j.risk], ["buy", "to buy now", j.buy], ["unknown", "not confirmed", j.unknown], ["covered", "enough stock", j.covered], ["out", "not involved", j.out]].forEach(([s, t, rows]) => { if (!rows.length) return; const x = el("span"), p = el("i", "piece " + s); p.style.cssText = "width:15px;height:7px"; x.append(p, num(count(rows)) + " " + t); g.append(x); });
 }
 /* lines without a part number are checked together */
 function groups(j) {
   const bare = j.flagged.filter(r => !r.part);
-  // a part covered by the company's own stock stays in the list, so the number can be corrected
-  return [...j.flagged.filter(r => r.part), ...j.covered.filter(r => r.own), ...(bare.length ? [{ id: "bare", bare }] : [])];
+  // a part covered by a number someone typed in stays in the list, so it can be corrected
+  return [...j.flagged.filter(r => r.part), ...j.covered.filter(r => r.own || r.extra.length), ...(bare.length ? [{ id: "bare", bare }] : [])];
 }
 function drawParts(c, j) {
   const box = $("parts"), gs = groups(j), open = document.activeElement && document.activeElement.id;
+  gs.forEach(g => order.includes(g.id) || order.push(g.id)); gs.sort((a, b) => order.indexOf(a.id) - order.indexOf(b.id));
   $("saved").hidden = !fromSave;
   $("saved").textContent = "Live stock is off, because this page runs without desk.py. You see the check saved on " + (checked ? moment(checked, "en") : "an earlier day") + ".";
   $("reviewTitle").textContent = !list ? "Check each part" : gs.length ? "Check " + (gs.length === 1 ? "this part" : "these " + gs.length + " parts") + " yourself" : j.scope.length ? "No part needs checking" : "No part is involved";
   box.textContent = "";
-  gs.forEach((r, n) => {
-    const s = el("div", "part"), h = el("header"), id = "g" + n;
+  gs.forEach(r => {
+    const s = el("div", "part"), h = el("header"), id = "part-" + r.id + "-";
     if (r.bare) {
       h.append(el("h3", "", plural(r.bare.length, "line has", "lines have") + " no part number"), el("span", "chip unknown", LABEL.unknown));
       s.append(h, el("p", "small", "Positions: " + r.bare.map(b => b.ref || b.value).join(", ")), el("p", "", "They cannot be checked. Add the part numbers to the list, or let the letter say so."));
@@ -356,11 +374,12 @@ function drawParts(c, j) {
       if (r.state !== "covered") g.append(backupField(c, r, id));
       s.append(g);
       const p = r.state !== "covered" && pick[r.id];
-      if (p) { const t = el("p", "small", p.about + ". " + num(p.stock) + " in stock. "); t.append(link("See the stock page", p.url), " An engineer has to approve it" + (c.crisis.scope.kind === "ceramic" ? ", including how much capacitance it keeps at your voltage." : ".")); s.append(t); }
+      if (p) { const t = el("p", "small", p.about + ". " + num(p.stock) + " in stock. "); t.append(link("See the stock page", p.url), ". An engineer has to approve it" + (c.crisis.scope.kind === "ceramic" ? ", including how much capacitance it keeps at your voltage." : ".")); s.append(t); }
+      if (r.look || r.extra.length) s.append(sellersField(r, id));
     }
-    const t = el("label", "tick"), i = el("input"); i.type = "checkbox"; i.id = id + "ok"; i.checked = !!ticked[r.id];
+    const t = el("label", "tick"), i = el("input"); i.type = "checkbox"; i.id = id + "ok"; i.checked = !!ticked[r.id] && !r.look; i.disabled = r.look > 0;
     i.onchange = () => { ticked[r.id] = i.checked; approved = null; draw(); };
-    t.append(i, r.bare ? "I have seen these lines" : "I have checked this part"); s.append(t); box.append(s);
+    t.append(i, r.bare ? "I have seen these lines" : r.look ? "Look at " + plural(r.look, "more seller", "more sellers") + " first" : "I have checked this part"); s.append(t); box.append(s);
   });
   const odd = j.covered.flatMap(r => r.notes2.filter(t => /asks for/.test(t)).map(t => r.part + ": " + t));
   $("noticed").hidden = !odd.length; $("noticed").textContent = "Also noticed. " + odd.join(" ");
@@ -368,6 +387,30 @@ function drawParts(c, j) {
   d.querySelector("summary").textContent = plural(j.covered.length, "part has", "parts have") + " enough stock";
   j.covered.forEach(r => { const li = el("li"); li.append(r.info && r.info.url ? link(r.part, r.info.url) : r.part || r.ref, ", " + [makerOf(r), what(r)].filter(Boolean).join(", ") + ". " + r.why); ul.append(li); });
   if (open && $(open)) $(open).focus();
+}
+/* one seller is not the market: a person looks at others and types in what they have */
+function sellersField(r, id) {
+  const box = el("fieldset", "sellers"), form = typed[r.id] || (typed[r.id] = { seller: "", stock: "", weeks: "", say: "" });
+  const hint = el("p", "small", (r.look ? "One seller is not the whole market. Look at " + plural(r.look, "more", "more") + " and enter 0 if there is none. " : "") + "Search at ");
+  SEARCH.forEach(([n, u], i) => hint.append(i ? " or " : "", link(n, u + encodeURIComponent(r.part)))); hint.append(", or add any authorised seller.");
+  box.append(el("legend", "", "Other sellers"), hint);
+  if (r.extra.length) {
+    const ul = el("ul");
+    r.extra.forEach(x => { const li = el("li"), b = el("button", "", "Remove"); b.type = "button"; b.setAttribute("aria-label", "Remove " + x.seller); b.onclick = () => { more[r.id] = more[r.id].filter(y => y !== x); touch(r.id); }; li.append(el("span", "", x.seller + ": " + num(x.stock) + " in stock" + (x.weeks ? ", new delivery in " + plural(x.weeks, "week", "weeks") : "")), b); ul.append(li); });
+    box.append(ul);
+  }
+  const row = el("div", "add"), field = (key, name, type) => { const l = el("label", "f", name), i = el("input", "in"); i.id = id + key; i.value = form[key]; i.autocomplete = "off"; if (type) { i.type = type; i.min = 0; i.step = 1; } else { i.setAttribute("list", "sellerNames"); i.maxLength = 40; } i.oninput = () => form[key] = i.value; i.onkeydown = e => { if (e.key === "Enter") { e.preventDefault(); add(); } }; l.append(i); return l; };
+  const add = () => {
+    const seller = form.seller.trim(), stock = Number(form.stock), weeks = Number(form.weeks || 0), whole = n => Number.isInteger(n) && n >= 0;
+    form.say = !seller ? "Type the seller’s name." : /^lcsc\b/i.test(seller) ? "LCSC is already counted." : form.stock.trim() === "" || !whole(stock) ? "Type how many pieces are in stock. 0 is fine." : !whole(weeks) ? "Type the weeks as a whole number, or leave them out." : "";
+    if (form.say) return draw();
+    more[r.id] = [...(more[r.id] || []).filter(x => x.seller.toLowerCase() !== seller.toLowerCase()), { seller, stock, weeks, at: new Date() }];
+    typed[r.id] = null; touch(r.id); const next = $(id + "seller"); if (next) next.focus();
+  };
+  const b = el("button", "", "Add seller"); b.type = "button"; b.onclick = add;
+  row.append(field("seller", "Seller"), field("stock", "Pieces in stock", "number"), field("weeks", "Lead time, weeks", "number"), b);
+  const say = el("p", "small", form.say); say.setAttribute("role", "status"); box.append(row, say); say.hidden = !form.say;
+  return box;
 }
 function backupField(c, r, id) {
   const l = el("label", "f", "Possible backup"), have = options[r.id] || (r.backup ? [r.backup] : []);
@@ -401,10 +444,10 @@ function drawLetter(c, j) {
   a.append(el("h2", "", L.title));
   if (!list || (j.scope.some(r => r.part) && !checked)) { a.append(el("p", "answer", list ? "The answer appears here once the parts are checked." : "The answer appears here once you put in a parts list.")); return; }
   a.append(el("p", "answer", L.asked + " " + L.answer.text));
-  const fig = el("figure"), b = el("div", "board"); board(b, j, 4.2); fig.append(b, el("figcaption", "", T.picture(c, j.pieces, j.riskPieces, count(j.covered)))); a.append(fig);
+  const fig = el("figure"), b = el("div", "board"); board(b, j, 4.2); fig.append(b, el("figcaption", "", T.picture(c, j.pieces, j.riskPieces, count(j.covered), count(j.buy)))); a.append(fig);
   const part = (t, items) => { if (!items.length) return; const s = el("section"); s.append(el("h3", "", t)); const u = el("ul"); items.forEach(x => u.append(typeof x === "string" ? el("li", "", x) : x)); s.append(u); a.append(s); };
   if (L.table.length) {
-    const s = el("section"); s.append(el("h3", "", j.unknown.length && !j.risk.length ? H.confirm : H.attention));
+    const s = el("section"); s.append(el("h3", "", j.unknown.length && !j.risk.length && !j.buy.length ? H.confirm : H.attention));
     L.table.forEach(t => { const r = el("div", "lpart"), x = el("div"), y = el("div"); x.append(el("b", "", t.part), el("span", "", t.about)); y.append(t.found + " " + t.doing); r.append(x, y); s.append(r); }); a.append(s);
   }
   part(H.fine, L.fine);
@@ -440,7 +483,7 @@ function show(which) {
 function load(text, name) {
   const r = readList(text), info = $("listInfo");
   if (r.error) { info.textContent = r.error; info.className = "note bad"; return false; }
-  list = r; own = {}; info.className = "small";
+  list = r; own = {}; more = {}; typed = {}; info.className = "small";
   info.textContent = name + ": " + plural(r.lines.length, "line", "lines") + ", " + plural(count(r.lines), "piece", "pieces") + " per unit. " + r.warn.join(" ");
   return true;
 }

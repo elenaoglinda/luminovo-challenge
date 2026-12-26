@@ -25,7 +25,7 @@ I turned down five ideas before this one ([DROPPED.md](bold-move/DROPPED.md)). S
 |---|---|
 | 15 of the 32 case studies in the sales tool | They mostly repeat the proof about faster quotes. |
 | SiliconExpert as second competitor | Its site blocks automated reading. We did not work around that and used Z2Data. |
-| A second stock source | Five others refused or did not answer automated lookups. Read in a browser, they changed the picture (see below). |
+| An automatic second stock source | Five others refused or did not answer automated lookups. A person looks them up and types in the numbers. |
 | Live connections to HubSpot, Slack or n8n | The brief allows public information only. |
 
 ## Where the system fails
@@ -33,8 +33,8 @@ I turned down five ideas before this one ([DROPPED.md](bold-move/DROPPED.md)). S
 - **It misses news.** Run 1 missed the EU chemicals agency's final opinions on restricting PFAS. The search matched the everyday word "reach". The error stays in the log.
 - **It takes a page at its word.** One stock index showed 114,912 pieces of a capacitor that had 110. The desk now trusts only the live page.
 - **It sees less than a person.** The script read one of seven slides on the procurement page, and the agent wrote that five voices were all there is. Clicking through the page showed the mistake.
-- **It takes one seller for the whole market.** Our example letter calls a capacitor at risk because one distributor had too few. Two days later, Farnell alone had 52,505. The real problem is the next order, which takes up to 61 weeks. Before a real letter goes out, a person has to check more sellers.
-- **Its answers age overnight.** The same capacitor went from 110 to 1,005 pieces in a day. A letter is true for its date only.
+- **It took one seller for the whole market.** Our letter called a capacitor at risk because one distributor had too few. Three others had 826,202. Now a person has to look at two more sellers before a letter can be approved, and the answer became "Yes, if we buy now".
+- **Its answers age overnight.** The same capacitor went from 110 to 1,005 pieces in a day, and to 0 two days later. A letter is true for its date only.
 - **It hears words, not meaning.** Given five new objections, the sales tool misread two. "Our auditors never accept savings" got an answer about audits. Both are fixed and tested, but a new phrase can still fool it.
 - **Checked is not the same as true.** The checks confirm that a quote is still on its page. They cannot tell if the claim is right.
 - **The euros are soft.** Only Luminovo knows its deal size, open deals and demo page visits. Nobody has tested the Crisis Desk with a buyer.

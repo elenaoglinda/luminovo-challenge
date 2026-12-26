@@ -114,13 +114,17 @@ function toCheck(lines, crisis) {
 
 /* ---- sort every line ----
    short    not enough stock for the order          thin    enough today, but below the safety margin
+   buy      enough, but only at the other sellers a person looked at, so it has to be bought now
    single   in stock, but no backup from another maker (only when one maker is in trouble)
    unknown  could not be checked                    covered enough stock      out  not involved */
+const LOOK = 2; // one seller is not the market: a person looks at this many others before a shortage counts as checked
+const sum = (rows, f) => rows.reduce((n, x) => n + f(x), 0);
+/* c.more: what a person found at other sellers, per line: [{ seller, stock, weeks }]. weeks: how long a new delivery takes, 0 if unknown */
 function judge(c) {
   const find = p => c.stock[flat(p)], maker = c.crisis.scope.kind === "maker";
   const rows = c.lines.map(l => {
     const info = l.part ? find(l.part) : null, v = involved(l, c.crisis, info);
-    const r = { ...l, info, need: l.qty * c.units, own: c.own[l.id] || 0, pick: c.pick[l.id] || null, notes2: [] };
+    const r = { ...l, info, need: l.qty * c.units, own: c.own[l.id] || 0, pick: c.pick[l.id] || null, extra: (c.more && c.more[l.id]) || [], look: 0, notes2: [] };
     if (v === "no") {
       r.state = "out";
       return r;
@@ -128,14 +132,20 @@ function judge(c) {
     if (v === "maybe") { r.state = "unknown"; r.why = maker ? "The list does not say who makes it." : "The list does not say whether it is ceramic."; return r; }
     if (r.own >= r.need) { r.state = "covered"; r.why = "Covered by your own stock."; return r; }
     if (!l.part) { r.state = "unknown"; r.why = "The list has no part number for it."; return r; }
-    if (!info || info.problem) { r.state = "unknown"; r.why = info ? info.problem : "Not checked yet."; return r; }
+    if (!info) { r.state = "unknown"; r.why = "Not checked yet."; return r; }
+    const left = Math.max(0, LOOK - r.extra.length), absent = /^Not found at LCSC/.test(info.problem || "");
+    r.from = r.extra.filter(x => x.stock > 0).map(x => x.seller); r.weeks = Math.max(0, ...r.extra.map(x => x.weeks || 0));
+    r.first = info.problem ? 0 : info.stock; r.others = sum(r.extra, x => x.stock); r.stock = r.first + r.others; r.shops = r.extra.length + (info.problem && !absent ? 0 : 1);
+    if (info.problem && !r.others) { r.state = "unknown"; r.why = info.problem; if (absent || /^The stock check failed/.test(info.problem)) r.look = left; return r; }
+    const pieces = plural(r.stock, "piece", "pieces") + " in stock" + (!r.extra.length ? "" : r.shops > 1 ? " at the " + r.shops + " sellers checked" : " at " + r.extra[0].seller);
     const asks = /\b(X7R|C0G|NP0)\b/i.exec(l.notes), has = /\b(X5R|X6S|X7R|X7S|C0G|NP0)\b/i.exec(info.about || "");
     if (asks && has && /X7R/i.test(asks[1]) && /X5R|X6S/i.test(has[1])) r.notes2.push("The list asks for " + asks[1].toUpperCase() + ", but this part is " + has[1].toUpperCase() + ". Ask an engineer which is right.");
-    const have = info.stock + r.own;
+    const have = r.stock + r.own;
     r.units = Math.floor(have / l.qty);
-    if (have < r.need) { r.state = "short"; r.why = plural(info.stock, "piece", "pieces") + " in stock. Enough for " + num(r.units) + " of " + num(c.units) + " units."; }
-    else if (have < r.need * c.margin) { r.state = "thin"; r.why = plural(info.stock, "piece", "pieces") + " in stock. Enough for " + num(c.units) + " units, but only " + (have / r.need).toFixed(1) + " times what you need."; }
-    else { r.state = "covered"; r.why = plural(info.stock, "piece", "pieces") + " in stock, " + num(have / r.need) + " times what you need."; }
+    if (have < r.need) { r.state = "short"; r.look = left; r.why = pieces + ". Enough for " + num(r.units) + " of " + num(c.units) + " units."; }
+    else if (have < r.need * c.margin) { r.state = "thin"; r.look = left; r.why = pieces + ". Enough for " + num(c.units) + " units, but only " + (have / r.need).toFixed(1) + " times what you need."; }
+    else if (r.first + r.own < r.need) { r.state = "buy"; r.why = pieces + ", but " + (r.first ? "only " + num(r.first) + " of them at LCSC." : "none at LCSC.") + (r.weeks ? " A new delivery can take " + plural(r.weeks, "week", "weeks") + "." : ""); }
+    else { r.state = "covered"; r.why = pieces + ", " + num(have / r.need) + " times what you need."; }
     if (maker) {
       const alts = named(l).map(p => ({ part: p, info: find(p) }));
       const other = alts.find(a => a.info && a.info.maker && !sameMaker(a.info.maker, c.crisis.scope.maker));
@@ -143,20 +153,26 @@ function judge(c) {
       if (other) { r.backup = other.info; r.notes2.push("The list names a backup from another maker: " + other.info.maker + " " + other.part + "."); }
       else if (own) r.notes2.push("The backup in the list, " + own.part + ", is made by the same company.");
       else if (alts.length) { r.maybe = true; r.notes2.push("The list names " + alts[0].part + " as a backup, but its maker and stock could not be confirmed."); }
-      if (r.state === "covered" && !other) { r.state = "single"; r.why = plural(info.stock, "piece", "pieces") + " in stock, but " + (r.maybe ? "the backup is not confirmed." : "there is no backup from another maker."); }
+      if ((r.state === "covered" || r.state === "buy") && !other) { r.state = "single"; r.why = pieces + ", but " + (r.maybe ? "the backup is not confirmed." : "there is no backup from another maker."); }
     }
     return r;
   });
   const is = (...s) => rows.filter(r => s.includes(r.state));
-  const risk = [...is("short").sort((a, b) => a.units - b.units), ...is("thin").sort((a, b) => a.units - b.units), ...is("single")], flagged = [...risk, ...is("unknown")], scope = rows.filter(r => r.state !== "out");
+  const risk = [...is("short").sort((a, b) => a.units - b.units), ...is("thin").sort((a, b) => a.units - b.units), ...is("single")], buy = is("buy"), flagged = [...risk, ...buy, ...is("unknown")], scope = rows.filter(r => r.state !== "out");
   const units = is("short").length ? Math.min(...is("short").map(r => r.units)) : c.units;
-  return { rows, flagged, risk, short: is("short"), thin: is("thin"), single: is("single"), unknown: is("unknown"), covered: is("covered"), out: is("out"), scope,
+  return { rows, flagged, risk, buy, short: is("short"), thin: is("thin"), single: is("single"), unknown: is("unknown"), covered: is("covered"), out: is("out"), scope,
     units, pieces: rows.reduce((n, r) => n + r.qty, 0), riskPieces: risk.reduce((n, r) => n + r.qty, 0) };
 }
 
 /* ---- what the letter says, in English and German ----
    The rules are the same for both. Only the sentences live here. In German, "Einheiten" are finished products and "Stück" are parts. */
 const german = n => num(n).replace(/,/g, "."), times = x => x.toFixed(1);
+const joined = (names, and) => names.length < 2 ? names.join("") : names.slice(0, -1).join(", ") + " " + and + " " + names[names.length - 1];
+const uniq = names => [...new Set(names)];
+/* the day a person looked at other sellers, if it is not the day of the live check */
+const otherDay = c => c.looked && !String(c.checked || "").startsWith(c.looked) ? c.looked : "";
+/* the other sellers a person looked at, over all parts of this check */
+const lookedAt = j => { const rows = j.scope.filter(r => r.extra.length); return { n: rows.length, names: uniq(rows.flatMap(r => r.extra.map(x => x.seller))) }; };
 const TXT = {
   en: {
     n: num, thing: c => ({ one: c.thing[0], many: c.thing[1] }), subject: c => c.subject,
@@ -168,14 +184,17 @@ const TXT = {
         : " We do not have a backup for " + them + " yet."; },
     open: n => " We could not check " + plural(n, "part", "parts") + " yet.",
     free: t => "Your product is not affected. None of its parts is a " + t.one + ".",
-    soldOut: (n, t) => "Not yet. " + (n === 1 ? "One of the " : n + " of the ") + t.many + (n === 1 ? " is" : " are") + " sold out at the distributor we checked.",
+    soldOut: (n, t, all) => "Not yet. " + (n === 1 ? "One of the " : n + " of the ") + t.many + (n === 1 ? " is" : " are") + " sold out at " + (all ? "every" : "the") + " distributor we checked.",
+    buy: (n, t, order, shops, weeks) => "Yes, if we buy now. There are enough " + t.many + " in stock for all " + order + ". We have to buy " + (n === 1 ? "one type" : n + " types") + " from " + (shops === 1 ? "another distributor" : "other distributors") + "." + (weeks ? " If " + (n === 1 ? "it sells" : "they sell") + " out, a new delivery can take " + plural(weeks, "week", "weeks") + "." : ""),
+    buyToo: (n, shops) => " We also have to buy " + (n === 1 ? "one type" : n + " types") + " from " + (shops === 1 ? "another distributor" : "other distributors") + " now.",
+    buyAt: names => "In stock at " + joined(names, "and") + ".", buyNow: weeks => weeks ? "A new delivery can take " + plural(weeks, "week", "weeks") + "." : "We have to buy now.",
     partly: (t, units, order) => "Not the full order yet. Today we can confirm " + t.many + " for " + num(units) + " of your " + order + ".",
     unsure: (n, t, rest, order) => "We cannot confirm the full order yet, because " + (n === 1 ? "one part still needs" : num(n) + " parts still need") + " checking." + (rest ? " The other " + t.many + " are available for all " + order + " today." : ""),
     risky: (n, t, order) => "Yes, as of today. There are enough " + t.many + " in stock for all " + order + ", but " + (n === 1 ? "one of them is" : n + " of them are") + " at risk.",
     yes: (t, order) => "Yes, as of today. There are enough " + t.many + " in stock for all " + order + ".",
     pick: (b, units) => "Possible backup: " + b.maker + " " + b.part + ", " + num(b.stock) + " in stock" + (units === null ? "" : ", enough for " + num(units) + " units") + ". Our engineers are checking it.",
     asking: "We are asking our supplier to confirm it.", checking: "Our engineers are checking it.", looking: "We are looking for a backup.",
-    none: "Sold out at the distributor we checked.", enough: (a, b) => "Enough for " + num(a) + " of " + num(b) + " units.",
+    none: all => "Sold out at " + (all ? "every" : "the") + " distributor we checked.", enough: (a, b) => "Enough for " + num(a) + " of " + num(b) + " units.",
     thin: x => "Enough today, but stock is low: " + times(x) + " times what we need.",
     singleMaybe: "In stock today, but the backup is not confirmed yet.", single: "In stock today, but only one company makes it for us.", why: w => w,
     per: n => n + " per unit",
@@ -183,12 +202,13 @@ const TXT = {
     fine: (n, t, other) => plural(n, (other ? "other " : "") + t.one, (other ? "other " : "") + t.many) + (n === 1 ? " has" : " have") + " enough stock, with a safety margin.",
     out: n => "The other " + (n === 1 ? "part type is" : num(n) + " part types are") + " not part of this problem, so " + (n === 1 ? "its stock was" : "their stock was") + " not checked.",
     stock: at => "Stock was checked at one distributor, LCSC, on " + at + ". It changes every day, and nothing is reserved yet.",
+    stockMore: (at, L, day) => (at ? "Stock was checked at LCSC on " + at + ". " : "") + "For " + plural(L.n, "part", "parts") + ", we also looked at " + joined(L.names, "and") + (day ? " on " + day : "") + ". Stock changes every day, and nothing is reserved yet.",
     ownYes: "This includes the stock in our own warehouse.", ownNo: "Stock in our own warehouse is not included.",
     origin: "Stock does not show where a part was made. Proof of origin has to come from the supplier.",
     next: d => "We will write to you again by " + d + ", or earlier if anything changes.",
     head: { attention: "Parts that need attention", confirm: "Parts we still have to confirm", fine: "Parts that are fine", limits: "What this check does not cover", facts: "Background" },
     to: "To", draft: "Draft, not approved", ok: "Approved", notYet: "Not approved yet", by: a => "Approved by " + a.name + ", " + a.role + ", " + a.date, made: "Parts checked with Luminovo", ref: "Case",
-    picture: (c, all, risk, fine) => "Every piece in one " + c.product + ", drawn roughly to scale: " + num(all) + " in total" + (risk ? ", " + num(risk) + " at risk in violet" : "") + (fine ? ", " + num(fine) + " checked and available in black" : "") + ".",
+    picture: (c, all, risk, fine, buy) => "Every piece in one " + c.product + ", drawn roughly to scale: " + num(all) + " in total" + (risk ? ", " + num(risk) + " at risk in violet" : "") + (buy ? ", " + num(buy) + " to buy now with a violet edge" : "") + (fine ? ", " + num(fine) + " checked and available in black" : "") + ".",
   },
   de: {
     n: german, thing: c => c.de, subject: c => c.de.subject,
@@ -199,14 +219,17 @@ const TXT = {
       : " Für " + (risk === 1 ? "das gefährdete Teil" : "die " + risk + " gefährdeten Teile") + " haben wir noch keinen Ersatz.",
     open: n => " " + (n === 1 ? "Ein Teil" : german(n) + " Teile") + " konnten wir noch nicht prüfen.",
     free: t => "Ihr Produkt ist nicht betroffen. Es enthält keine " + t.many + ".",
-    soldOut: (n, t) => "Noch nicht. " + (n === 1 ? t.oneOf : n + " der") + " " + t.many + (n === 1 ? " ist" : " sind") + " beim geprüften Distributor ausverkauft.",
+    soldOut: (n, t, all) => "Noch nicht. " + (n === 1 ? t.oneOf : n + " der") + " " + t.many + (n === 1 ? " ist" : " sind") + (all ? " bei allen geprüften Distributoren" : " beim geprüften Distributor") + " ausverkauft.",
+    buy: (n, t, order, shops, weeks) => "Ja, wenn wir jetzt kaufen. Es gibt genug " + t.many + " für alle " + order + ". " + "Für " + (n === 1 ? "einen Typ" : german(n) + " Typen") + " brauchen wir " + (shops === 1 ? "einen anderen Distributor" : "andere Distributoren") + "." + (weeks ? (n === 1 ? " Ist er" : " Sind sie") + " ausverkauft, kann eine neue Lieferung " + german(weeks) + (weeks === 1 ? " Woche" : " Wochen") + " dauern." : ""),
+    buyToo: (n, shops) => " Außerdem müssen wir " + (n === 1 ? "einen Typ" : german(n) + " Typen") + " jetzt bei " + (shops === 1 ? "einem anderen Distributor" : "anderen Distributoren") + " kaufen.",
+    buyAt: names => "Auf Lager bei " + joined(names, "und") + ".", buyNow: weeks => weeks ? "Eine neue Lieferung kann " + german(weeks) + (weeks === 1 ? " Woche" : " Wochen") + " dauern." : "Wir müssen jetzt kaufen.",
     partly: (t, units, order) => "Noch nicht die ganze Bestellung. Heute gibt es genug " + t.many + " für " + german(units) + " von " + order + ".",
     unsure: (n, t, rest, order) => "Die ganze Bestellung können wir noch nicht bestätigen, weil wir " + (n === 1 ? "ein Teil" : german(n) + " Teile") + " noch prüfen müssen." + (rest ? " Die übrigen " + t.many + " gibt es heute für alle " + order + "." : ""),
     risky: (n, t, order) => "Ja, Stand heute. Es gibt genug " + t.many + " für alle " + order + ", aber " + (n === 1 ? t.oneThere + " davon ist" : n + " davon sind") + " gefährdet.",
     yes: (t, order) => "Ja, Stand heute. Es gibt genug " + t.many + " für alle " + order + ".",
     pick: (b, units) => "Möglicher Ersatz: " + b.maker + " " + b.part + ", " + german(b.stock) + " Stück auf Lager" + (units === null ? "" : ", genug für " + german(units) + " Einheiten") + ". Unsere Technik prüft ihn.",
     asking: "Wir fragen bei unserem Lieferanten nach.", checking: "Unsere Technik prüft das.", looking: "Wir suchen einen Ersatz.",
-    none: "Beim geprüften Distributor ausverkauft.", enough: (a, b) => "Reicht für " + german(a) + " von " + german(b) + " Einheiten.",
+    none: all => (all ? "Bei allen geprüften Distributoren" : "Beim geprüften Distributor") + " ausverkauft.", enough: (a, b) => "Reicht für " + german(a) + " von " + german(b) + " Einheiten.",
     thin: x => "Reicht heute, aber der Bestand ist knapp: " + times(x).replace(".", ",") + "-mal so viel, wie wir brauchen.",
     singleMaybe: "Heute auf Lager, aber der Ersatz ist noch nicht bestätigt.", single: "Heute auf Lager, aber nur ein Hersteller fertigt es für uns.",
     why: w => /who makes it/.test(w) ? "Der Hersteller steht nicht in der Stückliste." : /is ceramic/.test(w) ? "Die Stückliste sagt nicht, ob es ein Keramikkondensator ist." : /^Not found at LCSC/.test(w) ? "Beim Distributor LCSC nicht gefunden." : "Der Bestand konnte noch nicht geprüft werden.",
@@ -215,12 +238,13 @@ const TXT = {
     fine: (n, t, other) => "Genug Bestand, mit Sicherheitsreserve: " + german(n) + " " + (other ? (n === 1 ? t.more : "weitere") + " " : "") + (n === 1 ? t.one : t.many) + ".",
     out: n => (n === 1 ? "Der übrige Teiletyp ist" : "Die übrigen " + german(n) + " Teiletypen sind") + " nicht betroffen. " + (n === 1 ? "Seinen" : "Ihren") + " Bestand haben wir deshalb nicht geprüft.",
     stock: at => "Den Bestand haben wir am " + at + " bei einem Distributor geprüft, LCSC. Er ändert sich täglich, und es ist noch nichts reserviert.",
+    stockMore: (at, L, day) => (at ? "Den Bestand haben wir am " + at + " bei LCSC geprüft. " : "") + "Für " + (L.n === 1 ? "ein Teil" : german(L.n) + " Teile") + " haben wir" + (day ? " am " + day : "") + " auch bei " + joined(L.names, "und") + " nachgesehen. Der Bestand ändert sich täglich, und es ist noch nichts reserviert.",
     ownYes: "Der Bestand in unserem eigenen Lager ist mitgezählt.", ownNo: "Der Bestand in unserem eigenen Lager ist nicht mitgezählt.",
     origin: "Der Bestand zeigt nicht, wo ein Teil hergestellt wurde. Den Ursprung muss der Lieferant nachweisen.",
     next: d => "Wir melden uns spätestens am " + d + " wieder, bei Änderungen früher.",
     head: { attention: "Teile, um die wir uns kümmern", confirm: "Teile, die wir noch bestätigen müssen", fine: "Teile ohne Problem", limits: "Was diese Prüfung nicht abdeckt", facts: "Hintergrund" },
     to: "An", draft: "Entwurf, nicht freigegeben", ok: "Freigegeben", notYet: "Noch nicht freigegeben", by: a => "Freigegeben von " + a.name + ", " + a.role + ", " + a.date, made: "Teile geprüft mit Luminovo", ref: "Fall",
-    picture: (c, all, risk, fine) => "Alle " + german(all) + " Bauteile einer Einheit, ungefähr maßstabsgetreu" + (risk || fine ? ", davon " : "") + [risk ? german(risk) + " gefährdet (violett)" : "", fine ? german(fine) + " geprüft und verfügbar (schwarz)" : ""].filter(Boolean).join(" und ") + ".",
+    picture: (c, all, risk, fine, buy) => "Alle " + german(all) + " Bauteile einer Einheit, ungefähr maßstabsgetreu" + (risk || fine || buy ? ", davon " : "") + joined([risk ? german(risk) + " gefährdet (violett)" : "", buy ? german(buy) + " jetzt zu kaufen (violetter Rand)" : "", fine ? german(fine) + " geprüft und verfügbar (schwarz)" : ""].filter(Boolean), "und") + ".",
   },
 };
 const words = c => TXT[c.lang] || TXT.en;
@@ -228,13 +252,14 @@ const words = c => TXT[c.lang] || TXT.en;
 function answerOf(c, j) {
   const T = words(c), t = T.thing(c.crisis), order = T.order(c.units);
   const backup = j.risk.length ? T.backup(j.risk.length, j.risk.filter(r => r.pick).length) : "";
-  const open = j.unknown.length ? T.open(j.unknown.length) : "";
+  const open = j.unknown.length ? T.open(j.unknown.length) : "", shops = uniq(j.buy.flatMap(r => r.from)).length, too = j.buy.length ? T.buyToo(j.buy.length, shops) : "";
   if (!j.scope.length) return { level: "yes", short: "No, not affected", text: T.free(t) };
-  const none = j.short.filter(r => !r.units).length;
-  if (none) return { level: "no", short: "Not yet", text: T.soldOut(none, t) + backup + open };
-  if (j.short.length) return { level: "no", short: "Not the full order yet", text: T.partly(t, j.units, order) + backup + open };
-  if (j.unknown.length) return { level: "open", short: "Not confirmed yet", text: T.unsure(j.unknown.length, t, j.scope.length > j.unknown.length, order) + backup };
-  if (j.risk.length) return { level: "care", short: "Yes, with a risk", text: T.risky(j.risk.length, t, order) + backup };
+  const none = j.short.filter(r => !r.units);
+  if (none.length) return { level: "no", short: "Not yet", text: T.soldOut(none.length, t, none.every(r => r.shops > 1)) + backup + too + open };
+  if (j.short.length) return { level: "no", short: "Not the full order yet", text: T.partly(t, j.units, order) + backup + too + open };
+  if (j.unknown.length) return { level: "open", short: "Not confirmed yet", text: T.unsure(j.unknown.length, t, j.scope.length > j.unknown.length, order) + backup + too };
+  if (j.risk.length) return { level: "care", short: "Yes, with a risk", text: T.risky(j.risk.length, t, order) + backup + too };
+  if (j.buy.length) return { level: "buy", short: "Yes, if you buy now", text: T.buy(j.buy.length, t, order, shops, Math.max(...j.buy.map(r => r.weeks))) };
   return { level: "yes", short: "Yes, as of today", text: T.yes(t, order) };
 }
 
@@ -243,9 +268,10 @@ const makerOf = r => r.maker || (r.info && r.info.maker) || "";
 
 function letter(c, j) {
   const T = words(c), t = T.thing(c.crisis), at = c.checked;
-  const doing = r => r.pick ? T.pick(r.pick, r.pick.stock < r.need ? Math.floor(r.pick.stock / r.qty) : null) : r.state === "unknown" ? T.asking : r.maybe ? T.checking : T.looking;
-  const found = r => r.state === "short" ? (!r.units ? T.none : T.enough(r.units, c.units))
-    : r.state === "thin" ? T.thin((r.info.stock + r.own) / r.need)
+  const swap = r => T.pick(r.pick, r.pick.stock < r.need ? Math.floor(r.pick.stock / r.qty) : null);
+  const doing = r => r.state === "buy" ? T.buyNow(r.weeks) + (r.pick ? " " + swap(r) : "") : r.pick ? swap(r) : r.state === "unknown" ? T.asking : r.maybe ? T.checking : T.looking;
+  const found = r => r.state === "short" ? (!r.units ? T.none(r.shops > 1) : T.enough(r.units, c.units))
+    : r.state === "buy" ? T.buyAt(r.from) : r.state === "thin" ? T.thin((r.stock + r.own) / r.need)
     : r.state === "single" ? (r.maybe ? T.singleMaybe : T.single) : T.why(r.why);
   // lines without a part number are listed together, so the letter stays readable
   const single = j.flagged.filter(r => r.part), bare = j.flagged.filter(r => !r.part);
@@ -255,7 +281,8 @@ function letter(c, j) {
   if (j.covered.length) fine.push(T.fine(j.covered.length, t, j.flagged.length > 0));
   if (j.out.length && j.scope.length) fine.push(T.out(j.out.length));
   const limits = [];
-  if (at && j.scope.length) limits.push(T.stock(at));
+  const looked = lookedAt(j);
+  if (looked.n) limits.push(T.stockMore(at, looked, otherDay(c))); else if (at && j.scope.length) limits.push(T.stock(at));
   if (j.scope.length) limits.push(j.scope.some(r => r.own) ? T.ownYes : T.ownNo);
   if (c.crisis.scope.kind === "maker" && j.scope.length) limits.push(T.origin);
   return { title: T.title(c, T.subject(c.crisis)), re: T.re(c), asked: T.asked(c), answer: answerOf(c, j), table, fine, limits,
@@ -281,6 +308,7 @@ function handover(c, j, F) {
   const only = c.crisis.scope.kind === "ceramic" && inScope.length > 2 && makers.length === 1;
   const say = only ? "All " + inScope.length + " " + c.crisis.thing[1] + " in this product come from " + makers[0] + ". How many of your other products depend on the same maker?"
     : j.risk.length ? plural(j.risk.length, "part is", "parts are") + " at risk in this one product. Which of your other products use the same " + (j.risk.length === 1 ? "part" : "parts") + "?"
+    : j.buy.length ? "You have to buy " + plural(j.buy.length, "part", "parts") + " now for this one product. Which of your other products use the same " + (j.buy.length === 1 ? "part" : "parts") + "?"
     : "This took one parts list. How long would it take you to answer the same question for all your products?";
-  return { say, note: [...(c.caseNo ? ["Case: " + c.caseNo] : []), "Source: Crisis Desk, " + c.crisis.name, "Company: " + c.sender, "Product: " + c.product + ", " + num(c.units) + " units", "Result: " + answerOf(c, j).short + ". " + j.risk.length + " at risk, " + j.unknown.length + " not confirmed, " + j.covered.length + " covered", "Checked: " + (c.checked || "not yet"), ...(F ? [...F.also.map(a => "Also checked, " + a.what + ": " + a.items.join(" ")), "Not checked: " + plural(F.unchecked, "part type", "part types")] : []), "Ask next: " + say].join("\n") };
+  return { say, note: [...(c.caseNo ? ["Case: " + c.caseNo] : []), "Source: Crisis Desk, " + c.crisis.name, "Company: " + c.sender, "Product: " + c.product + ", " + num(c.units) + " units", "Result: " + answerOf(c, j).short + ". " + j.risk.length + " at risk, " + (j.buy.length ? j.buy.length + " to buy now, " : "") + j.unknown.length + " not confirmed, " + j.covered.length + " covered", "Checked: " + (c.checked || "not yet"), ...(F ? [...F.also.map(a => "Also checked, " + a.what + ": " + a.items.join(" ")), "Not checked: " + plural(F.unchecked, "part type", "part types")] : []), "Ask next: " + say].join("\n") };
 }

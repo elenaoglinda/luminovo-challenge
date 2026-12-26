@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Invitation to the Crisis Desk, front of the posted letter</title>
 <!-- Page 1 is German, page 2 is the same text in English. The back is letter-de.pdf.
-     Before printing: check the stock again, change need and found below, and the date and numbers in both texts. A lawyer and a native speaker have to read it first. -->
+     Before printing: check the stock again at every seller named in letter-de.pdf, change need and found below, and the date and numbers in both texts. A lawyer and a native speaker have to read it first. -->
 <style>
 :root{--ink:#1e0500;--muted:#62504d;--bg:#ece4e0;--violet:#a684f8;--lime:#f3ff7a;--display:"Rinter","ABC Social","Helvetica Neue",Helvetica,Arial,sans-serif;--body:"ABC Social","Helvetica Neue",Helvetica,Arial,sans-serif}
 *{box-sizing:border-box}
@@ -37,14 +37,14 @@ ol{padding-left:5mm;display:grid;gap:1.2mm}
   <p><strong>Luminovo</strong><span class="fill">[Vorname Nachname]</span>, Leitung Einkauf<br><span class="fill">[Firma, Adresse]</span></p>
   <span class="case">Fall CD-014</span>
  </div>
- <h1>1.000 Batteriesteuerungen brauchen 2.000 dieser Kondensatoren. Wir haben 1.005 gefunden.</h1>
- <figure><svg role="img" aria-label="2.000 Kondensatoren in Originalgröße, 1.005 davon auf Lager"></svg>
- <figcaption>2.000 Kondensatoren in Originalgröße, 3,2 × 1,6 mm. Schwarz: auf Lager. Violett: nicht auf Lager.</figcaption></figure>
- <p>Das ist nicht Ihr Produkt, sondern ein Beispiel mit öffentlicher Stückliste. Am 25.&nbsp;Dezember 2026 hatte der geprüfte Distributor genug für 502 von 1.000 Einheiten, wegen eines einzigen Teils.</p>
+ <h1>1.000 Batteriesteuerungen brauchen 2.000 dieser Kondensatoren. Ein Distributor hatte keinen einzigen, ein anderer 758.000.</h1>
+ <figure><svg role="img" aria-label="2.000 Kondensatoren in Originalgröße, keiner davon beim ersten Distributor auf Lager"></svg>
+ <figcaption>2.000 Kondensatoren in Originalgröße, 3,2 × 1,6 mm. So viele fehlten beim ersten Distributor.</figcaption></figure>
+ <p>Das ist nicht Ihr Produkt, sondern ein Beispiel mit öffentlicher Stückliste. Am 27.&nbsp;Dezember 2026 war der erste Distributor ausverkauft. Drei andere hatten genug, aber eine neue Lieferung kann 52 Wochen dauern. Die Antwort war also: Ja, wenn Sie jetzt kaufen.</p>
  <p class="ask">Wenn Teile knapp werden, fragt Ihr Kunde: „Können Sie noch liefern?“ Wir helfen Ihnen, noch am selben Tag zu antworten.</p>
  <ol>
   <li>Sie bringen eine Stückliste mit, in ein Gespräch von 30 Minuten.</li>
-  <li>Wir prüfen die Teile, die gerade knapp sind, und suchen nach Ersatz.</li>
+  <li>Wir prüfen die Teile, die gerade knapp sind, bei mehr als einem Distributor, und suchen nach Ersatz.</li>
   <li>Sie bekommen zwei Seiten: die Antwort für Ihren Kunden, die Sie freigeben, und unsere Ergebnisse für Sie.</li>
  </ol>
  <p>Eine fertige Antwort sehen Sie auf der Rückseite.</p>
@@ -57,14 +57,14 @@ ol{padding-left:5mm;display:grid;gap:1.2mm}
   <p><strong>Luminovo</strong><span class="fill">[First name, last name]</span>, Head of Procurement<br><span class="fill">[Company, address]</span></p>
   <span class="case">Case CD-014</span>
  </div>
- <h1>1,000 battery controllers need 2,000 of these capacitors. We found 1,005.</h1>
- <figure><svg role="img" aria-label="2,000 capacitors at actual size, 1,005 of them in stock"></svg>
- <figcaption>2,000 capacitors at actual size, 3.2 × 1.6 mm. Black: in stock. Violet: not in stock.</figcaption></figure>
- <p>This isn’t your product. It’s an example with a public parts list. On 25&nbsp;December 2026, the distributor we checked had enough for 502 of 1,000 units, because of one single part.</p>
+ <h1>1,000 battery controllers need 2,000 of these capacitors. One distributor had none. Another had 758,000.</h1>
+ <figure><svg role="img" aria-label="2,000 capacitors at actual size, none of them in stock at the first distributor"></svg>
+ <figcaption>2,000 capacitors at actual size, 3.2 × 1.6 mm. This many were missing at the first distributor.</figcaption></figure>
+ <p>This isn’t your product. It’s an example with a public parts list. On 27&nbsp;December 2026, the first distributor was sold out. Three others had enough, but a new delivery can take 52 weeks. So the answer was: yes, if you buy now.</p>
  <p class="ask">When parts get short, your customer asks: “Can you still deliver?” We help you answer the same day.</p>
  <ol>
   <li>You bring one parts list to a 30-minute call.</li>
-  <li>We check the parts that are short right now, and look for alternatives.</li>
+  <li>We check the parts that are short right now, at more than one distributor, and look for alternatives.</li>
   <li>You get two pages: the answer for your customer, which you approve, and our findings for you.</li>
  </ol>
  <p>There is a finished answer on the back.</p>
@@ -73,7 +73,7 @@ ol{padding-left:5mm;display:grid;gap:1.2mm}
 </article>
 <script>
 // one rectangle per capacitor, in millimetres: size 1206 is 3.2 x 1.6 mm
-const need = 2000, found = 1005, across = 50;
+const need = 2000, found = 0, across = 50;
 document.querySelectorAll("svg").forEach(s => {
   s.setAttribute("viewBox", "0 0 175 " + (need / across) * 1.9);
   const path = (from, to) => { let d = ""; for (let i = from; i < to; i++) d += "M" + ((i % across) * 3.5).toFixed(1) + " " + (Math.floor(i / across) * 1.9).toFixed(1) + "h3.2v1.6h-3.2z"; return d; };

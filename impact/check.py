@@ -57,7 +57,7 @@ def plan():
         if '<span class="expect">%s</span>' % expect not in page:
             bad.append("the launch plan should expect: " + expect)
     bad += ["the launch plan says %s = %s, the model says %s" % (k, v, model.get(k)) for k, v in shown.items() if k in model and model[k] != v or k not in model and cmd]
-    letter = (f.parent / "v2" / "invitation.html").read_text()
+    letter = (f.parent / "v3" / "invitation.html").read_text()
     if "We check %s parts lists until 9 April" % model["places"] not in letter or "prüfen %s Stücklisten bis zum 9. April" % model["places"] not in letter or "to 9 April" not in page:
         bad.append("the posted letter and the launch plan promise different places or dates")
     rows = [int(x.replace(",", "")) for x in re.findall(r"<td>€([\d,]+)</td>", page)]

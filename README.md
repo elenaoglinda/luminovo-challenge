@@ -68,13 +68,14 @@ Open `sales/index.html` in a browser. It works offline and needs no install. Ent
 2. Pick a crisis, or type any chip maker.
 3. Choose a CSV parts list, or copy the table from Excel and paste it. It needs a header row and a column with the makers' part numbers. English and German headers work.
 4. Choose English or German for the letter, and add the case number from the invitation.
-5. Check the parts it flags, add your name and approve the letter. Then print it or save it as a PDF.
-6. Open the tab "Findings for you". It is the page for the buyer: what else is at risk, and what nobody has checked yet.
+5. For every part that is short, look at two more sellers and type in what they have. The desk counts it.
+6. Tick the parts you checked, add your name and approve the letter. Then print it or save it as a PDF.
+7. Open the tab "Findings for you". It is the page for the buyer: what else is at risk, and what nobody has checked yet.
 
 - Only part numbers leave your computer, to look up stock. Nothing is stored.
 - `python3 bold-move/desk/check.py` tests the rules, the crisis facts, the stock lookup and the server. The rule tests need Node.js or a Mac.
 - To add a crisis, type `/desk` in Claude Code with a radar item or a news link.
-- Just want to read? In `bold-move/v2/`: the letter, the findings page and the front of the posted invitation, each in English and German. The first version is in `bold-move/v1/`.
+- Just want to read? In `bold-move/v3/`: the letter, the findings page and the front of the posted invitation, each in English and German. The earlier versions are in `bold-move/v1/` and `bold-move/v2/`.
 - Who gets it, when and for how much: `bold-move/launch-plan.pdf`, one page.
 - Why this idea, how it was tested and what is still open: `bold-move/CRISIS-DESK.md`. What two reviewers said, what we changed and what we refused: `bold-move/REVIEWS.md`.
 
@@ -93,7 +94,7 @@ Start with `messaging/AUDIT.md`. Open `messaging/section.html` in a browser to s
 
 ## Known limits
 
-- The Crisis Desk reads stock at one distributor, LCSC. A part that is short there may be easy to buy elsewhere. That is the case for the capacitor in our example letter (see `bold-move/CRISIS-DESK.md`). In real use, Luminovo's own supplier data should replace it.
+- The Crisis Desk reads stock at one distributor, LCSC. A person has to type in what other sellers have, and the desk cannot check those numbers. In real use, Luminovo's own supplier data should replace both.
 - It reads CSV files and pasted tables, not Excel files.
 - No native speaker has checked its German pages yet.
 - The impact model rests on public averages and on our own guesses. Nobody has tested the Crisis Desk with a buyer.

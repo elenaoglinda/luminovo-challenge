@@ -2,7 +2,7 @@
 
 **Status: both done.** The content lead and the product engineer reacted on 25 December 2026. Quotes are word for word from what the reviewer sent. What we make of them is ours.
 
-The brief asks for version 1, the reactions of two people and version 2. Version 1 is frozen in `v1/`. The gaps we found ourselves are already closed (see "Version 2" in `CRISIS-DESK.md`). What changed because of a review is listed below.
+The brief asks for version 1, the reactions of two people and version 2. Version 1 is frozen in `v1/`. The gaps we found ourselves are already closed (see "Version 2" in `CRISIS-DESK.md`). What changed because of a review is listed below. Version 3 came later, from our own stock check, and neither reviewer has seen it.
 
 ## How we planned a review (10 minutes)
 
