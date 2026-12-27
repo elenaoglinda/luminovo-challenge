@@ -1,0 +1,425 @@
+{
+ "collected_at": "2026-12-27T12:06:49+00:00",
+ "sources": [
+  {
+   "source": "fedreg",
+   "fetched": 20,
+   "old": 18,
+   "seen": 2,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 0,
+   "new": 0,
+   "seconds": 0.5,
+   "error": null
+  },
+  {
+   "source": "electronicsweekly",
+   "fetched": 10,
+   "old": 0,
+   "seen": 10,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 0,
+   "new": 0,
+   "seconds": 0.3,
+   "error": null
+  },
+  {
+   "source": "eetimes",
+   "fetched": 10,
+   "old": 0,
+   "seen": 10,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 0,
+   "new": 0,
+   "seconds": 0.3,
+   "error": null
+  },
+  {
+   "source": "supplychaindive",
+   "fetched": 10,
+   "old": 0,
+   "seen": 10,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 0,
+   "new": 0,
+   "seconds": 0.2,
+   "error": null
+  },
+  {
+   "source": "digitimes",
+   "fetched": 35,
+   "old": 0,
+   "seen": 27,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 0,
+   "new": 8,
+   "seconds": 1.7,
+   "error": null
+  },
+  {
+   "source": "gnews-eol",
+   "fetched": 10,
+   "old": 0,
+   "seen": 9,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 0,
+   "new": 1,
+   "seconds": 0.4,
+   "error": null
+  },
+  {
+   "source": "gnews-shortage",
+   "fetched": 70,
+   "old": 0,
+   "seen": 29,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 26,
+   "new": 15,
+   "seconds": 0.6,
+   "error": null
+  },
+  {
+   "source": "gnews-ems",
+   "fetched": 14,
+   "old": 0,
+   "seen": 10,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 0,
+   "new": 4,
+   "seconds": 0.4,
+   "error": null
+  },
+  {
+   "source": "gnews-compliance",
+   "fetched": 9,
+   "old": 0,
+   "seen": 9,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 0,
+   "new": 0,
+   "seconds": 0.4,
+   "error": null
+  },
+  {
+   "source": "calcuquote-news",
+   "fetched": 4,
+   "old": 2,
+   "seen": 2,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 0,
+   "new": 0,
+   "seconds": 0.4,
+   "error": null
+  },
+  {
+   "source": "calcuquote-blog",
+   "fetched": 152,
+   "old": 0,
+   "seen": 152,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 0,
+   "new": 0,
+   "seconds": 1.8,
+   "error": null
+  },
+  {
+   "source": "z2data-news",
+   "fetched": 100,
+   "old": 90,
+   "seen": 9,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 0,
+   "new": 1,
+   "seconds": 0.5,
+   "error": null
+  },
+  {
+   "source": "z2data-insights",
+   "fetched": 13,
+   "old": 0,
+   "seen": 13,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 0,
+   "new": 0,
+   "seconds": 0.6,
+   "error": null
+  }
+ ],
+ "items": [
+  {
+   "id": "33a3e51811",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "2026 review: Jensen Huang's crisis exposes AI industry's single-point-of-failure risk heading into 2027",
+   "url": "https://www.digitimes.com/news/a20261209VL235/jensen-huang-nvidia-2026-2027-governance.html",
+   "date": "2026-12-27",
+   "summary": "Jensen Huang's 11-day exit from and return to Nvidia's top job in November was one of 2026's defining events for the AI industry. It turned the governance and export compliance of the company, seen as \"the central bank of AI\", into a matter for Congress, and showed how much of the industry's chip supply and financing rests on a single executive with no named successor."
+  },
+  {
+   "id": "0f6d1cc52c",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Samsung reportedly cuts OLED orders from China's TCL CSOT",
+   "url": "https://www.digitimes.com/news/a20261224VL228/samsung-csot-tcl-galaxy-2027.html",
+   "date": "2026-12-27",
+   "summary": "Samsung Electronics has sharply reduced orders for smartphone organic light-emitting diode (OLED) panels from China's TCL CSOT, a move that could leave Samsung Display accounting for up to 90% of Galaxy A5 series panel supplies in 2027, South Korean media outlet The Elec reported, citing industry sources."
+  },
+  {
+   "id": "cc9121e6a1",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Analysis: Musk can't quit Nvidia yet, but that cuts both ways",
+   "url": "https://www.digitimes.com/news/a20261224VL208/nvidia-industrial-alliance-commercial-spacex.html",
+   "date": "2026-12-27",
+   "summary": "Rapid advancements in artificial intelligence (AI) have catalyzed technological growth across industries while giving rise to a complex network of industrial alliances. Yet the competing ambitions for technological autonomy among their participants have introduced increasingly contradictory interdependencies across the world's most critical semiconductor supply chains."
+  },
+  {
+   "id": "af7e54eb55",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Singapore to charge Megaspeed over alleged criminal proceeds transfers",
+   "url": "https://www.digitimes.com/news/a20261224PD229/investigation-2026.html?chid=10",
+   "date": "2026-12-27",
+   "summary": "Singapore will formally charge Megaspeed on December 28 in a new investigation into the alleged conversion, transfer, or removal of criminal proceeds from the country. The case involves two offenses under the Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act, according to court documents cited by CNA."
+  },
+  {
+   "id": "b40c91e29d",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Tesla renames FSD as TAD in Taiwan, road tests to begin December 28",
+   "url": "https://www.digitimes.com/news/a20261224PD230/tesla-taiwan-2026-testing-europe.html",
+   "date": "2026-12-27",
+   "summary": "Tesla Taiwan announced on December 24, 2026, that it will officially use \"Tesla Intelligent Assisted Driving\" as the system's name in Taiwan, following its renaming in Europe as Tesla Assisted Driving (TAD). The Ministry of Transportation and Communications approved TAD's testing plan the same day, with road tests set to begin on December 28 and expected to conclude in the first quarter of 2027 be"
+  },
+  {
+   "id": "5bd4186078",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Interview: After ROV loss, legal battle, NIAR president Hung-Yin Tsai outlines Taiwan's marine tech, sovereign AI, robotics ambitions",
+   "url": "https://www.digitimes.com/news/a20261224PD220/taiwan-2017-legal-development.html",
+   "date": "2026-12-27",
+   "summary": "On the night of November 7, 2017, Air Force pilot Tzu-yu Ho went missing after his single-seat Mirage 2000-5 fighter jet crashed into the sea 90 nautical miles northeast of Keelung. A deep-sea remotely operated vehicle (ROV) deployed by Taiwan's National Institutes of Applied Research (NIAR) eventually located the flight recorder, landing gear, rear section of the engine, and other wreckage, provi"
+  },
+  {
+   "id": "d840a2bc2d",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "PQC becomes standard for Western chipmakers as Taiwan races to capture new revenue opportunities",
+   "url": "https://www.digitimes.com/news/a20261224PD209/adoption-chipmakers-revenue-security-2027.html",
+   "date": "2026-12-27",
+   "summary": "The adoption of post-quantum cryptography (PQC) is accelerating, particularly in the European and US markets."
+  },
+  {
+   "id": "51d3158825",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Interview: Foxconn gel-state batteries prepare for mass production with safety, performance goals",
+   "url": "https://www.digitimes.com/news/a20261221PD233/foxconn-production-performance-manufacturing-demand.html",
+   "date": "2026-12-26",
+   "summary": "As electric vehicles mature and AI computing drives a sharp rise in energy demand, companies entering the battery industry must balance energy density, service life, cost, and safety within existing constraints."
+  },
+  {
+   "id": "c6768d2dea",
+   "source": "gnews-eol",
+   "topic": "end of life",
+   "title": "AI Data Centers Could Drive a Silver Demand Surge and Precious Metals Shortages - Medium",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcWlESUUxQVljOVBlMFpsRHlDRjNLVWdlaFdlTTR0UVh0R1hMbWtFUThUY0Fhd24zVHVGM1ZzVGRDVHVpUGFTeUllVFY3el90akRuek03RzFVRmwyQnFXNm1wQVpsaEM0WDJaY1FlMWJrWmFHZVZfQWZtNWtsdEJhV1hacGVLZ2lsbm1hSzFZeWQxV19UOXlvYnlqd2NmQk5OaUxpWTVRLV9FT25UUmNxUXQwUk82NEQ5bS1JVm5IZUw4OGtHdElzSDU2SQ?oc=5",
+   "date": "2026-12-26",
+   "summary": "AI Data Centers Could Drive a Silver Demand Surge and Precious Metals Shortages Medium"
+  },
+  {
+   "id": "0dcfc73d23",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "PS5 live stock updates: Bad news for gamers as both PlayStation consoles sell out across the UK - Radio Times",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95a2w1Zkx0U0FuQU1rWl9oZWpwRkhJMXN2dUJ2d1lUaS1qM09oVTJjajMyQ1luWWJXd0h1ajlXeWd0cm1weDlXaGxZZ0R6RVNxSF9fd2ZCWFZFQ1BybmdHcXQydld3ZHdLa1dYSlpTNmN3TEpKY3c?oc=5",
+   "date": "2026-12-27",
+   "summary": "PS5 live stock updates: Bad news for gamers as both PlayStation consoles sell out across the UK Radio Times"
+  },
+  {
+   "id": "932c4c44bd",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "Up for lower electricity bills? Know these about solar-powered homes - Cebu Daily News",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQS3pNV1Z2SUdPSWlYQXRCTk1hTEozaGV6ZGRLY21zYkZsOThmZ3hmanpFZ2x1R19EeHZTVGRickVfaXZrYl9FWTg0UGMyaHZWZ0xicWNNNk1PZUdNSlgyVVlwYnNXRi1aYjN4ampaT2ktS2oyb2xFbnJuWFczQ3kyUDBCTndGTm0xc1pFaXJLT2o4SXZyTzJWX0ZMMU5Ja3F6aGFzcGdVU21tYk9fNTVmQVMwTjZGWk9pMnZNSlBn0gHDAUFVX3lxTE5CTXVoRE1pXzk5cUhoSXlmUTZIR2dUbmptVlo4Z29EWnRMSmlrd2ZFaGlCNnVLdU5OUWRvcmVkd3lRbGh5cVdlVDhmb3QwVXZlaDRzQ1hzNlo0ZnF4MXRQbWNOekxJTUdEN25BOEdlQmZuTHI5VDUwRzJKZm9icm9pdVdpSFQ5ZUR4a0g4R1VDcnBfTEVQSnBza0daekpNLWZLR2FSMXdETkUwNFRfR1RZWjRzMU5HZUktY3VuRWtzRFdFYw?oc=5",
+   "date": "2026-12-27",
+   "summary": "Up for lower electricity bills? Know these about solar-powered homes Cebu Daily News"
+  },
+  {
+   "id": "4fbf4b1957",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "Guantánamo Town Endures 110 Days in Darkness as Officials Cite Shortage of Transformers and Dielectric Oil - CubaHeadlines",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBReGVWYTl2Nmpuc3R6UThlc2lvWjZ5SU1tZnMyZTBocUs3NGFPYkJUSGdLcmxyQTJWS3BMaFRvZGttVE5rQWFtY0pNRFBHSDQwTy1ZSHVvV0k?oc=5",
+   "date": "2026-12-27",
+   "summary": "Guantánamo Town Endures 110 Days in Darkness as Officials Cite Shortage of Transformers and Dielectric Oil CubaHeadlines"
+  },
+  {
+   "id": "3059474568",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "Ukraine's F-16 Jets Await Engines, Belgian Repair Chief Says - JournalArta",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONjNnZnBtV2VCYnB1U2UyUXNIcnVpOE9jcVpvblZBLWpjQ3F0RHlvLXhXZDFqbUxnNUdYd054bUhJbm9CNnB0MFhZUjRqYjF2M0pKX2VlSW53VlhYMDE1aG5WRDgzUTV5ZHZhU1B6dTFxWnpyS2RTRzBYQnA0c3JKajk2dkRFOXZkMW1BbUs2Y09xQQ?oc=5",
+   "date": "2026-12-27",
+   "summary": "Ukraine's F-16 Jets Await Engines, Belgian Repair Chief Says JournalArta"
+  },
+  {
+   "id": "1bb55f2fda",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "10 Facts Behind the Cheapest New-Car Inventory Shortage - NewsBreak: Local News & Alerts",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYzBRdGVwZHpYYXQtOTlfUjE4emZFeDN1SGg4YmlvdnJWd0R2N3BEVWNCeGFpNjd1aks1OEZ0SWlJTWJCM1ZNSF9pVGI1OHd2OHlraHpDUGVJQVFDZzE5a2t1U19DOXJSbFJMRndOSWRUOWZGdi10S212cklsY3MyZHU2YlZIUDhrd2kxcVZ5Y3N6NUJaQjJyOXo1Q3JNQ1p6TlJ1YlkydlN4anY2bURYNEtJaXItQQ?oc=5",
+   "date": "2026-12-26",
+   "summary": "10 Facts Behind the Cheapest New-Car Inventory Shortage NewsBreak: Local News & Alerts"
+  },
+  {
+   "id": "929bfe0d12",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "Woman Goes To Valvoline For Oil Change. Then The Tech Says It’ll Be $140—Or $30 If She Comes Prepared - Motor1.com",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8tZ2x3SmpwSnUwMW1NdVhlQXFrSjlpelJaaF9raXdXOE81N0Q5SzR6cVlmT1QyRldiWGhxVDNZaGhJOEM3cU9MX2wtNGIwWXhGQ2djcW5aRzVKTVRpckhmNWY5RW5XOHNlM0E?oc=5",
+   "date": "2026-12-26",
+   "summary": "Woman Goes To Valvoline For Oil Change. Then The Tech Says It’ll Be $140—Or $30 If She Comes Prepared Motor1.com"
+  },
+  {
+   "id": "bfd739420b",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "Auto Parts: Why Are They So Hard to Get Now? - Motor1.com",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9pV3BsTnJMN25zUmdISERsVlBBb1dHRDNIWFpjS0tsSng4MEZxMnhWOVlkZ3VOcGMwbXMyc1JBSkZhWE9fdW83SEFSOU1VZGFnb1h3UVBHclJDSnZoMmNiOGRkdjlaajBOa1BPOVQta3JXQQ?oc=5",
+   "date": "2026-12-26",
+   "summary": "Auto Parts: Why Are They So Hard to Get Now? Motor1.com"
+  },
+  {
+   "id": "fac6e3a0c3",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "GameStop worker tells shopper to skip the $1,400 PS5 Pro, citing GTA 6 at 30fps - Arageek",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNb1NUMlNTRVdnemFnUUVMUTdkTWFEc2lOZzZCWnBZejBuS0UtRXFnVjdnaTQ4c01uZkZSSWdOcTlHS3RTNklFWHN6RDYtM2FxMVdIdVkwQ2RheXdsblVTcXBiVTJ3NzBmdkFwa0p6WFpPVFE4Y2oyVmlucjhaNTNmVnBSdFAxNDZaWGtyMjE2aklWOEJIREpQTHZyYUZhd2hEMnUxeVJn?oc=5",
+   "date": "2026-12-26",
+   "summary": "GameStop worker tells shopper to skip the $1,400 PS5 Pro, citing GTA 6 at 30fps Arageek"
+  },
+  {
+   "id": "9f3e642745",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "Power Conditioning Modules Market Demand Rises Toward 2035 as Data Centers and Battery Storage Expand - IndexBox",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNeHJEWmgzd24zTTlpNGtPUjZkSi03Y3hhQUowNVlMcDlYQ2dTUHpFeFZzeTlhYU56MUptOFJRQ29yU2hZNjVfcUNaY2RVSGdjTkthV2VwNEVPbHAxUFRlRVZ1M2pyck1CeXdOOXZ3SGRvMlU4YWNGOE5tMFBzN1YwUnFHV0Q5aU1iQVg4OU1jSXJqZ3U4UC1ETU9zY0FWaXpPb0g2RVlaMEtEZGJuSExxOGIzZGFGLVh5Vlh5SDE0R2JSM1RfaVRQMGo2dw?oc=5",
+   "date": "2026-12-26",
+   "summary": "Power Conditioning Modules Market Demand Rises Toward 2035 as Data Centers and Battery Storage Expand IndexBox"
+  },
+  {
+   "id": "e75fb56d53",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "Automated Ultraviolet-Visible Spectrophotometers Market Forecast Points Higher Toward 2035 on Pharmaceutical Automation - News and Statistics - IndexBox",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPc2ZxeGhTSWVaZnJFd1FLczJTT0pRcG01OTl6RldjN1JlTFlPcTlpQXlKNWVTd1hVSUhTTkdoMURJN3o1N0pMYVdHemt0Mlhtb1dGZ1NIT2g0U3ZtQTQweGZvMnZPd0pUOEVZOUNqVWFrMktaRW1HRU1HX2ZFMjYyZDVxZzdKdWV6emFzYXVWV0k2UWZYc2txdDV3MGFJRTBvUV84S2lnaDNudjlldHlUT2hCaFNWN01PZDRtbEg0TDFVMktqamdsZkpzMXllZEpXRVNTYjJKbEJpNEgw?oc=5",
+   "date": "2026-12-26",
+   "summary": "Automated Ultraviolet-Visible Spectrophotometers Market Forecast Points Higher Toward 2035 on Pharmaceutical Automation - News and Statistics IndexBox"
+  },
+  {
+   "id": "7327e548f7",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "Diode-Pumped Solid-State Lasers Market Demand Expands Toward 2035 as Industrial Automation Deepens - IndexBox",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMVZvWDFjTnVVWWhUdFpsYXhONFQwSW1GYTVvT1ZzcU02RkFPaWJvV21XMWFEd3pJclduVVk0cVdtOUV4LV8ySzVObnZnVDRxckFrbDVyRzRUdk8zdlF6RUNicFFLZWtuOU93M0FLSllhV2RzTDd1UVRxekRBSlhpbTh6RHZqYlNBRkdWQWFmQ09tNXZ2N3FSb0drNTdIRjhsTldqd0hQaUdqYmNaTVhGYlBidDJVTWtydnYwTXl5NmQ1T1poSzJz?oc=5",
+   "date": "2026-12-26",
+   "summary": "Diode-Pumped Solid-State Lasers Market Demand Expands Toward 2035 as Industrial Automation Deepens IndexBox"
+  },
+  {
+   "id": "8f3e19b612",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "Titanium Alloy Bolts and Screws Market Forecast Points Higher Toward 2035 on Aerospace and Medical Demand - News and Statistics - IndexBox",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORndxRjkyakZoZVdlOXRIMVZwQndxZlk4WG03YUtJNVU4aWJTYWNTcXNrbHRpWTlhUDJzUTlGdjUtTDFTWWFsYjV3THYxRUF4M1Nya1phWHNuRXpkNFRpSTRFVVk2U3VENGZHeV8xTmVDZjRGbTNDQ1NKSG5namhCbkxrTVlzMVJNNkdNOXRadFZoSkswZUlzVmg1MHBEV3dTREZLV2tlb2oyN2txNzRkNjBrWV85X25RVVdGUGxsNWx1YnFORzBXVE9yU0NjckRMbXd6UEtKclBnei1Tc2M0?oc=5",
+   "date": "2026-12-26",
+   "summary": "Titanium Alloy Bolts and Screws Market Forecast Points Higher Toward 2035 on Aerospace and Medical Demand - News and Statistics IndexBox"
+  },
+  {
+   "id": "381b223cbb",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "Guanidine Rubber Accelerators Market in Europe: Size, Trends and Forecast to 2035 - IndexBox",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaVV2bXNodXdkeUJmWmg3RDl3VVJGV1pQVFVnWDlaNGQ0MzhkQXBEY2FpRmJGeWJ5S2tvNDI4ajdKRU1UaUI4N3hLZmVFRkJvWHBuTFAzYlJTb25xWlk4d2k1SUR3dEhia3U3a3VsdVowT3MtOVdRTVJGbFFDVlNXS3dWOTh0N2haMFpJZ29TbWZPTGllREZDc0dIY2gxMlprNEZhSDluYzNOa2xTYVpOTjh4WkI2czdO?oc=5",
+   "date": "2026-12-26",
+   "summary": "Guanidine Rubber Accelerators Market in Europe: Size, Trends and Forecast to 2035 IndexBox"
+  },
+  {
+   "id": "25fa2df698",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "Oil in Water Analyzers Market Demand Advances as Industrial Discharge Rules Tighten by 2035 - News and Statistics - IndexBox",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTEpIcVJYeUI1VkxFZm40Y1N1bTY0dVJaUXhLTEVoMDFkazllSXhudm9RZGpzRkRMbGtZdm1SSVdqYzlsRDVremoxMFdUSjFjSm9KaFN0eEZXd0VhaHE5cThLcks5U3ZMbVJqWmNLTjJaa0FrNDVNV1NUMjBWS2YzY0VFblFvRFpuTTNvN2RPdWhtNzNOQmUtWF9MMlcyWXYyRk5ZY29FMmZ4Y1BwX2tpMjJaNzhCUQ?oc=5",
+   "date": "2026-12-26",
+   "summary": "Oil in Water Analyzers Market Demand Advances as Industrial Discharge Rules Tighten by 2035 - News and Statistics IndexBox"
+  },
+  {
+   "id": "cbdfcb767a",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "Raman Amplifiers Market Grows as Submarine Cable Deployments Drive Demand Through 2035 - IndexBox",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQklkMzNCdFBjUmVMTXJVbFI1WkkxLVpXNS1fc1lNRFBDSGdpalVYaThEcXhZeFVEWDFvdjhndGdBX0Jvbmp3YUpzNVo2Z0EwT0lMeEttVFhzQ1llVTQ3SjRjMW91T2pMOTd1UUd0NG9TeVgzMEtVODlmcjdQVGN5TDFlS2l2Y2xtZGtFdUFJT0R6SGJmM0Q5d3FSemlQbHRRSjRESHQxNWZYQzRFZzJJUENySDI1aEE?oc=5",
+   "date": "2026-12-26",
+   "summary": "Raman Amplifiers Market Grows as Submarine Cable Deployments Drive Demand Through 2035 IndexBox"
+  },
+  {
+   "id": "0d31e65376",
+   "source": "gnews-ems",
+   "topic": "EMS market",
+   "title": "News by CNBC TV18 on TradingView, 2026-12-26 — cnbctv:944ad6cf2094b:0 - TradingView",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByc3pVZnVFTUsycGhTdFdDOG1HSFNVY2VaODhnVWFyWDY2THBVUDdRXzNzbmkyRGtYZ2FhY3JJbllXTnpqN1I0U3VfU1JtZkdTM2tkcEdxeWxxbF82aUVVZGx3YlBLa1U?oc=5",
+   "date": "2026-12-26",
+   "summary": "News by CNBC TV18 on TradingView, 2026-12-26 — cnbctv:944ad6cf2094b:0 TradingView"
+  },
+  {
+   "id": "34009d2ef4",
+   "source": "gnews-ems",
+   "topic": "EMS market",
+   "title": "Best Tech and AI Stocks to Buy in 2027: JBL for Value and AI Growth - Nasdaq",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYURNZGN5dThTcGpxRlVLZVpIQzFlYWljXzdBNUhIaFBhR042NkNibjhLM1ZpallWckJDWklmeXU5c1BhRlYwSXZTcnVFMVpBRVVxWjhlVTJESXhtaTI0OVVTaFZVU1IxRmNQcG1BRklDME9ad2NHLV8tbFRNRVJvb21jRVNELTJxSUY1M3RxMlprUQ?oc=5",
+   "date": "2026-12-23",
+   "summary": "Best Tech and AI Stocks to Buy in 2027: JBL for Value and AI Growth Nasdaq"
+  },
+  {
+   "id": "6d78a1d07c",
+   "source": "gnews-ems",
+   "topic": "EMS market",
+   "title": "Key Tronic: 3 Key Takeaways for Long-Term Investors - The Globe and Mail",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaUZ1WGMxcDA3RFZGdF9YME1aM3Y2dENiVXZtS1VtNlZBSnk4TXJ3RDRVaFVnVFBZZzlkbFJIY09PekNTN0N2OXFKZVJiTkpBZGZ4VHBYVTRhUTdwV242dXVhWDYwb3hCdzUwMzNfR1hRdTNOTDhvQWFqYlhhbkFwLXJQX0VXTWY0NWdaQUtILTlpZ0lrOUIwTGoxNFlvTVptaFdacTh0b2EyUWx5OHRybTVTRmplYTAzSExUdEVCM2VqdU1wNmMxQw?oc=5",
+   "date": "2026-12-22",
+   "summary": "Key Tronic: 3 Key Takeaways for Long-Term Investors The Globe and Mail"
+  },
+  {
+   "id": "93240b6c67",
+   "source": "gnews-ems",
+   "topic": "EMS market",
+   "title": "Samvardhana Motherson’s twin buys could power growth beyond auto components - Livemint",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUURSamRRN2kxS2VWcE1IRGpCQjVQLV9fNVdtSUY1eHU4ZHgxYTlzLXF0Y0QtOHFCOUV0Y1d6RnFWR3dXbG5nUjVfdTNoVmJhdlVHZXVCc1VQTVdsT2VWUTlRcEhrUWNEdWJQUV9vTXpGYUFGSlBWSEFVanpRa21hb05XOEZYXzdxQl9JR1ZYWkJlSU9VbjFVRFZEZm50RmFsMHlGeWN0ZDM5Qjh3dEgtY2hxVdIBuAFBVV95cUxQRTlIQzREc1ptTloxdDBzOGR5YVh5WklVaW0zeWtWbXRlWUk2MFJnR1p6b1FwYkNKWWNuUFBVM0tOSzA1cno3Mm4zdm10UVRZd1R5SklOSU1XanBLSWpfUW42NkdBendYaW90cjRRYW9xbGhNX3M1cGRtSEJPeVRKUHNOS25Rbm51TXlxZENYUHRZVzhHMHFneDNBTjkycDdUc05NQ0F6UkhqV2dYN19YVTVwWGhVa1Fu?oc=5",
+   "date": "2026-12-21",
+   "summary": "Samvardhana Motherson’s twin buys could power growth beyond auto components Livemint"
+  },
+  {
+   "id": "a627c26dad",
+   "source": "z2data-news",
+   "topic": "competitor: Z2Data",
+   "title": "The 7 Most Effective Supplier Evaluation Software Tools - Z2Data",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdUFPYWRDcHRpcUxObDgzejU4NHRxaWY4SFpRT19vT2pqbmRmOWpEMTVRTk9mem9VeE12amNCMktSYmdSdkZVT2tTUVk3b3NWQ2drLURWTFA4TFdIcTJYU3dBQmhjRlNGUzJhZHpoenJaSFVZRmJwWEZSejNQXzVPamVxV3dfRFM4eU1IZ3gxRHJWUQ?oc=5",
+   "date": "2026-12-10",
+   "summary": "The 7 Most Effective Supplier Evaluation Software Tools Z2Data"
+  }
+ ],
+ "baseline": []
+}

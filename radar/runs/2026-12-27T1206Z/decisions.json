@@ -1,0 +1,150 @@
+{
+ "judge": "Claude Opus 5.6 in Claude Code",
+ "decisions": [
+  {
+   "id": "93240b6c67",
+   "verdict": "watch",
+   "why": "Same event as the Motherson and IMI items on watch since 24 December, not a new one. The deal was announced on 16 December 2026: Motherson agreed to buy a majority of the EMS provider IMI, and approvals are still open. The Livemint article itself was not opened. Bulgarian newspaper Capital reports that IMI's plant in Botevgrad is part of the sale, so there is a European site to follow. Act when the deal closes, or when IMI announces new management or a system review."
+  },
+  {
+   "id": "33a3e51811",
+   "verdict": "ignore",
+   "why": "Year in review on Nvidia's leadership. No effect on quoting or purchasing."
+  },
+  {
+   "id": "0f6d1cc52c",
+   "verdict": "ignore",
+   "why": "Phone display orders between Samsung and TCL. Not a part on our buyers' BOMs."
+  },
+  {
+   "id": "cc9121e6a1",
+   "verdict": "ignore",
+   "why": "Analysis of Musk's companies and Nvidia."
+  },
+  {
+   "id": "af7e54eb55",
+   "verdict": "ignore",
+   "why": "Criminal case in Singapore about moving money. No part or supplier our buyers use."
+  },
+  {
+   "id": "b40c91e29d",
+   "verdict": "ignore",
+   "why": "Tesla driver assistance name and road tests in Taiwan."
+  },
+  {
+   "id": "5bd4186078",
+   "verdict": "ignore",
+   "why": "Interview on Taiwan's marine research and robotics."
+  },
+  {
+   "id": "d840a2bc2d",
+   "verdict": "ignore",
+   "why": "New encryption standard in chips. Paywalled after one sentence, and nothing in it names a part, date or rule for buyers."
+  },
+  {
+   "id": "51d3158825",
+   "verdict": "ignore",
+   "why": "Battery development interview. No effect on quoting or purchasing."
+  },
+  {
+   "id": "c6768d2dea",
+   "verdict": "ignore",
+   "why": "Medium post that speculates about silver demand. Judged from the headline, no price or part to use."
+  },
+  {
+   "id": "0dcfc73d23",
+   "verdict": "ignore",
+   "why": "Game console stock."
+  },
+  {
+   "id": "932c4c44bd",
+   "verdict": "ignore",
+   "why": "Home solar advice. Search noise."
+  },
+  {
+   "id": "4fbf4b1957",
+   "verdict": "ignore",
+   "why": "Power cut in Cuba. Grid transformers, not electronic components."
+  },
+  {
+   "id": "3059474568",
+   "verdict": "ignore",
+   "why": "Fighter jet engine repairs. Search noise."
+  },
+  {
+   "id": "1bb55f2fda",
+   "verdict": "ignore",
+   "why": "New car stock. Search noise."
+  },
+  {
+   "id": "929bfe0d12",
+   "verdict": "ignore",
+   "why": "Oil change prices. Search noise."
+  },
+  {
+   "id": "bfd739420b",
+   "verdict": "ignore",
+   "why": "Car repair parts for drivers. From the headline, no link to electronic components."
+  },
+  {
+   "id": "fac6e3a0c3",
+   "verdict": "ignore",
+   "why": "Game console prices."
+  },
+  {
+   "id": "9f3e642745",
+   "verdict": "ignore",
+   "why": "Generated market report. No price or lead time to use."
+  },
+  {
+   "id": "e75fb56d53",
+   "verdict": "ignore",
+   "why": "Generated market report, off topic."
+  },
+  {
+   "id": "7327e548f7",
+   "verdict": "ignore",
+   "why": "Generated market report, off topic."
+  },
+  {
+   "id": "8f3e19b612",
+   "verdict": "ignore",
+   "why": "Generated market report, off topic."
+  },
+  {
+   "id": "381b223cbb",
+   "verdict": "ignore",
+   "why": "Generated market report, off topic."
+  },
+  {
+   "id": "25fa2df698",
+   "verdict": "ignore",
+   "why": "Generated market report, off topic."
+  },
+  {
+   "id": "cbdfcb767a",
+   "verdict": "ignore",
+   "why": "Generated market report, off topic."
+  },
+  {
+   "id": "0d31e65376",
+   "verdict": "ignore",
+   "why": "The headline names no company or event, and a search did not find the story. Nothing to judge."
+  },
+  {
+   "id": "34009d2ef4",
+   "verdict": "ignore",
+   "why": "Stock tip on Jabil."
+  },
+  {
+   "id": "6d78a1d07c",
+   "verdict": "ignore",
+   "why": "Investor article on the EMS provider Key Tronic. The article was not opened, and a search found only its earlier results, no new event."
+  },
+  {
+   "id": "a627c26dad",
+   "verdict": "ignore",
+   "why": "Published 10 December, and already in the radar's first run through Z2Data's own site. Z2Data ranks itself first in a list of supplier evaluation tools. It shows no product change, and neither Luminovo nor CalcuQuote is on the list."
+  }
+ ]
+}
