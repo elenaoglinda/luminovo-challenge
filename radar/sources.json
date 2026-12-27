@@ -8,7 +8,7 @@
     {"id": "supplychaindive", "kind": "rss", "topic": "supply chain", "url": "https://www.supplychaindive.com/feeds/news/"},
     {"id": "digitimes", "kind": "rss", "max_items": 30, "topic": "components", "url": "https://www.digitimes.com/rss/daily.xml"},
     {"id": "gnews-eol", "kind": "rss", "topic": "end of life", "url": "https://news.google.com/rss/search?q=%22end+of+life%22+semiconductor+component+when:14d&hl=en-US&gl=US&ceid=US:en"},
-    {"id": "gnews-shortage", "kind": "rss", "topic": "shortage and price", "url": "https://news.google.com/rss/search?q=electronic+components+(shortage+OR+%22lead+times%22+OR+%22price+increase%22)+when:7d&hl=en-US&gl=US&ceid=US:en"},
+    {"id": "gnews-shortage", "max_items": 50, "kind": "rss", "topic": "shortage and price", "url": "https://news.google.com/rss/search?q=electronic+components+(shortage+OR+%22lead+times%22+OR+%22price+increase%22)+when:7d&hl=en-US&gl=US&ceid=US:en"},
     {"id": "gnews-ems", "kind": "rss", "topic": "EMS market", "url": "https://news.google.com/rss/search?q=%22electronics+manufacturing+services%22+OR+%22EMS+provider%22+when:7d&hl=en-US&gl=US&ceid=US:en"},
     {"id": "gnews-compliance", "kind": "rss", "topic": "compliance", "url": "https://news.google.com/rss/search?q=%28%22RoHS%22+OR+%22REACH+regulation%22+OR+SVHC+OR+%22PFAS+restriction%22%29+%28electronics+OR+components+OR+ECHA%29+when%3A14d&hl=en-US&gl=US&ceid=US:en"},
     {"id": "calcuquote-news", "kind": "rss", "topic": "competitor: CalcuQuote", "max_age_days": 90, "url": "https://news.google.com/rss/search?q=CalcuQuote&hl=en-US&gl=US&ceid=US:en"},
