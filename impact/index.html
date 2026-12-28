@@ -80,8 +80,8 @@ b.src{border-bottom:2px solid var(--ink)}
 .band{position:absolute;top:17px;height:8px;border-radius:4px;background:var(--violet);min-width:8px}
 .dot{position:absolute;top:14px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--ink);border:2px solid var(--bg)}
 .ticks{height:22px;font-size:13px;color:var(--muted)}
-.ticks .track span{position:absolute;transform:translateX(-50%);white-space:nowrap}
-.ticks i{font-style:normal}
+.ticks .track span{position:absolute;transform:translateX(-50%);white-space:nowrap;text-align:center}
+.ticks .track span i{position:static;display:block;width:auto;background:none;font-style:normal;text-align:center}
 .tip{position:absolute;z-index:3;pointer-events:none;background:var(--ink);color:var(--paper);border-radius:6px;padding:8px 11px;font-size:14px;line-height:1.4;max-width:260px}
 .tip b{font-weight:500}
 
@@ -96,7 +96,7 @@ table.t{border-collapse:collapse;width:100%;font-size:15px;min-width:760px}
 footer{padding:44px 0 56px;font-size:14px;color:var(--muted)}
 
 @media(max-width:1080px){.part{grid-template-columns:minmax(0,1fr)}.go{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:620px){.ticks i{display:none}.w{padding:0 16px}.top{padding:32px 0 28px;border-bottom-right-radius:44px}.sum{grid-template-columns:auto auto;gap:16px 28px}.sum dd{font-size:20px}.say,.num{font-size:17px}.path{font-size:14px}.path th{font-size:12px;padding-left:6px}.path td{padding-left:4px}.path thead th:first-child{width:64px}.path thead th:last-child{width:50px}.crow{grid-template-columns:112px minmax(0,1fr);font-size:14px}.bar{position:static}.part.shared{padding:16px}.grow{display:none}}
+@media(max-width:620px){.ticks .track span i{display:none}.w{padding:0 16px}.top{padding:32px 0 28px;border-bottom-right-radius:44px}.sum{grid-template-columns:auto auto;gap:16px 28px}.sum dd{font-size:20px}.say,.num{font-size:17px}.path{font-size:14px}.path th{font-size:12px;padding-left:6px}.path td{padding-left:4px}.path thead th:first-child{width:64px}.path thead th:last-child{width:50px}.crow{grid-template-columns:112px minmax(0,1fr);font-size:14px}.bar{position:static}.part.shared{padding:16px}.grow{display:none}}
 @media(prefers-reduced-motion:reduce){.sw::after{transition:none}}
 </style>
 </head>
@@ -259,7 +259,7 @@ function decision(all) {
     const show = () => { hide(); const t = el("div", "tip"); t.id = "tip"; t.append(el("b", "", x(d.back[k]) + " halfway"), el("br"), x(low[k]) + " careful, " + x(high[k]) + " ambitious", ...(OPTION[k].free ? [el("br"), "Costs hours. It can’t use another €5,000."] : [])); c.append(t); t.style.top = r.offsetTop + 40 + "px"; t.style.left = Math.min(c.clientWidth - t.offsetWidth, tr.offsetLeft + tr.clientWidth * at(d.back[k]) / 100 - 20) + "px"; };
     r.onpointerenter = r.onfocus = show; r.onpointerleave = r.onblur = hide; c.append(r);
   });
-  const ax = el("div", "crow ticks"), tt = el("div", "track"); ax.style.height = "22px"; [[.01, "€0.01"], [.1, "€0.10"], [1, "€1"], [10, "€10"], [100, "€100"]].forEach(([v, n]) => { const q = el("span", "", n); if (v === 1) q.append(el("i", "", ", earned back")); q.style.left = at(v) + "%"; if (v === 100) q.style.transform = "translateX(-100%)"; if (v === .01) q.style.transform = "none"; tt.append(q); }); ax.append(el("span"), tt); c.append(ax);
+  const ax = el("div", "crow ticks"), tt = el("div", "track"); ax.style.height = "40px"; [[.01, "€0.01"], [.1, "€0.10"], [1, "€1"], [10, "€10"], [100, "€100"]].forEach(([v, n]) => { const q = el("span", "", n); if (v === 1) q.append(el("i", "", "earned back")); q.style.left = at(v) + "%"; if (v === 100) q.style.transform = "translateX(-100%)"; if (v === .01) q.style.transform = "none"; tt.append(q); }); ax.append(el("span"), tt); c.append(ax);
 }
 const hide = () => { const t = $("tip"); if (t) t.remove(); };
 

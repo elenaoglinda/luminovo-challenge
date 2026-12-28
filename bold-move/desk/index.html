@@ -228,7 +228,7 @@ const EXAMPLE = {
   battery: { en: "battery controller", de: "Batteriesteuerung", file: "battery-controller.csv" },
   solar: { en: "solar charge controller", de: "Solarladeregler", file: "solar-charge-controller.csv" },
 };
-let list = null, stock = {}, options = {}, own = {}, pick = {}, ticked = {}, approved = null, checked = null, fromSave = false, job = 0;
+let list = null, stock = {}, options = {}, car = {}, own = {}, pick = {}, ticked = {}, approved = null, checked = null, fromSave = false, job = 0;
 let note = { say: "", note: "" };
 let order = []; // parts keep their place while someone works on them, so nothing is typed into the wrong one
 let more = {}, typed = {}; // other sellers per part, as a person entered them; and what is still in the form
@@ -254,7 +254,7 @@ async function check() {
   const me = ++job, c = caseNow();
   if (!list) return;
   if (c.crisis.id === "other" && !$("maker").value.trim()) { $("status").textContent = "Type the chip maker first."; $("maker").focus(); return; }
-  stock = {}; options = {}; pick = {}; ticked = {}; order = []; approved = null; checked = null; fromSave = false; extra = null;
+  stock = {}; options = {}; car = {}; pick = {}; ticked = {}; order = []; approved = null; checked = null; fromSave = false; extra = null;
   const parts = toCheck(list.lines, c.crisis);
   $("run").disabled = true;
   $("status").textContent = parts.length ? "Checking " + plural(parts.length, "part", "parts") + "…" : "";
@@ -294,10 +294,10 @@ async function findBackups(me) {
   if (rows.length) $("status").textContent = "Looking for backups…";
   await Promise.all(rows.map(async r => {
     let b;
-    try { if (fromSave) throw 0; b = await ask("api/backups", { about: r.info.about, maker: r.info.maker }); }
+    try { if (fromSave) throw 0; b = await ask("api/backups", { about: r.info.about, maker: r.info.maker, part: r.part, words: [r.about, r.value, r.notes].join(" ").slice(0, 300) }); }
     catch { b = { backups: SAVED.backups[r.id] || [] }; }
     if (me !== job) return;
-    options[r.id] = b.backups;
+    options[r.id] = b.backups; car[r.id] = !!b.car;
     // the best one is suggested; a person still has to tick the part
     if (!(r.id in pick)) pick[r.id] = b.backups.find(x => x.stock >= r.need) || null;
   }));
@@ -368,6 +368,7 @@ function drawParts(c, j) {
       const why = el("p", "", r.why + " "); if (r.info && r.info.url) why.append(link("See the stock page", r.info.url));
       s.append(h, about, why);
       r.notes2.forEach(t => s.append(el("p", "small", t)));
+      if (car[r.id] && r.state !== "covered") s.append(el("p", "small", "This is a car-grade part (AEC-Q200). A backup has to be car grade too." + ((options[r.id] || []).length ? "" : " We found none.")));
       const g = el("div", "grid"), o = el("label", "f", "Your own stock, in pieces"), oi = el("input", "in"); oi.type = "number"; oi.min = 0; oi.id = id + "own"; oi.value = own[r.id] || ""; oi.placeholder = "0";
       oi.onchange = () => { own[r.id] = Math.max(0, Math.floor(+oi.value) || 0); touch(r.id); };
       o.append(oi); g.append(o);

@@ -56,7 +56,7 @@ Open `sales/index.html` in a browser. It works offline and needs no install. Ent
 
 - `sales/data.js` holds every fact and its exact quote. The tool cannot say anything about a customer that is not in this file.
 - `python3 sales/check.py` opens every source page and confirms that the quotes are still there. It also reads all public case studies again and warns if the missing one has appeared.
-- The same command gives the tool 14 objections and checks that it hears the right one. To add one, edit `sales/data.js` and `sales/test.js`.
+- The same command gives the tool 25 objections and checks that it hears the right one. To add one, edit `sales/data.js` and `sales/test.js`.
 - If the tool does not know an objection, it says so. Then type `/deal` in Claude Code with the industry, contact and objection.
 - The three test deals and where a person steps in: `sales/DEALS.md`.
 - The one case study that is missing, why, and how to get it: `sales/MISSING-STORY.md`.

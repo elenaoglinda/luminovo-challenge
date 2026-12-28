@@ -21,6 +21,12 @@ MAX_PARTS, KEEP = 60, 600
 OK_PART = re.compile(r"^[A-Za-z0-9][A-Za-z0-9 ,./()+#_-]{2,48}$")
 # A backup may be better than the original, never worse
 SAME_OR_BETTER = {"X5R": {"X5R", "X7R"}, "X7R": {"X7R"}, "X6S": {"X6S", "X7S", "X7R"}, "X7S": {"X7S", "X7R"}, "C0G": {"C0G"}}
+# Car-grade capacitors (tested to AEC-Q200). The stock pages often don't say it, so the part number has to.
+# Too many hits here is safe: it only means fewer backups.
+CAR = re.compile(r"^(G(C[3DEGJMQ]|G[DM]|RT|XT)[0-9M]|CGA\d[A-Z]\d|AC\d{4}[A-Z]|CL\d\d[A-Z].{6}[A-Z]P|C\d{4}[A-Z].*AUTO|\d{4}.C\d{3}[A-Z]4)", re.I)
+# Only these may be offered for a car-grade part. The maker counts too: HRE also sells parts that start with CGA.
+# Murata's GRT is left out, because Murata itself does not allow it for safety functions.
+CAR_BACKUP = {"murata": r"GC[DEGJM]", "tdk": r"CGA\d", "yageo": r"AC\d{4}"}
 cache = {}
 
 
@@ -84,8 +90,23 @@ def spec(about):
             "size": size[1], "tol": float(tol[1]) if tol else None}
 
 
-def backups(about, maker):
+def car_grade(part, words=""):
+    return bool(CAR.match(part.strip()) or re.search(r"AEC.?Q ?200|automotive|\bKfz\b", words, re.I))
+
+
+def car_backup(x):
+    """Is this live stock page about a part that is known to be car grade?"""
+    known = CAR_BACKUP.get(brand(x["maker"]))
+    return bool(re.search(r"AEC.?Q200", x["about"], re.I) or known and re.match(known, x["part"], re.I))
+
+
+def backups(about, maker, part="", words=""):
     """Capacitors from other makers with the same value and size, and the same or a better rating."""
+    found = search(about, maker, car_grade(part, about + " " + words))
+    return {**found, "car": car_grade(part, about + " " + words)}
+
+
+def search(about, maker, car):
     want = spec(about)
     if not want:
         return {"backups": [], "problem": "The ratings could not be read, so no backup was searched."}
@@ -98,12 +119,12 @@ def backups(about, maker):
             and (r.get("voltage_rating") or 0) >= want["volt"]
             and (r.get("temperature_coefficient") or "").replace("NP0", "C0G") in SAME_OR_BETTER[want["kind"]]
             and (want["tol"] is None or (r.get("tolerance_fraction") or 1) * 100 <= want["tol"] + 1e-6)]
-    good.sort(key=lambda r: -(r["stock"] or 0))
+    good.sort(key=lambda r: (car and not CAR.match(r["mfr"]), -(r["stock"] or 0)))
     out, makers = [], {brand(maker)}
     with concurrent.futures.ThreadPoolExecutor(4) as pool:
-        for x in pool.map(lambda r: quiet(r["lcsc"]), good[:8]):
+        for x in pool.map(lambda r: quiet(r["lcsc"]), good[:16 if car else 8]):
             # one per maker, checked again on the live page
-            if x and brand(x["maker"]) not in makers and x["stock"] > 0:
+            if x and (not car or car_backup(x)) and brand(x["maker"]) not in makers and x["stock"] > 0:
                 makers.add(brand(x["maker"]))
                 out.append(x)
     return {"backups": sorted(out, key=lambda x: -x["stock"])[:3]}
@@ -136,7 +157,7 @@ class Desk(SimpleHTTPRequestHandler):
                     return self.reply(200, {"parts": list(pool.map(
                         lambda p: lookup(p) if OK_PART.match(p) else {"part": p, "problem": "This does not look like a part number."}, parts))})
             if self.path == "/api/backups":
-                return self.reply(200, backups(str(ask["about"])[:200], str(ask["maker"])[:80]))
+                return self.reply(200, backups(str(ask["about"])[:200], str(ask["maker"])[:80], str(ask.get("part", ""))[:60], str(ask.get("words", ""))[:300]))
             return self.reply(404, {"problem": "Unknown request"})
         except (ValueError, KeyError, TypeError):
             return self.reply(400, {"problem": "The request could not be read"})
@@ -172,7 +193,7 @@ def save():
     key = lambda p: re.sub(r"[^A-Z0-9]", "", p.upper())
     with concurrent.futures.ThreadPoolExecutor(6) as pool:
         stock = {key(r["part"]): r for r in pool.map(lookup, parts)}
-    found = {k: backups(r["about"], r["maker"])["backups"] for k, r in stock.items() if "Ceramic Capacitor" in r.get("about", "")}
+    found = {k: backups(r["about"], r["maker"], r["part"])["backups"] for k, r in stock.items() if "Ceramic Capacitor" in r.get("about", "")}
     (HERE / "saved.js").write_text("/* Written by: python3 desk.py save */\nconst SAVED = " + json.dumps({"lists": lists, "stock": stock, "backups": found}, ensure_ascii=False, indent=1) + ";\n")
     print("Saved %d parts, %d not found, backups for %d capacitors" % (len(stock), sum("problem" in r for r in stock.values()), len(found)))
 

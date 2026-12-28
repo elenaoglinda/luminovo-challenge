@@ -19,7 +19,7 @@ const INPUTS = {
   hour: { v: [60, 60], unit: "€", name: "Cost of one working hour", from: ["wage"], why: "An hour in information and communication cost €58.50 in Germany in 2025. We rounded up." },
   fit: { v: [50, 75], unit: "%", name: "Replies from the right person at the right company", from: ["ours"], why: "We pick the companies by hand, so most should fit. Nobody has tested it." },
   // 1 radar
-  acts: { v: [2, 4], unit: "", name: "Radar items a month worth contacting companies about", from: ["ours"], why: "In our first two runs, 2 of the 5 “act” items gave a rep a direct reason to contact named companies. The first run also caught older news, so we expect fewer from now on." },
+  acts: { v: [2, 4], unit: "", name: "Radar items a month worth contacting companies about", from: ["ours"], why: "In our first five runs, 2 of the 6 “act” items gave a rep a direct reason to contact companies. Both came from the first run, which also caught older news. So even 2 a month is not proven yet." },
   accounts: { v: [10, 20], unit: "", name: "Companies contacted per item", from: ["ours"], why: "What one rep can check and contact with care in half a day." },
   talk: { v: [2, 5], unit: "%", name: "Contacted companies that agree to talk", from: ["mail"], why: "From the low end for strangers to the low end for known contacts. These are US figures for letters, the closest public number." },
   // 2 sales tool and battlecard

@@ -15,6 +15,19 @@ const CASES = [
   ["ems", "DACH", "Das ist mir zu teuer, unsere Excel-Tabellen reichen.", "roi", "ready"],
   ["ems", "US", "We already use a quoting tool.", "quotetool", "ready"],
   ["ems", "EU", "Your logo is ugly.", null, "stop"],
+  // from the final review on 28 December: the tool missed or misread all of these
+  ["ems", "DACH", "Your price is too high for a company our size.", "roi", "ready"],
+  ["industrial", "DACH", "Wir haben SAP, das reicht uns.", "erp", "ready"],
+  ["sensors", "DACH", "Ich glaube nicht, dass Sie uns 10 Prozent sparen.", "booked", "person"],
+  ["auto", "DACH", "We don't have time for this before summer.", "notime", "ready"],
+  ["medical", "US", "What happens to our jobs if AI does the quoting?", "jobs", "stop"],
+  ["consumer", "US", "Our supplier in China gives us the best prices already.", "goodprice", "ready"],
+  ["ems", "DACH", "Wir warten lieber noch ein Jahr.", "notime", "ready"],
+  ["auto", "DACH", "Unsere Speicherchips sind ab 2028 nicht gesichert. Können Sie da helfen?", "risk", "ready"],
+  ["ems", "US", "I tried ChatGPT for this and it invented part numbers.", "trust", "ready"],
+  // no public story answers these two, so it has to say so
+  ["aero", "US", "Can you handle obsolescence? Half our parts are end of life.", null, "stop"],
+  ["ems", "US", "Send me some information by email.", null, "stop"],
 ];
 const wrong = CASES.map(([industry, region, objection, lead, status]) => {
   const a = answer({ industry, region, contact: "", objection }), got = a.hits[0] ? a.hits[0].id : null;

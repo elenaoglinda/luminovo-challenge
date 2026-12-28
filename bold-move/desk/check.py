@@ -47,6 +47,22 @@ def stock():
     return bool(good), "OK: stock is read live and backups match the ratings" if good else "FAIL: stock lookup, got %s, %s, %s" % (r, miss, b)
 
 
+def car_parts():
+    """A part for cars may only get a backup that is made for cars."""
+    yes = ["GCM188R71H104KA57D", "GCJ31CR71H225KA12L", "GRT31CC81H225KE01L", "CGA3E2X7R1H104KT0Y0N", "AC0603KRX7R9BB104", "CL10B104KB8WPNC", "C0603C104K5RACAUTO", "06035C104K4T2A"]
+    no = ["GRM188R71H104KA93D", "CC0603KRX7R9BB104", "CL31B225KCHSNNE", "CL31A476MPHNNNE", "C0805C104K5RACTU", "06035C104KAT2A", "C3216X7R2A225K160AB", "CGA0603X7R104K100JT", "ACS712ELCTR-05B"]
+    bad = ["%s should be car grade" % p for p in yes if not desk.car_grade(p)] + ["%s should not be car grade" % p for p in no if desk.car_grade(p)]
+    if not desk.car_grade("GRM188R71H104KA93D", "100nF, AEC-Q200"):
+        bad.append("the words in the list are ignored")
+    page = lambda maker, part, about="100nF": {"maker": maker, "part": part, "about": about}
+    if desk.car_backup(page("HRE", "CGA0603X7R104K100JT")) or desk.car_backup(page("muRata", "GRT31CC81H225KE01L")) or not desk.car_backup(page("TDK", "CGA3E2X7R1H104KT0Y0N")):
+        bad.append("the wrong makers count as car grade")
+    r = desk.backups("100nF ±10% 50V Ceramic Capacitor X7R 0603", "muRata", "GCM188R71H104KA57D")
+    if not (r["car"] and r["backups"] and all(desk.car_backup(x) for x in r["backups"])):
+        bad.append("live search, got %s" % r)
+    return not bad, "\n".join(bad) or "OK: car-grade parts only get car-grade backups"
+
+
 def server():
     s = ThreadingHTTPServer(("127.0.0.1", 0), partial(desk.Desk, directory=str(HERE)))
     threading.Thread(target=s.serve_forever, daemon=True).start()
@@ -64,7 +80,7 @@ def server():
 
 
 if __name__ == "__main__":
-    with concurrent.futures.ThreadPoolExecutor(4) as pool:
-        res = [j.result() for j in [pool.submit(f) for f in (rules, facts, stock, server)]]
+    with concurrent.futures.ThreadPoolExecutor(5) as pool:
+        res = [j.result() for j in [pool.submit(f) for f in (rules, facts, stock, car_parts, server)]]
     print("\n".join(m for _, m in res))
     sys.exit(not all(k for k, _ in res))

@@ -94,6 +94,8 @@ Version 3 came from our own check, not from a review. Neither reviewer has seen 
 - The findings page checks the crises on file, not the whole parts list. In real use, Luminovo's own data should do that.
 - Backups only for ceramic capacitors, and our own safety margin, as in version 1.
 
+**Fixed on 28 December, in our own final check:** the desk offered ordinary capacitors as a backup for car-grade ones (AEC-Q200). That is wrong for a car supplier. The distributor's page often doesn't name the grade, so the desk now reads it from the part number and the parts list, and only suggests car-grade backups. It knows the common families of Murata, TDK, Yageo, Samsung, Kemet and AVX. It can miss others.
+
 ## The test before building
 
 **The idea:** when a chip supplier gets into trouble, a manufacturer's customer asks "are you affected?". Luminovo answers for selected companies the same day, with a letter they can forward to that customer.
