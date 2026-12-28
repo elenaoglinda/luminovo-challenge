@@ -2,7 +2,7 @@
 
 Four parts that work as one system: the radar finds a reason to talk, the sales tool and the battlecard bring proof, the Crisis Desk asks for a parts list, and the impact model shows what it could earn.
 
-The radar has run on five days, 24 to 28 December. Still open: the radar decisions I would overrule, and the video. What was decided and why: [DECISIONS.md](DECISIONS.md), two pages.
+The radar has run on five days, 24 to 28 December. The decisions I overruled: [OVERRULED.md](radar/OVERRULED.md). What was decided and why: [DECISIONS.md](DECISIONS.md), two pages. Still open: the video.
 
 ## Running in 10 minutes
 
