@@ -1,6 +1,6 @@
 # Notes on the CalcuQuote battlecard
 
-Written on 25 December 2026, after two of the five radar runs. The radar flagged CalcuQuote's ECOMAL integration on 24 December. The run on 25 December had no CalcuQuote news.
+Written on 25 December 2026 and rechecked on 28 December, after all five radar runs. The radar flagged CalcuQuote's ECOMAL integration on 24 December. The four runs after that, and a web search on 28 December, found no newer CalcuQuote news. The claims on the card did not change. The Capterra page was read by hand on 27 December, everything else was checked again on 28 December.
 
 ## How it was made
 
@@ -39,4 +39,4 @@ Five reviews show where to ask. They prove nothing about all customers.
 
 ## Next check
 
-After radar run 5, run `python3 battlecard/check.py`, read any new CalcuQuote items and change the date on the card.
+Whenever the radar brings CalcuQuote news, and before a rep uses the card in a deal: run `python3 battlecard/check.py`, open the Capterra page by hand and change the date on the card.
