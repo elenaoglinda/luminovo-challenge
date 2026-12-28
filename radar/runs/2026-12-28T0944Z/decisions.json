@@ -1,0 +1,421 @@
+{
+ "judge": "Claude Opus 5.6 in Claude Code",
+ "decisions": [
+  {
+   "id": "9d9cac9314",
+   "verdict": "act",
+   "why": "On 24 December 2026 the Indian EMS provider Cyient DLM cut its growth and margin outlook for the financial year and named missing raw materials as a cause. It has a large order backlog but can't deliver it as planned. This is a fresh, public example of what part shortages cost an EMS provider. Two news sites report the company's filing. The filing itself was not opened.",
+   "action": "Write one factual paragraph for sales and the Crisis Desk: what the company said, on which date, and the question it raises (which open quotes and orders depend on parts you can't get?). Do not claim that Luminovo would have prevented it, and do not use the share price fall as a hook.",
+   "owner": "Product marketing",
+   "buyer": "Heads of quoting, purchasing or operations at EMS providers",
+   "pipeline_effect": "Could give reps a dated example for opening Quoting Intelligence conversations with EMS providers. The example is about delivery, not quoting, and comes from India, so it may carry less weight with European buyers.",
+   "evidence_url": "https://upstox.com/news/market-news/stocks/cyient-dlm-cuts-fy-27-revenue-growth-guidance-to-20-25-lowers-ebitda-margin-estimate/article-205629/",
+   "quote": "owing to constraints in raw material availability and wider supply chain disruptions"
+  },
+  {
+   "id": "2071155b22",
+   "verdict": "watch",
+   "why": "Trump said on 27 December that he will let the chip export bill become law without signing it, around 1 January. It targets advanced AI chips and chipmaking tools, not ordinary BOM parts. The risk for our buyers is China's answer: CNBC says Beijing is weighing wider rare earth limits. That adds weight to the 10 January rare earth item from run 2026-12-24T0819Z. A search today found no extension of that date. Act when Beijing publishes a countermeasure that covers parts or materials."
+  },
+  {
+   "id": "4d8ff842d4",
+   "verdict": "watch",
+   "why": "China's commerce ministry said on 27 December that it finished two investigations into US trade barriers and will publish the results later. Only the opening of the article is free. Act if the results bring tariffs or export limits on components or materials."
+  },
+  {
+   "id": "dd2ba4a01f",
+   "verdict": "watch",
+   "why": "The feed says 27 December, but the Korean original is from 29 November and doesn't name Apple. It cites unnamed industry sources and brokers: capacitor lead times of 40 weeks and price rises from the first quarter of 2027. TrendForce also expects first-quarter contract prices to rise, but says ordinary consumer types are fairly well supplied. Neither is a notice from a capacitor maker. Act when a maker or distributor confirms new prices or allocation, or a customer shows such a letter."
+  },
+  {
+   "id": "7f6f0fe236",
+   "verdict": "ignore",
+   "why": "AI memory production start. Not a part on our buyers' BOMs."
+  },
+  {
+   "id": "04cab6d4ef",
+   "verdict": "ignore",
+   "why": "Design trend in data center network chips. No price or lead time to use."
+  },
+  {
+   "id": "37622d497b",
+   "verdict": "ignore",
+   "why": "Investment fund news, already ignored in run 2026-12-25T0703Z."
+  },
+  {
+   "id": "4430ba6141",
+   "verdict": "ignore",
+   "why": "Market share ranking in memory. No price or lead time to use."
+  },
+  {
+   "id": "6b11c1a50c",
+   "verdict": "ignore",
+   "why": "Humour column."
+  },
+  {
+   "id": "3d3b8c19e0",
+   "verdict": "ignore",
+   "why": "Essay on the economics of AI data centers."
+  },
+  {
+   "id": "da496dac29",
+   "verdict": "ignore",
+   "why": "Carmaker Xpeng starts selling its own AI chip. No effect on quoting or purchasing now."
+  },
+  {
+   "id": "469bec0456",
+   "verdict": "ignore",
+   "why": "Display patent filing."
+  },
+  {
+   "id": "3165f2c901",
+   "verdict": "ignore",
+   "why": "Draft Chinese AI law. No effect on component buying."
+  },
+  {
+   "id": "8939af4e53",
+   "verdict": "ignore",
+   "why": "AI model safety features."
+  },
+  {
+   "id": "e49aa7eed4",
+   "verdict": "ignore",
+   "why": "Trade show subsidies for Taiwanese companies."
+  },
+  {
+   "id": "75aa83535f",
+   "verdict": "ignore",
+   "why": "Research partnerships for AI memory."
+  },
+  {
+   "id": "b80407fd57",
+   "verdict": "ignore",
+   "why": "Same event as the chip export law item on watch today."
+  },
+  {
+   "id": "f48257c00d",
+   "verdict": "ignore",
+   "why": "Tesla robotaxi delivery."
+  },
+  {
+   "id": "e17f76b50c",
+   "verdict": "ignore",
+   "why": "Chip design tools for phone processors."
+  },
+  {
+   "id": "f21c06d229",
+   "verdict": "ignore",
+   "why": "Satellite network in China."
+  },
+  {
+   "id": "b1125b8fb7",
+   "verdict": "ignore",
+   "why": "Share price reaction to the chip export law item on watch today."
+  },
+  {
+   "id": "fe8bc77e4d",
+   "verdict": "ignore",
+   "why": "Cash flow at large contract manufacturers that build AI servers. An investor view, paywalled after two sentences, with no reason for an EMS buyer to talk to us."
+  },
+  {
+   "id": "c0efc3a584",
+   "verdict": "ignore",
+   "why": "Update on the Megaspeed court case, already ignored in run 2026-12-27T1206Z."
+  },
+  {
+   "id": "6c0dca428e",
+   "verdict": "ignore",
+   "why": "Food service robot partnership."
+  },
+  {
+   "id": "846808cb51",
+   "verdict": "ignore",
+   "why": "Silicon wafer capacity in China. Too far from finished parts to use."
+  },
+  {
+   "id": "da93fb768e",
+   "verdict": "ignore",
+   "why": "Analysis of competition in server processors."
+  },
+  {
+   "id": "d87d464b5a",
+   "verdict": "ignore",
+   "why": "New optical chip line in China. No part, price or lead time to use."
+  },
+  {
+   "id": "5417d6138c",
+   "verdict": "ignore",
+   "why": "Investor lawsuit against an AI chipmaker."
+  },
+  {
+   "id": "cce479df2c",
+   "verdict": "ignore",
+   "why": "Same Renesas and Atom deal as in run 2026-12-25T0703Z. No effect on quoting or purchasing."
+  },
+  {
+   "id": "a822d71421",
+   "verdict": "ignore",
+   "why": "Same AI memory production start as the Electronics Weekly item today."
+  },
+  {
+   "id": "a95587f455",
+   "verdict": "ignore",
+   "why": "A supplier of optical links warns of laser and fiber shortages in AI data centers. Not on our buyers' ordinary BOMs."
+  },
+  {
+   "id": "d620e453c3",
+   "verdict": "ignore",
+   "why": "AI company and stock listing news."
+  },
+  {
+   "id": "f7929fc29e",
+   "verdict": "ignore",
+   "why": "Planned Taiwanese wastewater rules for circuit board and chip makers. No price or delivery effect stated in the free part."
+  },
+  {
+   "id": "529d55c7fe",
+   "verdict": "ignore",
+   "why": "AI model licensing in China."
+  },
+  {
+   "id": "0b08b161fa",
+   "verdict": "ignore",
+   "why": "Indian AI model funding."
+  },
+  {
+   "id": "861bcf360c",
+   "verdict": "ignore",
+   "why": "Japanese budget proposal for AI and chips. Nothing buyers can use now."
+  },
+  {
+   "id": "951ca4ef07",
+   "verdict": "ignore",
+   "why": "TV advertising business."
+  },
+  {
+   "id": "135e608073",
+   "verdict": "ignore",
+   "why": "TV panel prices. Not a part on our buyers' BOMs."
+  },
+  {
+   "id": "f069ad4baa",
+   "verdict": "ignore",
+   "why": "Tesla robotaxi suppliers."
+  },
+  {
+   "id": "e700209105",
+   "verdict": "ignore",
+   "why": "Generated market report, off topic."
+  },
+  {
+   "id": "ee380c01b0",
+   "verdict": "ignore",
+   "why": "War news. Search noise."
+  },
+  {
+   "id": "c769bd152f",
+   "verdict": "ignore",
+   "why": "Consumer gadget review."
+  },
+  {
+   "id": "98abb48610",
+   "verdict": "ignore",
+   "why": "Fighter jet repairs and spare parts. Search noise."
+  },
+  {
+   "id": "f8bbd6482b",
+   "verdict": "ignore",
+   "why": "Fighter jet repairs and spare parts. Search noise."
+  },
+  {
+   "id": "83c146dcdb",
+   "verdict": "ignore",
+   "why": "Fighter jet repairs and spare parts. Search noise."
+  },
+  {
+   "id": "431d5d8d40",
+   "verdict": "ignore",
+   "why": "Fighter jet repairs and spare parts. Search noise."
+  },
+  {
+   "id": "67569716dc",
+   "verdict": "ignore",
+   "why": "Fighter jet repairs and spare parts. Search noise."
+  },
+  {
+   "id": "88fcb231b6",
+   "verdict": "ignore",
+   "why": "Fighter jet repairs and spare parts. Search noise."
+  },
+  {
+   "id": "ee53569c3d",
+   "verdict": "ignore",
+   "why": "Generated market report, off topic."
+  },
+  {
+   "id": "5bfdc24d58",
+   "verdict": "ignore",
+   "why": "Generated market report, off topic."
+  },
+  {
+   "id": "3d2a4ee29f",
+   "verdict": "ignore",
+   "why": "Generated market report, off topic."
+  },
+  {
+   "id": "3a863ac126",
+   "verdict": "ignore",
+   "why": "Generated market report, off topic."
+  },
+  {
+   "id": "5e57665c1e",
+   "verdict": "ignore",
+   "why": "Same capacitor plant investment as the KED Global item on watch in run 2026-12-25T0703Z. Nothing new."
+  },
+  {
+   "id": "2ef40f2ec6",
+   "verdict": "ignore",
+   "why": "Stock commentary."
+  },
+  {
+   "id": "69a8200829",
+   "verdict": "ignore",
+   "why": "Stock commentary."
+  },
+  {
+   "id": "5f1ac7fc28",
+   "verdict": "ignore",
+   "why": "Stock commentary."
+  },
+  {
+   "id": "41c602e601",
+   "verdict": "ignore",
+   "why": "Stock commentary."
+  },
+  {
+   "id": "885dc24060",
+   "verdict": "ignore",
+   "why": "Stock commentary."
+  },
+  {
+   "id": "012f0e36d8",
+   "verdict": "ignore",
+   "why": "Stock commentary."
+  },
+  {
+   "id": "b525db6f18",
+   "verdict": "ignore",
+   "why": "Stock commentary on the EMS provider Celestica."
+  },
+  {
+   "id": "b6c7680277",
+   "verdict": "ignore",
+   "why": "Staffing at an Indian aircraft maker. Search noise."
+  },
+  {
+   "id": "f7c1252bc3",
+   "verdict": "ignore",
+   "why": "Investor article on growth targets of two Indian EMS providers. Judged from the headline, with no new event to act on."
+  },
+  {
+   "id": "748c382a50",
+   "verdict": "ignore",
+   "why": "Game console news."
+  },
+  {
+   "id": "8b74d8a833",
+   "verdict": "ignore",
+   "why": "Gas supply crisis. Search noise."
+  },
+  {
+   "id": "1277877a51",
+   "verdict": "ignore",
+   "why": "Car recall. Search noise."
+  },
+  {
+   "id": "58c15b6bb0",
+   "verdict": "ignore",
+   "why": "Mango harvest. Search noise."
+  },
+  {
+   "id": "1dd07ffc32",
+   "verdict": "ignore",
+   "why": "Another pair of opposing memory forecasts, one from a memory seller. The contradiction is already on watch in run 2026-12-24T0819Z."
+  },
+  {
+   "id": "0a85fc4ea6",
+   "verdict": "ignore",
+   "why": "Oil supply. Search noise."
+  },
+  {
+   "id": "8db7376f61",
+   "verdict": "ignore",
+   "why": "Used car prices. Search noise."
+  },
+  {
+   "id": "f02af54849",
+   "verdict": "ignore",
+   "why": "Missile production times. Judged from the headline, no part or buyer to use."
+  },
+  {
+   "id": "ae9d0060e3",
+   "verdict": "ignore",
+   "why": "US electricity market. Search noise."
+  },
+  {
+   "id": "b87ccdfae4",
+   "verdict": "ignore",
+   "why": "General headline on phones and chip shortages. Not opened, and phones are not what our buyers build."
+  },
+  {
+   "id": "ad6d44b6fa",
+   "verdict": "ignore",
+   "why": "Computer buying guide."
+  },
+  {
+   "id": "7e4cde02a8",
+   "verdict": "ignore",
+   "why": "Defence opinion piece. Search noise."
+  },
+  {
+   "id": "e91d10cd71",
+   "verdict": "ignore",
+   "why": "Share price reaction to the planned chip export law. The law is on watch today."
+  },
+  {
+   "id": "86af35c05c",
+   "verdict": "ignore",
+   "why": "Old phone sales story. Search noise."
+  },
+  {
+   "id": "6cd7e9aaa8",
+   "verdict": "ignore",
+   "why": "Platinum price forecast from a trading site."
+  },
+  {
+   "id": "2b9af62885",
+   "verdict": "ignore",
+   "why": "Car prices in the US."
+  },
+  {
+   "id": "7dc9eb4872",
+   "verdict": "ignore",
+   "why": "Consumer storage prices for PC builders."
+  },
+  {
+   "id": "b3efad6cc2",
+   "verdict": "ignore",
+   "why": "Consumer memory prices for PC builders."
+  },
+  {
+   "id": "60d41ed2d8",
+   "verdict": "ignore",
+   "why": "Consumer phone prices."
+  },
+  {
+   "id": "ac9c0d20a0",
+   "verdict": "ignore",
+   "why": "Supercomputers in India. No effect on quoting or purchasing."
+  }
+ ]
+}
