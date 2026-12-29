@@ -34,6 +34,10 @@ ok("a weaker desk changes the decision", decide({ ...V, knownRate: [0.1, 0.1], c
 ok("the day 30 line is the careful case", D.gate, 3);
 const mid = middle(V); near("the day 90 line earns the round back", Math.ceil(D.deskCost / (Math.sqrt(.5 * .75) * Math.sqrt(.15 * .42) * Math.sqrt(.21 * .37) * Math.sqrt(12000 * 30000))), D.lists);
 
+near("the years a customer stays multiply the first year", D.years, D.back[D.best] * Math.sqrt(3 * 5));
+near("the careful years use the careful case", D.yearsLow, perEuro(low).desk * 3);
+ok("the years change neither the choice nor the test", [decide({ ...V, stay: [1, 1] }).best, decide({ ...V, stay: [1, 1] }).lists], [D.best, D.lists]);
+
 // every number has an origin
 ok("origins exist", Object.values(INPUTS).every(x => x.from.length && x.from.every(f => f === "ours" || f === "ask" || SOURCES[f]) && x.why && x.v.length === 2), true);
 ok("every number in a sentence exists", Object.values(PARTS).every(p => p.say.every((w, i) => i % 2 === 0 || INPUTS[w])), true);

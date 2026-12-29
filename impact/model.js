@@ -8,6 +8,8 @@ const SOURCES = {
   saas: { by: "First Page Sage, B2B SaaS row, 2026", url: "https://firstpagesage.com/seo-blog/sales-funnel-conversion-rate-benchmarks-report/", q: "B2B SaaS 39% 38% 42% 37%" },
   demo: { by: "SaaS Hero, 2026", url: "https://www.saashero.net/uncategorized/b2b-saas-demo-conversion-benchmarks/", q: "a visitor-to-demo request rate of 1–3% sits in the typical median range" },
   card: { by: "Kompyte, a battlecard vendor", url: "https://www.kompyte.com/blog/sales-battlecards-roi", q: "averaged an up to 30% increase in win rate" },
+  leave: { by: "Visionary, study of B2B software companies, 2026", url: "https://visionary-marketing.co.uk/blog/saas-churn-benchmarks-2026", q: "Mid-market ($12,000-$50,000) 3.4% 33%" },
+  leave2: { by: "Prospeo, 2026", url: "https://prospeo.io/s/saas-churn-rate-benchmark", q: "Mid-Market ($5k-$50k) 1-3% 11-30%" },
   wage: { by: "Destatis, 2025, information and communication", url: "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/04/PD26_148_624.html", q: "Information und Kommunikation 49,0 58,5" },
 };
 
@@ -16,6 +18,7 @@ const INPUTS = {
   open: { v: [15, 42], unit: "%", name: "Qualified leads that become a sales opportunity", from: ["funnel", "saas"], why: "Careful is the middle of the 11 to 20% that sales teams report. Ambitious is the B2B software average of 42%." },
   win: { v: [21, 37], unit: "%", name: "Opportunities won", from: ["wins", "saas"], why: "Careful is the low end of the reported median. Ambitious is the B2B software average." },
   value: { v: [12000, 30000], unit: "€", name: "First-year value of one customer", from: ["ask"], why: "Luminovo publishes no prices, so this is a guess. It moves every euro on this page. Replace it first." },
+  stay: { v: [3, 5], unit: "years", name: "How long a customer stays", from: ["leave", "leave2"], why: "Software at this price loses 11 to 33% of its customers a year. Careful: one in three leaves each year. Ambitious: one in five. Only used for the last sentence about the next €5,000." },
   hour: { v: [60, 60], unit: "€", name: "Cost of one working hour", from: ["wage"], why: "An hour in information and communication cost €58.50 in Germany in 2025. We rounded up." },
   fit: { v: [50, 75], unit: "%", name: "Replies from the right person at the right company", from: ["ours"], why: "We pick the companies by hand, so most should fit. Nobody has tested it." },
   // 1 radar
@@ -81,6 +84,8 @@ function perEuro(n) {
   const x = o => o.cost > 0 ? o.revenue / o.cost : 0;
   return { desk: x(p.desk), radar: x(p.radar), study: x(study), sales: x(p.sales), pages: x(p.pages) };
 }
+/* the same, over all the years a customer stays. Every extra win brings the first-year value again each year. */
+const overYears = (back, n) => back * Math.max(1, n.stay);
 /* only these can take another €5,000. The page fix and the sales tool cost a few hours and are done after that. */
 const TAKES_MONEY = ["desk", "radar", "study"];
 
@@ -89,7 +94,7 @@ function decide(values) {
   const best = [...TAKES_MONEY].sort((a, b) => back[b] - back[a])[0];
   const perLead = pct(mid.open) * pct(mid.win) * mid.value, d = run(mid).parts;
   const need = (cost, each) => each > 0 ? Math.ceil(cost / each - 1e-9) : Infinity;
-  return { best, back,
+  return { best, back, years: overYears(back[best], mid), yearsLow: overYears(perEuro(low)[best], low),
     gate: Math.max(1, Math.round(low.known * pct(low.knownRate))),             // day 30: the careful case, from the known companies
     lists: need(d.desk.cost, pct(mid.fit) * perLead),                          // day 90: parts lists that earn one round back
     expected: d.desk.lists, deskCost: d.desk.cost,

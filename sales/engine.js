@@ -39,9 +39,11 @@ function answer(input) {
   if (!lead || lead.stop || !ranked[0].onTopic) {
     return { status: "stop", role, hits, story: null, backup: null, missing,
       headline: lead && lead.stop ? "Not a question for a sales script. Bring in the right person." : "No public story answers this. Talk to a person before you reply.",
-      person: lead && lead.stop ? lead.person : ["Ask a colleague in product marketing or customer success. Then add the objection to data.js, so the next rep gets an answer."],
+      person: lead && lead.stop ? lead.person : ["Copy the request below into Claude Code. It reads the public case studies again and answers only with a source.","If it finds nothing either, ask product marketing or customer success."],
       call: [["That's a fair question, and I don't want to guess.", null], ["I'll check it with the right person here.", null], ["What would a good answer let you do next?", null]],
       reply: [["I don't have a published example for that. I'll come back to you with a checked answer.", null]],
+      // security and jobs always go to a person, so there is nothing to copy for them
+      ask: lead && lead.stop ? null : `/deal Industry: ${DATA.industries[input.industry][0]}. Region: ${input.region || "not known"}. Contact: ${input.contact || "not known"}. They said: "${input.objection}"`,
       mail: null };
   }
 

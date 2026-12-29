@@ -104,6 +104,12 @@ function show() {
   p.append(ul, el("p", "small", "Understood as: " + (r.hits.map(h => h.label.toLowerCase()).join(", ") || "nothing it knows") + ". Contact: " + (r.role ? r.role.label.toLowerCase() : "not recognized") + "."));
   out.append(p);
 
+  if (r.ask) {
+    const c = card("Ask Claude Code"), t = el("p", "mail", r.ask), b = el("button", "", "Copy the request");
+    b.onclick = async () => { try { await navigator.clipboard.writeText(r.ask); b.textContent = "Copied"; } catch { b.textContent = "Copy failed, select the text"; } setTimeout(() => b.textContent = "Copy the request", 2000); };
+    t.style.marginBottom = "12px"; c.append(t, b); out.append(c);
+  }
+
   if (r.mail) {
     const m = card(""), h = m.firstChild, head = el("div", "mailhead"), g = el("div"), body = el("div", "mail");
     h.textContent = r.status === "person" ? "Follow-up email, on hold" : "Follow-up email";

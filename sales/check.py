@@ -11,7 +11,7 @@ src = (Path(__file__).parent / "data.js").read_text()
 
 
 def rules():
-    """Give the tool 25 objections and see if it hears the right one. Needs Node.js or a Mac."""
+    """Give the tool 32 objections and see if it hears the right one. Needs Node.js or a Mac."""
     code = "\n".join((Path(__file__).parent / f).read_text() for f in ("data.js", "engine.js", "test.js"))
     mac = "/System/Library/Frameworks/JavaScriptCore.framework/Versions/Current/Helpers/jsc"
     if Path(mac).exists():

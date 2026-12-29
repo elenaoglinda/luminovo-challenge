@@ -25,6 +25,14 @@ const CASES = [
   ["ems", "DACH", "Wir warten lieber noch ein Jahr.", "notime", "ready"],
   ["auto", "DACH", "Unsere Speicherchips sind ab 2028 nicht gesichert. Können Sie da helfen?", "risk", "ready"],
   ["ems", "US", "I tried ChatGPT for this and it invented part numbers.", "trust", "ready"],
+  ["consumer", "US", "We build our own tool in-house.", "inhouse", "ready"],
+  ["ems", "US", "We only have five quotes a month, this is overkill.", "toosmall", "ready"],
+  ["industrial", "EU", "Unsere Lieferanten antworten nie auf Portale.", "join", "ready"],
+  // from a third round on 29 December: two were misread, two were missed
+  ["ems", "US", "Our quotes are already accurate.", null, "stop"],
+  ["consumer", "EU", "Component prices will fall anyway next year.", null, "stop"],
+  ["sensors", "DACH", "Wir entwickeln unsere Software selbst.", "inhouse", "ready"],
+  ["ems", "UK", "We just switched to QuoteCQ last month.", "quotetool", "ready"],
   // no public story answers these two, so it has to say so
   ["aero", "US", "Can you handle obsolescence? Half our parts are end of life.", null, "stop"],
   ["ems", "US", "Send me some information by email.", null, "stop"],

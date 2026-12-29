@@ -150,7 +150,8 @@ footer{padding:44px 0 56px;font-size:14px;color:var(--muted)}
   <li>Revenue is the first-year value of the deals this work could win. Most of it would be signed after day 90.</li>
   <li>The careful case puts every low number together, and the ambitious case every high one. The result will most likely be in between.</li>
   <li>The public figures come from vendors and mostly from US companies. They say little about electronics buyers in Germany.</li>
-  <li>Customers who stay longer than a year are worth more than shown. A letter from the Crisis Desk also reaches a second company, the customer’s customer. We count neither.</li>
+  <li>All totals count the first year only. How long a customer stays is used in one place, the sentence about the next €5,000. It is revenue, not profit.</li>
+  <li>A letter from the Crisis Desk also reaches a second company, the customer’s customer. We don’t count that.</li>
  </ul>
 </section>
 </main>
@@ -161,7 +162,7 @@ footer{padding:44px 0 56px;font-size:14px;color:var(--muted)}
 const $ = id => document.getElementById(id);
 const el = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
 const link = (txt, url) => { const a = el("a", "", txt); a.href = url; a.target = "_blank"; a.rel = "noopener"; return a; };
-const KEYS = Object.keys(INPUTS), SHARED = { say: ["", "open", "% of qualified leads become a sales opportunity, and we win ", "win", "% of those. A customer is worth €", "value", " in the first year. ", "fit", "% of the companies that answer are the right ones. An hour of our work costs €", "hour", "."] };
+const KEYS = Object.keys(INPUTS), SHARED = { say: ["", "open", "% of qualified leads become a sales opportunity, and we win ", "win", "% of those. A customer is worth €", "value", " in the first year and stays ", "stay", " years. ", "fit", "% of the companies that answer are the right ones. An hour of our work costs €", "hour", "."] };
 let vals, on, now = 0;
 const fresh = () => { vals = Object.fromEntries(KEYS.map(k => [k, [...INPUTS[k].v]])); on = { radar: true, sales: true, pages: true, desk: true }; };
 
@@ -233,7 +234,7 @@ function decision(all) {
   const d = decide(vals), low = perEuro(pick(vals, 0)), high = perEuro(pick(vals, 1)), second = TAKES_MONEY.filter(k => k !== d.best).sort((a, b) => d.back[b] - d.back[a])[0];
   const x = v => "€" + (v >= 10 ? Math.round(v) : v.toFixed(2)), close = d.back[d.best] < d.back[second] * 1.25;
   $("goTitle").textContent = OPTION[d.best].title;
-  $("goSub").textContent = (close ? "It leads, but not by much: " : "It leads clearly: ") + x(d.back[d.best]) + " back for every €1 in the halfway case, against " + x(d.back[second]) + " for " + { desk: "the Crisis Desk", radar: "the radar", study: "the case study" }[second] + ". " + (close ? "So the test results below decide, not this ranking." : "The test results below still have to confirm it.");
+  $("goSub").textContent = (close ? "It leads, but not by much: " : "It leads clearly: ") + x(d.back[d.best]) + " back for every €1 in the halfway case, against " + x(d.back[second]) + " for " + { desk: "the Crisis Desk", radar: "the radar", study: "the case study" }[second] + ". " + (close ? "So the test results below decide, not this ranking." : "The test results below still have to confirm it.") + " This counts only the first year. Over all the years a customer stays, it is about " + x(d.years) + " in the halfway case and " + x(d.yearsLow) + " in the careful case.";
   const s = $("stop"); s.textContent = "";
   const line = (b, t) => { const p = el("p"); p.append(el("b", "", b + " "), t); s.append(p); };
   s.append(el("h3", "", "What would make us stop"));
@@ -279,7 +280,7 @@ function kpis([a, b]) {
 function assumptions() {
   const unit = (k, v) => { const u = INPUTS[k].unit; return u === "€" ? "€" + shown(v) : shown(v) + (u === "%" ? "%" : u ? " " + (u === "points" && +v === 1 ? "point" : u) : ""); };
   const row = k => { const o = el("span"), x = INPUTS[k]; o.append(x.why + " "); x.from.forEach((f, i) => { if (i) o.append(", "); o.append(SOURCES[f] ? link(SOURCES[f].by, SOURCES[f].url) : el("b", f, f === "ours" ? "our assumption" : "only Luminovo knows")); }); return [x.name, unit(k, vals[k][0]), unit(k, vals[k][1]), o]; };
-  table("all", ["Number", "Careful", "Ambitious", "Why, and from where"], [["For all four parts"], ...["open", "win", "value", "fit", "hour"].map(row), ["Market radar"], ...["acts", "accounts", "talk"].map(row), ["Hours for the radar", RADAR_HOURS + " h", RADAR_HOURS + " h", "Half an hour of reading each working day, plus 15 minutes for each company contacted. Our assumption."],
+  table("all", ["Number", "Careful", "Ambitious", "Why, and from where"], [["For all four parts"], ...["open", "win", "value", "stay", "fit", "hour"].map(row), ["Market radar"], ...["acts", "accounts", "talk"].map(row), ["Hours for the radar", RADAR_HOURS + " h", RADAR_HOURS + " h", "Half an hour of reading each working day, plus 15 minutes for each company contacted. Our assumption."],
     ["Sales tool and battlecard"], ...["deals", "lift", "upkeep"].map(row), ["Clearer website pages"], ...["visits", "ask", "better", "good", "fix"].map(row), ["The Crisis Desk"], ...["known", "knownRate", "cold", "coldRate", "places", "cash", "work"].map(row),
     ["The missing case study, only as an option for the next €5,000"], ...["blocked", "proof"].map(row), ["Cost of one case study", "€5,000", "€5,000", "Interview, writing, video and approval, plus " + STUDY.hours + " hours of our own. Our assumption."]]);
 }

@@ -2,7 +2,7 @@
 
 Four parts that work as one system: the radar finds a reason to talk, the sales tool and the battlecard bring proof, the Crisis Desk asks for a parts list, and the impact model shows what it could earn.
 
-The radar has run on five days, 24 to 28 December. The decisions I overruled: [OVERRULED.md](radar/OVERRULED.md). What was decided and why: [DECISIONS.md](DECISIONS.md), two pages. Still open: the video.
+The radar has run every day since 24 December. The drafts that came out of its "act" items: [FOLLOW-UPS.md](radar/FOLLOW-UPS.md). The decisions I overruled: [OVERRULED.md](radar/OVERRULED.md). What was decided and why: [DECISIONS.md](DECISIONS.md), two pages. Still open: the video.
 
 ## Running in 10 minutes
 
@@ -38,6 +38,8 @@ To try new input, add a news feed to the list in `radar/sources.json` and run it
 
 `{"id": "my-source", "kind": "rss", "topic": "industry", "url": "https://semiengineering.com/feed/"}`
 
+`python3 radar/check.py` confirms that the quotes behind the follow-ups are still on their pages.
+
 Without Claude Code: run `python3 radar/radar.py collect`, write `decisions.json` by hand, then run `python3 radar/radar.py finish <run folder name>`.
 
 ## What is in a run
@@ -56,8 +58,8 @@ Open `sales/index.html` in a browser. It works offline and needs no install. Ent
 
 - `sales/data.js` holds every fact and its exact quote. The tool cannot say anything about a customer that is not in this file.
 - `python3 sales/check.py` opens every source page and confirms that the quotes are still there. It also reads all public case studies again and warns if the missing one has appeared.
-- The same command gives the tool 25 objections and checks that it hears the right one. To add one, edit `sales/data.js` and `sales/test.js`.
-- If the tool does not know an objection, it says so. Then type `/deal` in Claude Code with the industry, contact and objection.
+- The same command gives the tool 32 objections and checks that it hears the right one. To add one, edit `sales/data.js` and `sales/test.js`.
+- If the tool does not know an objection, it says so and shows a `/deal` request. Copy it into Claude Code.
 - The three test deals and where a person steps in: `sales/DEALS.md`.
 - The one case study that is missing, why, and how to get it: `sales/MISSING-STORY.md`.
 - Two interview guides, for a manufacturer and a contract manufacturer, with backup goals: `sales/INTERVIEW-GUIDES.md`.
@@ -90,7 +92,7 @@ Open `battlecard/calcuquote.pdf`, or `battlecard/calcuquote.html` in a browser. 
 
 Start with `messaging/AUDIT.md`. Open `messaging/section.html` in a browser to see the rewritten website section.
 
-`messaging/EVIDENCE.md` lists what works, what doesn't and where pages contradict each other, each with a quote and a link. `python3 messaging/check.py` confirms that the quotes and the listed website errors are still on the pages. One review site blocks scripts, so its three quotes are listed as not checked. They were read in a browser on 27 December 2026.
+`messaging/EVIDENCE.md` lists what works, what doesn't and where pages contradict each other, each with a quote and a link. `python3 messaging/check.py` confirms that the quotes and the listed website errors are still on the pages. One review site sometimes blocks scripts. Then its three quotes are listed as not checked. They were read in a browser on 27 December 2026.
 
 ## Known limits
 

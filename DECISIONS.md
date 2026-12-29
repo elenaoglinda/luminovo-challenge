@@ -42,7 +42,7 @@ Five runs judged 316 items: 6 act, 37 watch, 273 ignore. Reasons and sources: [O
 - **It sees less than a person.** The script read one of seven slides on the procurement page, and the agent took that for all. Clicking through showed the mistake.
 - **It took one seller for the whole market.** Our letter called a capacitor at risk because one distributor had too few. Three others had 826,202. Now a person checks two more before approving a letter.
 - **Its answers age overnight.** A capacitor went from 110 to 1,005 pieces in a day, then to 0. A letter is true for its date only.
-- **It hears words, not meaning.** The sales tool missed 9 of 14 new objections and misread one. We taught it eight of them. Of 12 more it knew 2, and it said so for the other 10.
+- **It hears words, not meaning.** The sales tool knew only 4 of the last 22 new objections and misread 2. When it knows nothing, it says so and gives the rep a request to paste into Claude.
 - **Checked is not the same as true.** The checks confirm that a quote is on its page, not that it is right.
 - **The euros are soft.** Only Luminovo knows its deal size, open deals and demo page visits. Nobody has tested the Crisis Desk with a buyer.
 
