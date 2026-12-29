@@ -17,9 +17,13 @@ No public page shows how many leads these cost. We chose problems that sit on pr
 
 **Fix:** answer the question that was asked, and pick one number for Trilogy-Net.
 
-> **How soon will we see results?** Customers report first benefits after four weeks. Trilogy-Net connected its suppliers and trained its users in 10 days. Connecting your ERP is a separate step, by CSV file or API. We'll give you a date for it before you sign.
+> **How soon will we see results?** Customers report first benefits after four weeks. Trilogy-Net connected its suppliers and trained its users in 10 days. Connecting your ERP is a separate step, by CSV file or API. Before you decide, you test it on your own data, with no commitment.
 
-The last sentence is a promise. Customer success has to agree to it first.
+The last sentence promises nothing new. The same page already offers it, further up and under another question:
+- "we set Luminovo up on your own data, with onboarding included" ([demo page](https://luminovo.com/demo))
+- "we do provide a proof-of-value phase that includes a personalized introduction and onboarding, no commitment necessary" ([demo page](https://luminovo.com/demo))
+
+Our first draft ended with "We'll give you a date for it before you sign." We took that out, because nobody at Luminovo has promised it.
 
 ### 2. Every page names a different quote time
 - "Quote ready · 38 sec" ([homepage illustration](https://luminovo.com/))
