@@ -1,0 +1,591 @@
+{
+ "judge": "Claude Opus 5.6 in Claude Code",
+ "decisions": [
+  {
+   "id": "f1b94a20d2",
+   "verdict": "act",
+   "why": "The US statistics office reported on 15 December 2026 that producer prices for electronic components and accessories were 47.8% higher in November than a year before, and 12.3% higher than in October. We checked this in the office's own table and in the FRED database. The news is two weeks old, and the next figures come on 14 January. The number is a US average, and AI hardware probably drives much of it: printed circuit assemblies, boards, modules and modems rose 31.2% in one month. So it does not show that ordinary parts cost 48% more. The Defiant article in the feed was not opened.",
+   "action": "Write one dated sentence and one question for calls with contract manufacturers: US producer prices for electronic components rose 12.3% in November alone, so how old are the part prices in your open quotes? Always say that it is a US average pushed up by AI hardware. Do not say that a buyer's own parts cost 48% more. Replace the number after 14 January.",
+   "owner": "Product marketing",
+   "buyer": "Heads of quoting and sales at EMS providers",
+   "pipeline_effect": "Could give reps an official number to open Quoting Intelligence conversations about old prices in quotes. It may carry less weight in Europe, because it is a US figure.",
+   "evidence_url": "https://pro.thestreet.com/market-commentary/hot-core-producer-prices-give-fed-no-reason-to-pause",
+   "quote": "Electronic components jumped 12.25%, the largest monthly increase on record, and are up 47.79% from a year earlier"
+  },
+  {
+   "id": "98217384cf",
+   "verdict": "watch",
+   "why": "TrendForce expects contract prices for ordinary DRAM to rise only 3 to 8% in the first quarter of 2027 and NAND flash to fall 3 to 8%. Consumer DRAM should stay about flat. This matters for the memory question reps ask car suppliers: price pressure is easing, so that question should stay about supply after 2027, not about rising prices. It is one research firm's forecast, and it does not mention car memory. Act if a memory maker or distributor confirms lower prices, or announces an end date for DDR4 or LPDDR4."
+  },
+  {
+   "id": "4802058548",
+   "verdict": "watch",
+   "why": "EE Times reports lead times of 12 months for motion control parts such as encoders and bearings, and names chip tool makers as the ones waiting. The page did not load in several tries, and a search found no second source for the 12 months. Act if a second source confirms it for ordinary industrial machines, because machine builders are OEM buyers."
+  },
+  {
+   "id": "07c7cb3985",
+   "verdict": "watch",
+   "why": "DigiTimes says exports of controlled rare earths from China to Japan fell 45%. Only the opening is free. Other reports give a fall of about 30 to 35% for magnets in November. A search today found no extension of the pause that ends on 10 January, so the rare earth item from run 2026-12-24T0819Z still stands. Act when Beijing extends the pause or lets it end."
+  },
+  {
+   "id": "a47da23ab0",
+   "verdict": "watch",
+   "why": "Taiwan's circuit board association expects record output value in 2027, with price rises adding more than volume. Every quote from an EMS provider contains a board, so this could matter. Only the opening is free, and AI boards drive the forecast. Act if a board maker announces higher prices for ordinary boards."
+  },
+  {
+   "id": "6d042c9eac",
+   "verdict": "watch",
+   "why": "Walsin makes capacitors and resistors, the parts behind the Crisis Desk letter. It expects AI to bring up to 30% of its 2027 revenue and is expanding in automotive. Only the opening is free, with no price or lead time. Act if Walsin announces new prices or limits orders."
+  },
+  {
+   "id": "9a93f13640",
+   "verdict": "ignore",
+   "why": "Satellite network around the moon."
+  },
+  {
+   "id": "c1b6ee28bd",
+   "verdict": "ignore",
+   "why": "New Chinese AI chips. Not on our buyers' ordinary BOMs."
+  },
+  {
+   "id": "34f9795c86",
+   "verdict": "ignore",
+   "why": "Italian data center funding."
+  },
+  {
+   "id": "78740ad92b",
+   "verdict": "ignore",
+   "why": "Nvidia's rental model for AI systems."
+  },
+  {
+   "id": "183d90c5be",
+   "verdict": "ignore",
+   "why": "Opinion list of chip company CEOs."
+  },
+  {
+   "id": "b265dcc852",
+   "verdict": "ignore",
+   "why": "Column about commercial kitchens."
+  },
+  {
+   "id": "ab096ce5ab",
+   "verdict": "ignore",
+   "why": "Webinar on protecting USB-C designs."
+  },
+  {
+   "id": "55486f0af3",
+   "verdict": "ignore",
+   "why": "Webinar on industrial robot design."
+  },
+  {
+   "id": "6d4a5d76d2",
+   "verdict": "ignore",
+   "why": "Moving to new encryption standards. From the summary, no part or purchasing effect."
+  },
+  {
+   "id": "3b6e373b76",
+   "verdict": "ignore",
+   "why": "A US parcel carrier closes. No link to component supply."
+  },
+  {
+   "id": "e87921fefb",
+   "verdict": "ignore",
+   "why": "Financing of AI chips."
+  },
+  {
+   "id": "d193900419",
+   "verdict": "ignore",
+   "why": "Commentary on CXMT leaving the Pentagon list, on watch since run 2026-12-29T0700Z. No new event."
+  },
+  {
+   "id": "c02333d5be",
+   "verdict": "ignore",
+   "why": "Management change at Asus."
+  },
+  {
+   "id": "c3126a20fa",
+   "verdict": "ignore",
+   "why": "Cybersecurity certificates at a robot maker."
+  },
+  {
+   "id": "9c31099734",
+   "verdict": "ignore",
+   "why": "Capacity for chip testing machines. Too far from finished parts to use."
+  },
+  {
+   "id": "665cbc0c73",
+   "verdict": "ignore",
+   "why": "Materials for optical chips in data centers."
+  },
+  {
+   "id": "89c61fb575",
+   "verdict": "ignore",
+   "why": "Energy storage for Chinese data centers."
+  },
+  {
+   "id": "e2b41ba67d",
+   "verdict": "ignore",
+   "why": "Hyundai's autonomous driving research."
+  },
+  {
+   "id": "57fed1912a",
+   "verdict": "ignore",
+   "why": "Laser equipment center for chip packaging in South Korea."
+  },
+  {
+   "id": "2a2e9f6f0a",
+   "verdict": "ignore",
+   "why": "Investment plans for flash memory lines. Too early to affect buyers. Prices are covered by the memory item on watch today."
+  },
+  {
+   "id": "b2cf4188cb",
+   "verdict": "ignore",
+   "why": "Electric car battery investment."
+  },
+  {
+   "id": "1f5e8d8bc5",
+   "verdict": "ignore",
+   "why": "Forecast of laser shortages in AI data centers. Not on our buyers' ordinary BOMs."
+  },
+  {
+   "id": "6faee2b94c",
+   "verdict": "ignore",
+   "why": "Financial targets of an electric vehicle company."
+  },
+  {
+   "id": "0364acde6a",
+   "verdict": "ignore",
+   "why": "Economic forecast for Taiwan."
+  },
+  {
+   "id": "53c4453600",
+   "verdict": "ignore",
+   "why": "Same SpaceX moon network as the Electronics Weekly item today."
+  },
+  {
+   "id": "8096b5c51b",
+   "verdict": "ignore",
+   "why": "Cobalt prices for battery makers. The free part names no effect on parts our buyers purchase."
+  },
+  {
+   "id": "9da630aacd",
+   "verdict": "ignore",
+   "why": "iPhone display materials."
+  },
+  {
+   "id": "aa61ed3e2c",
+   "verdict": "ignore",
+   "why": "Chinese smartphone subsidies."
+  },
+  {
+   "id": "7312a4c0c5",
+   "verdict": "ignore",
+   "why": "Hiring and training at Samsung."
+  },
+  {
+   "id": "92a8349f3e",
+   "verdict": "ignore",
+   "why": "Fire at a TV assembly plant in Mexico. It makes finished TVs, not components for our buyers."
+  },
+  {
+   "id": "9eaf15a82a",
+   "verdict": "ignore",
+   "why": "Order for data center storage chips."
+  },
+  {
+   "id": "4be5304faa",
+   "verdict": "ignore",
+   "why": "Rare earth magnet plants planned in India. Nothing buyers can order yet."
+  },
+  {
+   "id": "83d64ff1b5",
+   "verdict": "ignore",
+   "why": "Planned silicon carbide wafer plant in India."
+  },
+  {
+   "id": "faecaa4496",
+   "verdict": "ignore",
+   "why": "Indian phone makers lack production machines, not components. A follow-up to the Dixon item ignored in run 2026-12-29T0700Z."
+  },
+  {
+   "id": "ab9519b2ba",
+   "verdict": "ignore",
+   "why": "Data center spending and memory demand. No price or lead time in the free part."
+  },
+  {
+   "id": "174cc629c8",
+   "verdict": "ignore",
+   "why": "Smartphone forecast report."
+  },
+  {
+   "id": "f304f2b18b",
+   "verdict": "ignore",
+   "why": "Investment between two Taiwanese chip service companies."
+  },
+  {
+   "id": "471f571142",
+   "verdict": "ignore",
+   "why": "Dixon builds notebook displays without its Chinese partner. No reason for our buyers to talk to us."
+  },
+  {
+   "id": "348d61c997",
+   "verdict": "ignore",
+   "why": "South Korean export forecast."
+  },
+  {
+   "id": "4dc22f3d3c",
+   "verdict": "ignore",
+   "why": "Higher car prices in Taiwan because of chip and memory costs. Consumer prices in one market, with no new fact for car suppliers in Europe."
+  },
+  {
+   "id": "afee1ee1e2",
+   "verdict": "ignore",
+   "why": "EU cybersecurity rules and Taiwanese chip designers. Paywalled after one sentence, with no new date or duty for our buyers."
+  },
+  {
+   "id": "c84ad13c4c",
+   "verdict": "ignore",
+   "why": "Samsung orders chipmaking tools before a US license ends. No effect on part supply reported."
+  },
+  {
+   "id": "14ae1e9500",
+   "verdict": "ignore",
+   "why": "Chinese export rules for robots. Judged from the summary, they cover robots and their software, not components."
+  },
+  {
+   "id": "25286ff4e5",
+   "verdict": "ignore",
+   "why": "AI chip business of OpenAI."
+  },
+  {
+   "id": "f5b8ab5ff6",
+   "verdict": "ignore",
+   "why": "A Taiwanese network equipment maker left the stock exchange on 21 December. It is not a component supplier."
+  },
+  {
+   "id": "82f9b87958",
+   "verdict": "ignore",
+   "why": "BYD's stake in a chip company for autonomous driving."
+  },
+  {
+   "id": "e7e3b18a2d",
+   "verdict": "ignore",
+   "why": "Third-quarter results for high-end circuit boards. The board price question is on watch today through the industry association's forecast."
+  },
+  {
+   "id": "cb0ebaf74a",
+   "verdict": "ignore",
+   "why": "Funding for a Chinese chip tool startup."
+  },
+  {
+   "id": "b3ef074855",
+   "verdict": "ignore",
+   "why": "Green electricity in Taiwan."
+  },
+  {
+   "id": "0ae5474c6e",
+   "verdict": "ignore",
+   "why": "Year in review on memory capacity. No new event."
+  },
+  {
+   "id": "a4b673663a",
+   "verdict": "ignore",
+   "why": "Year in review on AI chips."
+  },
+  {
+   "id": "90c2193145",
+   "verdict": "ignore",
+   "why": "Year in review on long memory contracts, on watch since run 2026-12-24T0819Z. No new event."
+  },
+  {
+   "id": "ad3d9b2a32",
+   "verdict": "ignore",
+   "why": "Outlook of a maker of metal car parts."
+  },
+  {
+   "id": "9199178203",
+   "verdict": "ignore",
+   "why": "Same easing of memory prices as the TrendForce item on watch today. Paywalled after two sentences."
+  },
+  {
+   "id": "0037a9739d",
+   "verdict": "ignore",
+   "why": "Network products at a trade show."
+  },
+  {
+   "id": "63d6a3f01a",
+   "verdict": "ignore",
+   "why": "Batteries for a hydrogen bus."
+  },
+  {
+   "id": "fa331be3f9",
+   "verdict": "ignore",
+   "why": "Business plan of a security software company."
+  },
+  {
+   "id": "cdd16b26bc",
+   "verdict": "ignore",
+   "why": "Encryption in network security devices."
+  },
+  {
+   "id": "3a264bfb63",
+   "verdict": "ignore",
+   "why": "Chip material site in Taiwan, opening in 2028."
+  },
+  {
+   "id": "702f95c2a6",
+   "verdict": "ignore",
+   "why": "Stock listing of a system integrator."
+  },
+  {
+   "id": "26a5f29d7b",
+   "verdict": "ignore",
+   "why": "Drive system for hydrogen buses."
+  },
+  {
+   "id": "cd4bf61608",
+   "verdict": "ignore",
+   "why": "Opinion on humanoid robots."
+  },
+  {
+   "id": "9a881d3abb",
+   "verdict": "ignore",
+   "why": "Robot research facility."
+  },
+  {
+   "id": "fa2fe1ba36",
+   "verdict": "ignore",
+   "why": "Unimicron's plant is running again after an accident in October. That removes a supply risk instead of adding one."
+  },
+  {
+   "id": "f6c58f4caa",
+   "verdict": "ignore",
+   "why": "Humanoid robot launch."
+  },
+  {
+   "id": "d91af0f965",
+   "verdict": "ignore",
+   "why": "Same Moore Threads event as the Electronics Weekly item today."
+  },
+  {
+   "id": "b0df473d74",
+   "verdict": "ignore",
+   "why": "Power plant research. Search noise."
+  },
+  {
+   "id": "13ecb857e0",
+   "verdict": "ignore",
+   "why": "Old news. Electronics360 reported the end of these NXP processors and Rochester's stock in February 2025, and engineering.com again on 4 November 2026. The Bisinfotech page was not opened."
+  },
+  {
+   "id": "bbb182c9e8",
+   "verdict": "ignore",
+   "why": "Politics around Taiwan. No measure that affects parts."
+  },
+  {
+   "id": "17655856bc",
+   "verdict": "ignore",
+   "why": "Generated market report, off topic."
+  },
+  {
+   "id": "ed5607c36f",
+   "verdict": "ignore",
+   "why": "Politics around Taiwan. No measure that affects parts."
+  },
+  {
+   "id": "4e1164fbf1",
+   "verdict": "ignore",
+   "why": "Generated market report, off topic."
+  },
+  {
+   "id": "23fae4037d",
+   "verdict": "ignore",
+   "why": "Speculation about silver demand, already ignored in run 2026-12-27T1206Z."
+  },
+  {
+   "id": "960d53bbf1",
+   "verdict": "ignore",
+   "why": "Generated market report, off topic."
+  },
+  {
+   "id": "0a509a65e6",
+   "verdict": "ignore",
+   "why": "Year in review on chips. Judged from the headline, no new event."
+  },
+  {
+   "id": "f014b4c4b2",
+   "verdict": "ignore",
+   "why": "Same DigiTimes article on Indian phone makers as above."
+  },
+  {
+   "id": "ec0fdb1935",
+   "verdict": "ignore",
+   "why": "Same EE Times article as the motion control item on watch today."
+  },
+  {
+   "id": "cc74cee237",
+   "verdict": "ignore",
+   "why": "Stock commentary on optical parts for data centers."
+  },
+  {
+   "id": "6a9c9aa6ec",
+   "verdict": "ignore",
+   "why": "Memory theft by employees. No price or delivery effect."
+  },
+  {
+   "id": "c6c6e77431",
+   "verdict": "ignore",
+   "why": "Memory theft by employees. No price or delivery effect."
+  },
+  {
+   "id": "02bfcfb525",
+   "verdict": "ignore",
+   "why": "Same CXMT event as on watch in run 2026-12-29T0700Z."
+  },
+  {
+   "id": "5f1fe2e7c4",
+   "verdict": "ignore",
+   "why": "A Korean supplier of a battery maker files for court protection. Judged from the headline, it is not an electronic component supplier."
+  },
+  {
+   "id": "2bc12dddf4",
+   "verdict": "ignore",
+   "why": "Game console news."
+  },
+  {
+   "id": "f9e74c70ad",
+   "verdict": "ignore",
+   "why": "Airport face recognition gates."
+  },
+  {
+   "id": "b5a38b5d86",
+   "verdict": "ignore",
+   "why": "Company results in Taiwan. No link to our buyers in the headline."
+  },
+  {
+   "id": "44b29093dd",
+   "verdict": "ignore",
+   "why": "Same Indian machine shortage as the DigiTimes item today."
+  },
+  {
+   "id": "7d2820073c",
+   "verdict": "ignore",
+   "why": "Generated market report, off topic."
+  },
+  {
+   "id": "ce1b979c64",
+   "verdict": "ignore",
+   "why": "Generated market report, off topic."
+  },
+  {
+   "id": "a865d74688",
+   "verdict": "ignore",
+   "why": "Same Indian machine shortage as the DigiTimes item today."
+  },
+  {
+   "id": "e97422a4c8",
+   "verdict": "ignore",
+   "why": "Graphics card smuggling, already ignored in run 2026-12-29T0700Z."
+  },
+  {
+   "id": "7278d3ceb3",
+   "verdict": "ignore",
+   "why": "Same Dixon display news as the DigiTimes item today."
+  },
+  {
+   "id": "223309f5e8",
+   "verdict": "ignore",
+   "why": "Labor market in Vietnam. Search noise."
+  },
+  {
+   "id": "3e4414131e",
+   "verdict": "ignore",
+   "why": "Share price after the Cyient DLM act item of run 2026-12-28T0944Z. No new fact about missing parts in the headline."
+  },
+  {
+   "id": "33e1c121f5",
+   "verdict": "ignore",
+   "why": "iPhone prices in India."
+  },
+  {
+   "id": "4a6b5f4acf",
+   "verdict": "ignore",
+   "why": "Laser shortage in AI data centers, same topic as the DigiTimes item today."
+  },
+  {
+   "id": "8c3b934da3",
+   "verdict": "ignore",
+   "why": "Forecast of scarce DRAM and too much flash memory. Covered by the TrendForce item on watch today."
+  },
+  {
+   "id": "6e32c37e14",
+   "verdict": "ignore",
+   "why": "Helium, fertilizer and other raw materials. Judged from the headline, no electronic component named."
+  },
+  {
+   "id": "02e2c8a777",
+   "verdict": "ignore",
+   "why": "Generated market report, off topic."
+  },
+  {
+   "id": "faad6cb147",
+   "verdict": "ignore",
+   "why": "Fuel prices for resort owners. Search noise."
+  },
+  {
+   "id": "2153aae16d",
+   "verdict": "ignore",
+   "why": "Generated market report, off topic."
+  },
+  {
+   "id": "c5dde3221c",
+   "verdict": "ignore",
+   "why": "Share price of the Indian EMS provider Kaynes. The article was not opened, and a search found weak results from November but no new event and no missing parts."
+  },
+  {
+   "id": "4bbb7a5f15",
+   "verdict": "ignore",
+   "why": "Same Dixon display news as the DigiTimes item today."
+  },
+  {
+   "id": "d3cef39455",
+   "verdict": "ignore",
+   "why": "Share price of Dixon. No missing parts named in the headline."
+  },
+  {
+   "id": "ba5dcb220e",
+   "verdict": "ignore",
+   "why": "Stock options commentary on Benchmark Electronics."
+  },
+  {
+   "id": "868f36ef34",
+   "verdict": "ignore",
+   "why": "Court case. Search noise."
+  },
+  {
+   "id": "379befa5e6",
+   "verdict": "ignore",
+   "why": "The Indian EMS provider Syrma raises its stake in a company it already controlled. No reason for our buyers to talk to us."
+  },
+  {
+   "id": "5794063e88",
+   "verdict": "ignore",
+   "why": "Routine share buyback by the EMS provider Incap."
+  },
+  {
+   "id": "d038c083d1",
+   "verdict": "ignore",
+   "why": "Advertisement for bolts."
+  },
+  {
+   "id": "309219a66d",
+   "verdict": "ignore",
+   "why": "Opinion on PFAS and medicines. No new step in the law."
+  },
+  {
+   "id": "e4af7c9aa6",
+   "verdict": "ignore",
+   "why": "Same PFAS opinion as the act item in run 2026-12-25T0703Z."
+  }
+ ]
+}
