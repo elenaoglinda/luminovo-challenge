@@ -1,0 +1,486 @@
+{
+ "judge": "Claude Opus 5.6 in Claude Code",
+ "decisions": [
+  {
+   "id": "2afb481d11",
+   "verdict": "act",
+   "why": "On 30 December 2026 the research firm Sigmaintell forecast that contract prices for LPDDR4X, an older memory type, will rise 21% in the first quarter of 2027. Reps already ask car suppliers about LPDDR4. TrendForce also expects mobile memory prices to keep rising, but gives no number in the reports we read, and it expects smaller volumes. This corrects run 2026-12-30T0700Z, which said price pressure on memory is easing: that holds for DRAM on average, not for this type. Both forecasts are about phone memory, not car-grade memory. The 21% comes from one firm, and neither firm's own page was opened.",
+   "action": "Add one line to the car supplier call notes: two research firms expect mobile memory prices to keep rising in early 2027, so when does your LPDDR4 price agreement end, and is supply secured after 2027? Say that the forecasts are about phone memory. Do not quote 21% as a car price, and do not mention the reported Apple and Samsung deal, which neither company has confirmed.",
+   "owner": "Product marketing",
+   "buyer": "Heads of procurement at car suppliers",
+   "pipeline_effect": "Could give reps a second, more current question in calls with car suppliers that are already planned. It creates no new leads by itself, and a buyer with a fixed long-term price may not care.",
+   "evidence_url": "https://finance.biggo.com/news/93f870f8-c0d9-4d08-a647-a149636ce6d4",
+   "quote": "are expected to rise 21% and 13% respectively from the previous quarter in the first quarter of next year"
+  },
+  {
+   "id": "b9e7eae6d7",
+   "verdict": "watch",
+   "why": "The capacitor maker Apaq expects fourth-quarter revenue to fall 20% because new US export rules slow server demand, with orders moving to 2027 at the earliest. It makes solid-state capacitors, not the ceramic type in the Crisis Desk letter. Only the opening is free, and a search found no second source. Act if a ceramic capacitor maker also reports weaker orders, because the letter's shortage story would then need a check."
+  },
+  {
+   "id": "1a9578a896",
+   "verdict": "watch",
+   "why": "The US chip export law is expected to take effect on 1 January and could cut Chinese chip factories off from spare parts and service. Those factories may also make ordinary chips on our buyers' BOMs, but the free part names no product or delivery effect. The bigger risk is China's answer. Searches today found no extension of the rare earth pause that ends on 10 January, so the item from run 2026-12-24T0819Z still stands. Act when Beijing answers with limits on parts or materials, or a chip maker reports delays."
+  },
+  {
+   "id": "a6ef8bbb88",
+   "verdict": "watch",
+   "why": "China is ending its export tax rebate for batteries and cobalt prices are swinging, so battery packs could cost OEMs more. Only the opening is free, with no price or date. Act if a battery pack maker announces higher prices for industrial customers."
+  },
+  {
+   "id": "55b917e124",
+   "verdict": "ignore",
+   "why": "Intel may buy a processor startup."
+  },
+  {
+   "id": "3c68be8ce1",
+   "verdict": "ignore",
+   "why": "Huawei's yearly revenue."
+  },
+  {
+   "id": "7bb6fb7fb7",
+   "verdict": "ignore",
+   "why": "TSMC's share of chip manufacturing growth."
+  },
+  {
+   "id": "d5cf2a27e8",
+   "verdict": "ignore",
+   "why": "Cooling material for processors at a trade show."
+  },
+  {
+   "id": "b409e08766",
+   "verdict": "ignore",
+   "why": "Consumer storage products at a trade show."
+  },
+  {
+   "id": "216d5a7329",
+   "verdict": "ignore",
+   "why": "New Year's Eve column."
+  },
+  {
+   "id": "1782afb169",
+   "verdict": "ignore",
+   "why": "New Year's resolutions column."
+  },
+  {
+   "id": "d275abddea",
+   "verdict": "ignore",
+   "why": "Where GlobalFoundries could sell a European chip process. No part or date for buyers."
+  },
+  {
+   "id": "576bfac709",
+   "verdict": "ignore",
+   "why": "European research on supercomputer processors."
+  },
+  {
+   "id": "1ebb13e022",
+   "verdict": "ignore",
+   "why": "The founder of Delta Electronics died. The free part names no effect on the business."
+  },
+  {
+   "id": "d4c44b3876",
+   "verdict": "ignore",
+   "why": "Rental prices for AI chips in the cloud."
+  },
+  {
+   "id": "48728e9e6e",
+   "verdict": "ignore",
+   "why": "Funding for a Chinese chip tool startup, already ignored in run 2026-12-30T0700Z."
+  },
+  {
+   "id": "852174151a",
+   "verdict": "ignore",
+   "why": "Memory technology expected around 2029."
+  },
+  {
+   "id": "b1e50892c7",
+   "verdict": "ignore",
+   "why": "Year in review of DigiTimes' own stories."
+  },
+  {
+   "id": "b84f301908",
+   "verdict": "ignore",
+   "why": "Year in review on consumer computer prices."
+  },
+  {
+   "id": "b180768d09",
+   "verdict": "ignore",
+   "why": "OpenAI does not rule out a chip factory. No plan announced."
+  },
+  {
+   "id": "dffe973828",
+   "verdict": "ignore",
+   "why": "Investment in Chinese chipmaking tools."
+  },
+  {
+   "id": "e3c4c0f6b5",
+   "verdict": "ignore",
+   "why": "South Korean financial merger blocked."
+  },
+  {
+   "id": "1db41c3f6b",
+   "verdict": "ignore",
+   "why": "Quantum computing investment at Fujitsu."
+  },
+  {
+   "id": "3a008aba28",
+   "verdict": "ignore",
+   "why": "Robot software from Xiaomi."
+  },
+  {
+   "id": "ab1197eeac",
+   "verdict": "ignore",
+   "why": "AI computing plans in Shanghai."
+  },
+  {
+   "id": "a3d97cadca",
+   "verdict": "ignore",
+   "why": "Year in review on Chinese chip, display and phone makers."
+  },
+  {
+   "id": "47e4caf51d",
+   "verdict": "ignore",
+   "why": "New silicon wafer factory in China. Too far from finished parts to use."
+  },
+  {
+   "id": "4d8798052b",
+   "verdict": "ignore",
+   "why": "More Chinese silicon wafer plants. Too far from finished parts to use."
+  },
+  {
+   "id": "48270438d5",
+   "verdict": "ignore",
+   "why": "Patent case about iPhone image sensors."
+  },
+  {
+   "id": "3df4e27dd2",
+   "verdict": "ignore",
+   "why": "Dispute between SpaceX and Anthropic over AI computing."
+  },
+  {
+   "id": "d393c3cf33",
+   "verdict": "ignore",
+   "why": "Nvidia office project in Taiwan."
+  },
+  {
+   "id": "ba921d3ea5",
+   "verdict": "ignore",
+   "why": "Growth outlook of Inpaq, a maker of antennas and inductors linked to Walsin. The free part names no price or lead time. Walsin itself is on watch since run 2026-12-30T0700Z."
+  },
+  {
+   "id": "f793688670",
+   "verdict": "ignore",
+   "why": "Chinese AI developers and Huawei chips."
+  },
+  {
+   "id": "92374431c9",
+   "verdict": "ignore",
+   "why": "Same Intel startup story as the Electronics Weekly item today."
+  },
+  {
+   "id": "ed6382cb1a",
+   "verdict": "ignore",
+   "why": "SK Hynix buys chipmaking machines. Too early to affect buyers."
+  },
+  {
+   "id": "8ba9e054f3",
+   "verdict": "ignore",
+   "why": "Commentary on Taiwan's chip design ranking."
+  },
+  {
+   "id": "8d49e84294",
+   "verdict": "ignore",
+   "why": "Dynamic expands circuit board capacity in Thailand for AI servers and storage. No price change for ordinary boards, which are on watch since run 2026-12-30T0700Z."
+  },
+  {
+   "id": "d72c83bb9b",
+   "verdict": "ignore",
+   "why": "CviLux sells more power connectors for AI servers. The free part names no shortage, price or lead time."
+  },
+  {
+   "id": "1c94c0a149",
+   "verdict": "ignore",
+   "why": "Samsung SDI buys out its partner in a US battery plant."
+  },
+  {
+   "id": "1b24d82ab1",
+   "verdict": "ignore",
+   "why": "Forecast for AI server memory."
+  },
+  {
+   "id": "d48bd96e9b",
+   "verdict": "ignore",
+   "why": "Profit margins across the car supply chain. A study without a new event."
+  },
+  {
+   "id": "de5db04d1a",
+   "verdict": "ignore",
+   "why": "An industrial computer maker gets a cybersecurity certificate. No effect on parts or purchasing."
+  },
+  {
+   "id": "e56316a74a",
+   "verdict": "ignore",
+   "why": "Economic growth in Taiwan."
+  },
+  {
+   "id": "dee4c06248",
+   "verdict": "ignore",
+   "why": "Mexico's server exports to the US. General trend, no named buyer."
+  },
+  {
+   "id": "c363b25bb8",
+   "verdict": "ignore",
+   "why": "Nvidia's political and customer problems."
+  },
+  {
+   "id": "393fc6bfba",
+   "verdict": "ignore",
+   "why": "Office AI tool at Samsung."
+  },
+  {
+   "id": "9fcced7990",
+   "verdict": "ignore",
+   "why": "Analysis of the chip export law and packaging machines. The law is covered by the watch item today."
+  },
+  {
+   "id": "b8171ccfbc",
+   "verdict": "ignore",
+   "why": "Security incident at Google."
+  },
+  {
+   "id": "9a7b062e72",
+   "verdict": "ignore",
+   "why": "Bank loan for a memory packaging company."
+  },
+  {
+   "id": "ddea403542",
+   "verdict": "ignore",
+   "why": "Telecom partnership between Taiwan and Japan."
+  },
+  {
+   "id": "90377722c0",
+   "verdict": "ignore",
+   "why": "TSMC's market position, same topic as the Electronics Weekly item today."
+  },
+  {
+   "id": "51ff1b50fd",
+   "verdict": "ignore",
+   "why": "South Korean cybersecurity AI."
+  },
+  {
+   "id": "94dd9d2172",
+   "verdict": "ignore",
+   "why": "AI use in small Taiwanese factories. General experience reports."
+  },
+  {
+   "id": "4b84d923d3",
+   "verdict": "ignore",
+   "why": "Forecast for car production in South Korea."
+  },
+  {
+   "id": "7680c59cf1",
+   "verdict": "ignore",
+   "why": "Outlook for AI chips."
+  },
+  {
+   "id": "a2ff151108",
+   "verdict": "ignore",
+   "why": "Huawei's AI chip plans."
+  },
+  {
+   "id": "ef9e741ff0",
+   "verdict": "ignore",
+   "why": "Bonus dispute at Samsung. No strike or delivery effect in the free part."
+  },
+  {
+   "id": "0603ce6151",
+   "verdict": "ignore",
+   "why": "Electric car sales in Taiwan."
+  },
+  {
+   "id": "a65180015d",
+   "verdict": "ignore",
+   "why": "Year in review of the North American car industry. The free part names no effect on electronic parts."
+  },
+  {
+   "id": "9237402e2a",
+   "verdict": "ignore",
+   "why": "Display exports from South Korea."
+  },
+  {
+   "id": "52777eb046",
+   "verdict": "ignore",
+   "why": "Software for power grids."
+  },
+  {
+   "id": "fb25cde1d7",
+   "verdict": "ignore",
+   "why": "Nissan's sales and losses. A carmaker's problem, with no parts issue in the summary."
+  },
+  {
+   "id": "44846e95ea",
+   "verdict": "ignore",
+   "why": "Taiwan's planned PFAS reporting rules. The compliance publisher Enviliance says companies exporting finished articles to Taiwan are not directly affected. It mainly concerns chemical suppliers."
+  },
+  {
+   "id": "47fbd4d49d",
+   "verdict": "ignore",
+   "why": "Strategy of a battery maker for notebooks and drones."
+  },
+  {
+   "id": "8bcbe53798",
+   "verdict": "ignore",
+   "why": "Smart textiles."
+  },
+  {
+   "id": "f2ea68a6fc",
+   "verdict": "ignore",
+   "why": "Medical test research. Search noise."
+  },
+  {
+   "id": "c8f28947fd",
+   "verdict": "ignore",
+   "why": "Regional income in South Korea. Search noise."
+  },
+  {
+   "id": "95aa9a955e",
+   "verdict": "ignore",
+   "why": "Generated market report."
+  },
+  {
+   "id": "c7df7c76b2",
+   "verdict": "ignore",
+   "why": "Judged from the headline, an opinion piece on fake parts and AI purchasing. A search did not find the article. No event, although the topic fits buyers' doubts about AI."
+  },
+  {
+   "id": "db9b37c6a6",
+   "verdict": "ignore",
+   "why": "Apple reportedly pays Samsung 30% more for memory. It traces back to the same Sigmaintell report as the act item today, and neither company has confirmed it."
+  },
+  {
+   "id": "9dc5896e47",
+   "verdict": "ignore",
+   "why": "Power transformers for the US grid, not electronic components."
+  },
+  {
+   "id": "62ed41b3b3",
+   "verdict": "ignore",
+   "why": "Generated market report, off topic."
+  },
+  {
+   "id": "d571fc1802",
+   "verdict": "ignore",
+   "why": "Mine accident in India. Search noise."
+  },
+  {
+   "id": "b5625fa93d",
+   "verdict": "ignore",
+   "why": "Blood donations. Search noise."
+  },
+  {
+   "id": "89cea72aee",
+   "verdict": "ignore",
+   "why": "US munitions. Search noise."
+  },
+  {
+   "id": "1ab430946d",
+   "verdict": "ignore",
+   "why": "Satellite structures. Search noise."
+  },
+  {
+   "id": "e2501bbab7",
+   "verdict": "ignore",
+   "why": "Same Sigmaintell memory forecast as the act item today."
+  },
+  {
+   "id": "e4430de6ad",
+   "verdict": "ignore",
+   "why": "Phone prices in India."
+  },
+  {
+   "id": "f062733e40",
+   "verdict": "ignore",
+   "why": "Same SK Hynix machine order as the DigiTimes item today."
+  },
+  {
+   "id": "ee8f0ba58c",
+   "verdict": "ignore",
+   "why": "Same SK Hynix machine order as the DigiTimes item today."
+  },
+  {
+   "id": "2aa3dd62b9",
+   "verdict": "ignore",
+   "why": "Phone prices in India."
+  },
+  {
+   "id": "032f9d2587",
+   "verdict": "ignore",
+   "why": "Blood donations. Search noise."
+  },
+  {
+   "id": "e58f80141f",
+   "verdict": "ignore",
+   "why": "Stock commentary on the server maker HPE."
+  },
+  {
+   "id": "df72d2acc5",
+   "verdict": "ignore",
+   "why": "Same CXMT event as on watch in run 2026-12-29T0700Z."
+  },
+  {
+   "id": "47f80ac532",
+   "verdict": "ignore",
+   "why": "Water shortage in Mumbai. Search noise."
+  },
+  {
+   "id": "a2b0bfdabf",
+   "verdict": "ignore",
+   "why": "Stock commentary on Korean chip makers."
+  },
+  {
+   "id": "e34296b483",
+   "verdict": "ignore",
+   "why": "The headline names no company or event. Not opened, nothing to judge."
+  },
+  {
+   "id": "6e87946bba",
+   "verdict": "ignore",
+   "why": "Analyst rating for the Thai manufacturer CCET."
+  },
+  {
+   "id": "557d1d2196",
+   "verdict": "ignore",
+   "why": "Share price of Dixon."
+  },
+  {
+   "id": "e441b06c95",
+   "verdict": "ignore",
+   "why": "Share price of the Indian EMS provider Kaynes. No missing parts named in the headline."
+  },
+  {
+   "id": "2f1ae7d8c3",
+   "verdict": "ignore",
+   "why": "Stock comparison."
+  },
+  {
+   "id": "fd41bce30b",
+   "verdict": "ignore",
+   "why": "The headline names no company or event. Not opened, nothing to judge."
+  },
+  {
+   "id": "4bfd096f88",
+   "verdict": "ignore",
+   "why": "Share price of Dixon."
+  },
+  {
+   "id": "10c3936069",
+   "verdict": "ignore",
+   "why": "The Indian EMS provider Avalon expects about 30% growth, after 26 to 30% before. The article relies on results up to September, not a new event. It is still useful next to the Cyient DLM example: not every Indian EMS provider is cutting its forecast."
+  },
+  {
+   "id": "8044bb276e",
+   "verdict": "ignore",
+   "why": "Stock tips on Jabil."
+  }
+ ]
+}

@@ -1,0 +1,1019 @@
+{
+ "collected_at": "2026-12-31T07:03:12+00:00",
+ "sources": [
+  {
+   "source": "fedreg",
+   "fetched": 20,
+   "old": 19,
+   "seen": 1,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 0,
+   "new": 0,
+   "seconds": 0.5,
+   "error": null
+  },
+  {
+   "source": "electronicsweekly",
+   "fetched": 10,
+   "old": 0,
+   "seen": 3,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 0,
+   "new": 7,
+   "seconds": 0.4,
+   "error": null
+  },
+  {
+   "source": "eetimes",
+   "fetched": 10,
+   "old": 0,
+   "seen": 8,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 0,
+   "new": 2,
+   "seconds": 0.3,
+   "error": null
+  },
+  {
+   "source": "supplychaindive",
+   "fetched": 10,
+   "old": 0,
+   "seen": 10,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 0,
+   "new": 0,
+   "seconds": 0.2,
+   "error": null
+  },
+  {
+   "source": "digitimes",
+   "fetched": 54,
+   "old": 0,
+   "seen": 0,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 0,
+   "new": 54,
+   "seconds": 2.0,
+   "error": null
+  },
+  {
+   "source": "gnews-eol",
+   "fetched": 14,
+   "old": 0,
+   "seen": 9,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 0,
+   "new": 5,
+   "seconds": 0.5,
+   "error": null
+  },
+  {
+   "source": "gnews-shortage",
+   "fetched": 59,
+   "old": 0,
+   "seen": 40,
+   "duplicate": 1,
+   "baseline": 0,
+   "capped": 0,
+   "new": 18,
+   "seconds": 0.6,
+   "error": null
+  },
+  {
+   "source": "gnews-ems",
+   "fetched": 23,
+   "old": 0,
+   "seen": 14,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 0,
+   "new": 9,
+   "seconds": 0.4,
+   "error": null
+  },
+  {
+   "source": "gnews-compliance",
+   "fetched": 6,
+   "old": 0,
+   "seen": 6,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 0,
+   "new": 0,
+   "seconds": 0.3,
+   "error": null
+  },
+  {
+   "source": "calcuquote-news",
+   "fetched": 4,
+   "old": 2,
+   "seen": 2,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 0,
+   "new": 0,
+   "seconds": 0.3,
+   "error": null
+  },
+  {
+   "source": "calcuquote-blog",
+   "fetched": 152,
+   "old": 0,
+   "seen": 152,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 0,
+   "new": 0,
+   "seconds": 2.0,
+   "error": null
+  },
+  {
+   "source": "z2data-news",
+   "fetched": 100,
+   "old": 92,
+   "seen": 8,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 0,
+   "new": 0,
+   "seconds": 0.4,
+   "error": null
+  },
+  {
+   "source": "z2data-insights",
+   "fetched": 13,
+   "old": 0,
+   "seen": 13,
+   "duplicate": 0,
+   "baseline": 0,
+   "capped": 0,
+   "new": 0,
+   "seconds": 0.6,
+   "error": null
+  }
+ ],
+ "items": [
+  {
+   "id": "55b917e124",
+   "source": "electronicsweekly",
+   "topic": "industry",
+   "title": "Intel said to be looking at buying CPU startup Rosaic Labs",
+   "url": "https://www.electronicsweekly.com/news/business/intel-said-to-be-looking-at-buying-cpu-startup-rosaic-2026-12/",
+   "date": "2026-12-31",
+   "summary": "Six month-old Rosaic Labs is said to be in the acquisition sights of Intel, reports The Information. Its CEO is Amarjit Gill who has co-invested with Intel CEO Lip-Bu Tan. […] The post Intel said to be looking at buying CPU startup Rosaic Labs appeared first on Electronics Weekly ."
+  },
+  {
+   "id": "3c68be8ce1",
+   "source": "electronicsweekly",
+   "topic": "industry",
+   "title": "Huawei revenues hit $150bn",
+   "url": "https://www.electronicsweekly.com/news/business/huawei-revenues-hit-150bn-2026-12/",
+   "date": "2026-12-31",
+   "summary": "Huawei had sales of $150 billion in 2026 and is “off to a good start” on AI, according to Rotating Chairman Eric Xu (pictured), “Geopolitical uncertainty will keep the supply […] The post Huawei revenues hit $150bn appeared first on Electronics Weekly ."
+  },
+  {
+   "id": "7bb6fb7fb7",
+   "source": "electronicsweekly",
+   "topic": "industry",
+   "title": "TSMC bags up $9 of every $10 of 2026 foundry market growth",
+   "url": "https://www.electronicsweekly.com/news/business/tsmc-bags-up-9-of-every-10-of-2026-foundry-market-growth-2026-12/",
+   "date": "2026-12-31",
+   "summary": "Of every $10 added to Q4 foundry market sales, this year, almost $9 will go to TSMC, says Counterpoint Research. 2026 foundry sales are estimated at $236 billion and TSMC’s […] The post TSMC bags up $9 of every $10 of 2026 foundry market growth appeared first on Electronics Weekly ."
+  },
+  {
+   "id": "d5cf2a27e8",
+   "source": "electronicsweekly",
+   "topic": "industry",
+   "title": "Diamond interposers route heat away from processor hot spots",
+   "url": "https://www.electronicsweekly.com/news/business/diamond-interposers-2026-12/",
+   "date": "2026-12-31",
+   "summary": "Diamond Quanta, developer of the Adamantine Platform, will demonstrate its Adamantine Thermal diamond-glass interposer at CES 2027. The interposer is designed to route heat away from hot spots that can […] The post Diamond interposers route heat away from processor hot spots appeared first on Electronics Weekly ."
+  },
+  {
+   "id": "b409e08766",
+   "source": "electronicsweekly",
+   "topic": "industry",
+   "title": "OWC preps innovations for CES",
+   "url": "https://www.electronicsweekly.com/news/owc-preps-innovations-for-ces-2026-12/",
+   "date": "2026-12-31",
+   "summary": "Other World Computing (OWC) will present various innovations at the Pepcom Digital Experience! and/or ShowStoppers @CES events. OWC Atlas Dual Reader for CFexpress Type A & SD Card (pictured ) […] The post OWC preps innovations for CES appeared first on Electronics Weekly ."
+  },
+  {
+   "id": "216d5a7329",
+   "source": "electronicsweekly",
+   "topic": "industry",
+   "title": "A Kiss At Midnight",
+   "url": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/a-kiss-at-midnight-2026-12/",
+   "date": "2026-12-31",
+   "summary": "Thanks to Statista Consumer Insights, we have a pretty good idea of what Americans have planned for New Year’s Eve. Wishing friends and family a Happy New Year is the […] The post A Kiss At Midnight appeared first on Electronics Weekly ."
+  },
+  {
+   "id": "1782afb169",
+   "source": "electronicsweekly",
+   "topic": "industry",
+   "title": "New Year’s Resolutions",
+   "url": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/new-years-resolutions-2026-12/",
+   "date": "2026-12-30",
+   "summary": "Saving more money tops the list of New Year Resolutions for Americans according to a Statista Consumer Survey. Saving more money – at 46% – is closely followed by eating […] The post New Year’s Resolutions appeared first on Electronics Weekly ."
+  },
+  {
+   "id": "d275abddea",
+   "source": "eetimes",
+   "topic": "industry",
+   "title": "Can GlobalFoundries Take European-Developed FDX to North America?",
+   "url": "https://www.eetimes.com/can-globalfoundries-take-european-developed-fdx-to-north-america/",
+   "date": "2026-12-30",
+   "summary": "FDX Fusion could find its first North American markets outside physical AI, while raising new questions about European value capture. The post Can GlobalFoundries Take European-Developed FDX to North America? appeared first on EE Times ."
+  },
+  {
+   "id": "576bfac709",
+   "source": "eetimes",
+   "topic": "industry",
+   "title": "Barcelona Researchers Press for Sovereign RISC-V Supercomputers",
+   "url": "https://www.eetimes.com/barcelona-researchers-press-for-sovereign-risc-v-supercomputers/",
+   "date": "2026-12-30",
+   "summary": "BSC researchers push for sovereign European RISC-V supercomputers, unveiling the Sargantana 4.0 processor and a silicon development pipeline. The post Barcelona Researchers Press for Sovereign RISC-V Supercomputers appeared first on EE Times ."
+  },
+  {
+   "id": "1ebb13e022",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Delta Electronics founder and honorary chairman Bruce Cheng dies",
+   "url": "https://www.digitimes.com/news/a20261231VL225/delta-electronics-chairman-2024-2012-management.html",
+   "date": "2026-12-31",
+   "summary": "Delta Electronics announced on December 31 that Bruce C.H. Cheng, its founder, honorary chairman and a sitting board director, has died."
+  },
+  {
+   "id": "d4c44b3876",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "AWS hikes Nvidia B200 reservation rates by 10%",
+   "url": "https://www.digitimes.com/news/a20261231VL220/aws-amazon-nvidia-2027-cost.html",
+   "date": "2026-12-31",
+   "summary": "Amazon Web Services (AWS) will raise the cost of reserving Nvidia's B200 artificial intelligence (AI) chips by about 10% on January 7, 2027, marking the fifth recorded price increase since the instances launched in May 2025. The new rate is nearly double what AWS charged less than two years ago."
+  },
+  {
+   "id": "48728e9e6e",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "SMIC-backed fund invests in former ASML employee's lithography startup",
+   "url": "https://www.digitimes.com/news/a20261231PD223/equipment-asml-wafer-duv-materials.html",
+   "date": "2026-12-31",
+   "summary": "The US is tightening export controls on semiconductor equipment to China. The Export Controls Modernization Act, passed by Congress and expected to become law on January 1, 2027, would extend restrictions to the servicing of equipment already installed in China. This is adding pressure on Chinese wafer manufacturers to develop domestic equipment."
+  },
+  {
+   "id": "852174151a",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Samsung, SK Hynix could gain an edge in the 3D DRAM race",
+   "url": "https://www.digitimes.com/news/a20261231VL219/dram-samsung-sk-hynix-3d-hbm.html",
+   "date": "2026-12-31",
+   "summary": "Samsung Electronics and SK Hynix are ahead in developing oxide transistors that could underpin a new generation of memory chips, with the first 3D DRAM featuring vertically stacked memory cells expected to emerge around 2029, according to Counterpoint Research."
+  },
+  {
+   "id": "1a9578a896",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "US chip curbs threaten to disrupt China's fab operations",
+   "url": "https://www.digitimes.com/news/a20261231VL217/chipmakers-equipment-production-expansion-2026.html",
+   "date": "2026-12-31",
+   "summary": "Chinese chipmakers could face higher production costs, lower yields, and delays to expansion plans as the US moves to restrict access to spare parts and technical support for equipment already installed in their factories."
+  },
+  {
+   "id": "b1e50892c7",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "What our most-read chip stories of 2026 say about 2027",
+   "url": "https://www.digitimes.com/news/a20261231VL218/2026-2027-chips-nvidia.html",
+   "date": "2026-12-31",
+   "summary": "For most of 2026, DIGITIMES readers wanted to know who could build enough AI chips. The year's final weeks raised a harder question for 2027: who will be allowed to buy them, and who will pay?"
+  },
+  {
+   "id": "b84f301908",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "AI's push into personal computing risks pricing out the mass market",
+   "url": "https://www.digitimes.com/news/a20261231VL211/2026-market-demand-data-pc.html",
+   "date": "2026-12-31",
+   "summary": "Throughout 2026, the semiconductor industry has increasingly confronted the economic repercussions of its accelerating pursuit of AI innovation. As demand for powerful AI architectures fuels an ecosystem increasingly oriented toward high-value infrastructure projects, the resulting shifts in supply chain dynamics are redefining manufacturing priorities and ultimately reshaping how scarce resources"
+  },
+  {
+   "id": "b180768d09",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "OpenAI won't rule out building its own chip fab",
+   "url": "https://www.digitimes.com/news/a20261231VL214/openai-plant-2026-cost-broadcom.html",
+   "date": "2026-12-31",
+   "summary": "OpenAI has not ruled out building its own semiconductor fabrication plant as the ChatGPT maker expands its custom artificial intelligence (AI) chip program and seeks greater control over the supply and cost of computing power."
+  },
+  {
+   "id": "dffe973828",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "CXMT backs plasma light-source developer as Huawei explores DUV multipatterning",
+   "url": "https://www.digitimes.com/news/a20261231PD220/cxmt-huawei-duv-technology-advanced-process.html",
+   "date": "2026-12-31",
+   "summary": "China's semiconductor companies are extending their pursuit of advanced process technology from chip manufacturing to exposure equipment. Chinese DRAM maker CXMT has taken a stake in Hangzhou Yunqi Jiyao Technology, described in public information as a developer of compact plasma light sources, while Huawei's 2022 metal-interconnect patent application has drawn renewed attention over its potential"
+  },
+  {
+   "id": "e3c4c0f6b5",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Naver's dream of a Korean financial platform giant collapses as regulator blocks Dunamu deal",
+   "url": "https://www.digitimes.com/news/a20261231PD222/naver-finance-market-merger-online.html",
+   "date": "2026-12-31",
+   "summary": "South Korean internet giant Naver's plan to consolidate its digital finance businesses has suffered a major setback. The Korea Fair Trade Commission (KFTC) has blocked the merger of Naver Financial, which runs mobile payment platform Naver Pay, with Dunamu, operator of cryptocurrency exchange Upbit. The regulator's main concern was that combining the two market leaders would squeeze out existing c"
+  },
+  {
+   "id": "1db41c3f6b",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Fujitsu plans JPY300 billion quantum computing investment, seeks government help to build demand",
+   "url": "https://www.digitimes.com/news/a20261231VL206/fujitsu-government-quantum-computing-investment-demand.html",
+   "date": "2026-12-31",
+   "summary": "Fujitsu plans to invest about JPY300 billion (US$1.85 billion) in quantum computing over five years, betting on domestically developed machines while asking the Japanese government to help create a market whose business value remains hard for customers to judge."
+  },
+  {
+   "id": "3a008aba28",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Xiaomi unveils Robotics-2 robot model, plans open-source release after 20-hour factory run",
+   "url": "https://www.digitimes.com/news/a20261231VL213/xiaomi-robot-data-training.html",
+   "date": "2026-12-31",
+   "summary": "Xiaomi plans to open-source a new robot foundation model that it says can learn complex tasks from less than two hours of training data each, giving outside developers access to technology the company is already testing in its electric vehicle (EV) plant."
+  },
+  {
+   "id": "ab1197eeac",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Shanghai aims to nearly triple AI computing capacity to 500 EFLOPS by 2030",
+   "url": "https://www.digitimes.com/news/a20261231VL205/shanghai-capacity-2030-chips-2026.html",
+   "date": "2026-12-31",
+   "summary": "Shanghai plans to nearly triple its AI computing capacity by 2030 and increase the share of domestically developed AI chips in use, even as power supply and low utilization have emerged as constraints on AI computing centers in China."
+  },
+  {
+   "id": "a3d97cadca",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "China's chip, OLED and phone makers gain scale but still trail at the high end",
+   "url": "https://www.digitimes.com/news/a20261231PD213/apple-chips-samsung-2026-equipment.html",
+   "date": "2026-12-31",
+   "summary": "Chinese suppliers of memory chips and OLED panels gained a bigger role in the global electronics supply chain in 2026. Still, low yields, limited access to advanced equipment, and gaps in high-end orders show that added capacity has yet to bring technological parity."
+  },
+  {
+   "id": "47e4caf51d",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Chinese wafer maker plans second 12-inch plant in six months as AI squeezes supply",
+   "url": "https://www.digitimes.com/news/a20261231VL207/tcl-12-inch-wafer-capacity-expansion.html",
+   "date": "2026-12-31",
+   "summary": "TCL Zhonghuan plans to invest about CNY8.2 billion (US$1.23 billion) in a 12-inch silicon wafer base in Hefei, its second major 12-inch project in less than six months, as chipmakers' expansion and AI-related demand tighten wafer supply."
+  },
+  {
+   "id": "4d8798052b",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Xi'an ESWIN's 12-inch wafer expansion rattles South Korean chip suppliers",
+   "url": "https://www.digitimes.com/news/a20261231PD212/expansion-12-inch-capacity-investment-materials.html",
+   "date": "2026-12-31",
+   "summary": "Xi'an ESWIN Material Technology plans two silicon wafer projects in Wuhan and Hefei with a combined investment of CNY15.7 billion (about US$2.35 billion), a build-out that could raise its total capacity above 3 million 12-inch wafers a month and intensify global competition."
+  },
+  {
+   "id": "48270438d5",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Apple patent suit over DB HiTek-developed image sensor technology on hold pending US review",
+   "url": "https://www.digitimes.com/news/a20261231VL204/patent-apple-sensor-technology-iphone.html",
+   "date": "2026-12-31",
+   "summary": "A US patent case targeting Apple's iPhone and other devices with image sensor technology originally developed by South Korean foundry DB HiTek is on hold while the US Patent and Trademark Office (USPTO) reviews whether the patents should remain valid."
+  },
+  {
+   "id": "b9e7eae6d7",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "BIS rules slow server demand; Apaq sees orders pushed back to at least first quarter of 2027",
+   "url": "https://www.digitimes.com/news/a20261231PD214/2027-demand-capacitor-apaq-technology-revenue.html",
+   "date": "2026-12-31",
+   "summary": "Solid-state capacitor maker Apaq Technology expects fourth-quarter 2026 revenue to fall 20% from the third quarter as server demand slows sharply. It blamed new rules from the US Department of Commerce's Bureau of Industry and Security (BIS) and mismatched component supplies, with some parts short while others are plentiful."
+  },
+  {
+   "id": "3df4e27dd2",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "SpaceX-Anthropic rift over Grok puts US$120.5 billion Nvidia GPU deal in focus",
+   "url": "https://www.digitimes.com/news/a20261231VL203/anthropic-spacex-nvidia-capacity-tesla.html",
+   "date": "2026-12-31",
+   "summary": "A dispute over SpaceX's use of Anthropic's AI models to train its Grok chatbot has drawn attention to a far larger tie between the two companies: a contract worth up to US$120.5 billion for computing capacity powered by Nvidia GPUs, which either side can cancel with notice from early 2027."
+  },
+  {
+   "id": "d393c3cf33",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Taiwan approves Nvidia's NT$1.5 billion office development funding",
+   "url": "https://www.digitimes.com/news/a20261231VL202/taiwan-nvidia-moea-investment-commercial.html",
+   "date": "2026-12-31",
+   "summary": "Taiwan's Ministry of Economic Affairs (MOEA) on December 30 approved Nvidia's plan to put NT$1.5 billion (US$45.38 million) into its Taiwan subsidiary for a commercial office project, as local electronics makers won clearance to expand server production in the US and Vietnam."
+  },
+  {
+   "id": "ba921d3ea5",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Inpaq taps AI HBM market with specialized inductors, eyes four growth engines in 2027",
+   "url": "https://www.digitimes.com/news/a20261231PD217/inpaq-growth-hbm-component-2027.html",
+   "date": "2026-12-31",
+   "summary": "Inpaq Technology, a Taiwanese maker of antennas and magnetic components affiliated with Walsin Technology, expects revenue to grow by double digits in 2027. It is counting on four markets: AI servers and high-bandwidth memory (HBM), low Earth orbit (LEO) satellites, automotive electronics and drones."
+  },
+  {
+   "id": "f793688670",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "China's AI developers grow more dependent on Huawei chips as other supply routes narrow",
+   "url": "https://www.digitimes.com/news/a20261231PD218/huawei-chips-nvidia-deepseek-2026.html",
+   "date": "2026-12-31",
+   "summary": "Huawei's Ascend chips have shifted from a backup plan to the main choice for many Chinese AI model developers, as two of their usual sources of advanced computing power narrowed at almost the same time in late 2026."
+  },
+  {
+   "id": "92374431c9",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Intel CEO turns to startup model to speed up CPU development as RosaicLabs link emerges",
+   "url": "https://www.digitimes.com/news/a20261231VL201/intel-ceo-startup-cpu-amd.html",
+   "date": "2026-12-31",
+   "summary": "Intel CEO Lip-Bu Tan wants an outside team to help the company develop CPUs faster and regain ground lost to AMD, an approach that could lead to acquiring a startup run by one of his longtime co-investors."
+  },
+  {
+   "id": "ed6382cb1a",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "SK Hynix plans KRW9.31 trillion DUV scanner purchase from ASML for memory production",
+   "url": "https://www.digitimes.com/news/a20261231VL200/sk-hynix-duv-asml-production-equipment.html",
+   "date": "2026-12-31",
+   "summary": "SK Hynix plans to spend about KRW9.31 trillion (US$6.99 billion) on deep ultraviolet (DUV) scanners from ASML and related equipment to support memory chip production, an outlay equal to 5.3% of its total assets at the end of 2025, with deliveries scheduled to run until the end of 2028."
+  },
+  {
+   "id": "8ba9e054f3",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Commentary: Taiwan's IC design industry slips to third globally; can ASICs win back second place by 2030?",
+   "url": "https://www.digitimes.com/news/a20261231PD216/taiwan-ic-design-2030-asic-2026.html",
+   "date": "2026-12-31",
+   "summary": "Minister of Economic Affairs Ming-hsin Kung acknowledged recently that China has overtaken Taiwan's IC design industry, pushing Taiwan from second to third in the global rankings. The ministry aims to win back second place by 2030. Kung said the industry's immediate challenge is not whether to build plants in the US but how to compete with China. He named application-specific chips (ASICs) as a pr"
+  },
+  {
+   "id": "a6ef8bbb88",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Battery module makers face triple headwinds as China scraps export tax rebates",
+   "url": "https://www.digitimes.com/news/a20261231PD215/price-electronics-cobalt-2026-demand.html",
+   "date": "2026-12-31",
+   "summary": "Battery industry sources have identified three emerging headwinds: weakening consumer electronics demand in the second half of 2026, cobalt price volatility following export restrictions imposed by the Democratic Republic of the Congo (DRC), and the phaseout of China's battery export tax rebates."
+  },
+  {
+   "id": "8d49e84294",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Dynamic Holding to invest US$1 billion in second-phase PCB Thailand expansion",
+   "url": "https://www.digitimes.com/news/a20261231PD200/pcb-dynamic-expansion-2027-high-end.html",
+   "date": "2026-12-31",
+   "summary": "Taiwan-based printed circuit board (PCB) manufacturer Dynamic Holding will invest CNY7.04 billion (US$1.06 billion) in a second-phase expansion of its high-end PCB facilities in Thailand, covering the P6 and P7 plants and a precision drilling center, to expand capacity for high-layer-count PCBs and advanced high-density interconnect (HDI) products used in AI servers and storage devices. The new ca"
+  },
+  {
+   "id": "d72c83bb9b",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "BBU, CBU connectors become standard, boosting CviLux power connector demand",
+   "url": "https://www.digitimes.com/news/a20261230PD242/connector-cvilux-demand-revenue-supplier.html",
+   "date": "2026-12-31",
+   "summary": "Taiwanese connector and cable assembly supplier CviLux is benefiting from higher power requirements for AI server power supply units (PSUs), as well as the gradual adoption of backup power systems as standard equipment, driving up demand for board-level power connectors."
+  },
+  {
+   "id": "1c94c0a149",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Samsung SDI to buy out Stellantis in US battery venture for US$812 million",
+   "url": "https://www.digitimes.com/news/a20261231PD201/samsung-sdi-stellantis-production-joint-venture-market.html",
+   "date": "2026-12-30",
+   "summary": "Samsung SDI will acquire Stellantis' entire 49% stake in its US battery joint venture, StarPlus Energy (SPE), for about US$812 million, giving the South Korean battery maker its second wholly owned manufacturing base in North America. It bought out General Motors (GM) in August 2026."
+  },
+  {
+   "id": "1b24d82ab1",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "HBM demand for AI server ASICs to reach 35 times 2024 level by 2028, Counterpoint says",
+   "url": "https://www.digitimes.com/news/a20261231PD202/demand-hbm-capacity-2028-ai-inference.html",
+   "date": "2026-12-30",
+   "summary": "Demand for high-bandwidth memory (HBM) used in application-specific integrated circuits (ASICs) for AI servers is expected to reach about 35 times its 2024 level by 2028, measured in bits, according to Counterpoint Research. As AI inference grows, competition in the HBM market is expected to shift gradually from data transfer speed to memory capacity."
+  },
+  {
+   "id": "d48bd96e9b",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Taiwan sees openings as auto supply chain profits split in two",
+   "url": "https://www.digitimes.com/news/a20261231PD207/supply-chain-automotive-supply-chain-technology-software-automotive.html",
+   "date": "2026-12-30",
+   "summary": "Profits in the global auto supply chain are splitting in two. Traditional parts makers are expected to earn an average margin of just 4.5% in 2026, compared with 37.2% for battery, semiconductor, and software suppliers. As vehicles become more electric and software-defined, the divide is creating openings for Taiwan, with its strengths in chips and information and communications technology (ICT) m"
+  },
+  {
+   "id": "de5db04d1a",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "IEI strengthens cybersecurity for global markets as EU CRA takes effect",
+   "url": "https://www.digitimes.com/news/a20261230PD228/iei-integration-ipc-development-cybersecurity.html",
+   "date": "2026-12-30",
+   "summary": "Industrial PC (IPC) maker IEI Integration recently passed an independent assessment by DEKRA and obtained IEC 62443-4-1 international certification, confirming that its secure product development process meets international standards. The company said the move responds to growing cybersecurity requirements from equipment manufacturers and system integrators while advancing its compliance preparati"
+  },
+  {
+   "id": "e56316a74a",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Taiwan heads for fastest growth in 48 years, but only 5.9% of surveyed SMEs are in high-tech supply chains",
+   "url": "https://www.digitimes.com/news/a20261231PD204/taiwan-2026-economic-growth-forecast-gdp.html",
+   "date": "2026-12-30",
+   "summary": "Taiwan's economy is forecast to grow 13.28% in 2026, the fastest pace in 48 years, yet few of its smaller companies are part of the high-tech supply chains. Only 5.9% of small and medium-sized enterprises (SMEs) surveyed for a government white paper take part in them, directly or indirectly."
+  },
+  {
+   "id": "dee4c06248",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "From auto powerhouse to AI server arsenal: How Mexico is cashing in on the US-China supply chain shift",
+   "url": "https://www.digitimes.com/news/a20261230PD235/mexico-supply-chain-2026-exports-economy.html",
+   "date": "2026-12-30",
+   "summary": "As the US and China compete for AI supremacy, Mexico has become a textbook case of a country turning the global AI boom to its own advantage. From January to October 2026, Mexico's exports to the US hit a record US$600 billion, up nearly a third from the same period in 2025. A key driver has been local factories assembling Asian-made components into servers and shipping them to the US."
+  },
+  {
+   "id": "c363b25bb8",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Jensen Huang faces uphill battle ahead of CES as Nvidia customers reportedly shift orders to rivals",
+   "url": "https://www.digitimes.com/news/a20261230PD237/nvidia-jensen-huang-ces-ceo-google.html",
+   "date": "2026-12-30",
+   "summary": "A month after returning as Nvidia's CEO, Jensen Huang is dealing with escalating political trouble in Washington and growing competitive pressure involving some of the company's biggest customers. As Huang prepares to take the stage at CES in January 2027, some Nvidia customers are reportedly weighing rival products, with alternatives from Google and AMD drawing more serious consideration."
+  },
+  {
+   "id": "393fc6bfba",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Samsung rolls out in-house AI agent SPICA to automate office work",
+   "url": "https://www.digitimes.com/news/a20261231PD205/samsung-security-genai-data-information-security.html",
+   "date": "2026-12-30",
+   "summary": "Samsung Electronics has begun giving employees its own AI agent for office work, moving its internal AI use beyond content generation and toward workflow automation. SPICA, short for Samsung Productive Intelligent Co-work Agent, can operate computers and web applications directly to handle repetitive administrative tasks."
+  },
+  {
+   "id": "9fcced7990",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "US curbs on China's advanced packaging hinge on foreign suppliers",
+   "url": "https://www.digitimes.com/news/a20261230PD241/packaging-equipment-2026.html",
+   "date": "2026-12-30",
+   "summary": "The US Congress passed the Export Controls Modernization Act of 2026 on December 21, incorporating provisions of the Multilateral Alignment of Technology Controls on Hardware (MATCH) Act. The legislation explicitly includes advanced packaging equipment such as through-silicon via (TSV) deposition and etching, hybrid bonding, and thermocompression bonding (TCB) systems in a statutory review of crit"
+  },
+  {
+   "id": "b8171ccfbc",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Gemini code stolen from Google test environment as FBI reportedly investigates",
+   "url": "https://www.digitimes.com/news/a20261230PD238/google-gemini-testing-cybersecurity-2026.html",
+   "date": "2026-12-30",
+   "summary": "Google said an attacker breached a standalone cloud testing environment hosting Gemini models on December 24 and 25, 2026, exploiting a vulnerability involving an employee credential to steal copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon. The company said it has found no signs of model tampering or unauthorized access to customer, user, or training data so far."
+  },
+  {
+   "id": "9a7b062e72",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "ChipMOS secures NT$24 billion syndicated loan to accelerate AI memory packaging, testing expansion",
+   "url": "https://www.digitimes.com/news/a20261230PD239/testing-chipmos-loan-packaging-ic-packaging.html",
+   "date": "2026-12-30",
+   "summary": "IC packaging and testing services provider ChipMOS Technologies has announced the signing of a seven-year syndicated loan agreement worth NT$24 billion (about US$727 million) with eight financial institutions, including Taiwan Cooperative Bank."
+  },
+  {
+   "id": "ddea403542",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Taiwan Mobile, Itochu sign MOU to target Japan, Southeast Asia ICT markets",
+   "url": "https://www.digitimes.com/news/a20261230PD240/twm-asia-alliance-systex-partnership.html",
+   "date": "2026-12-30",
+   "summary": "Taiwan Mobile (TWM) announced on December 30 that it has signed a memorandum of understanding (MOU) with Japanese trading house Itochu to form a strategic alliance. The partnership will expand cross-border ICT services in Japan, Southeast Asia, and the US, while exploring opportunities in the circular economy."
+  },
+  {
+   "id": "90377722c0",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "AI fuels a US$109 billion foundry boom, yet TSMC's grip on the industry only tightens",
+   "url": "https://www.digitimes.com/news/a20261230VL209/tsmc-manufacturing-revenue-commercial-industrial.html",
+   "date": "2026-12-30",
+   "summary": "The advent of the AI boom has propelled the semiconductor industry forward through an increasingly diversified set of technological requirements, reshaping the competitive dynamics of the global technology landscape beyond the conventional parameters of advanced-node manufacturing."
+  },
+  {
+   "id": "51ff1b50fd",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "South Korea to deploy homegrown security AI early as cyberattacks spread",
+   "url": "https://www.digitimes.com/news/a20261231PD206/cybersecurity-government-infrastructure-manufacturing-2027.html",
+   "date": "2026-12-30",
+   "summary": "South Korea will deploy a homegrown AI model built for cybersecurity in January 2027, earlier than planned, as AI-driven attacks spread quickly across finance, telecommunications and manufacturing. The government also wants to move faster on post-quantum cryptography (PQC), having already brought its transition target forward by four years."
+  },
+  {
+   "id": "94dd9d2172",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "AI adoption boosts productivity in Taiwan's traditional manufacturing SMEs",
+   "url": "https://www.digitimes.com/news/a20261230PD234/adoption-manufacturing-taiwan-net-zero-moea.html",
+   "date": "2026-12-30",
+   "summary": "The Small and Medium Enterprise and Startup Administration (SMESA) of the Ministry of Economic Affairs (MOEA) invited companies on December 29 to share their hands-on experience with smart manufacturing and AI applications. At the event, companies noted that AI forecasting and smart manufacturing have helped shorten production time, lower costs, and significantly improve yield, while adaptive cont"
+  },
+  {
+   "id": "4b84d923d3",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "South Korea's 2027 auto output may fall as overseas production pressures supply chain",
+   "url": "https://www.digitimes.com/news/a20261230PD233/2027-production-demand-supply-chain-exports.html",
+   "date": "2026-12-30",
+   "summary": "Global vehicle demand is expected to return to growth in 2027, but stronger localization requirements and production-line adjustments may drive simultaneous declines in South Korea's auto exports and production. The Korea Automobile & Mobility Association (KAMA) forecasts South Korean vehicle output will fall to 4.05 million units in 2027, making it critical for the country's auto parts supply cha"
+  },
+  {
+   "id": "7680c59cf1",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "ASIC outlook steadier as cloud AI returns to fundamentals in 2027",
+   "url": "https://www.digitimes.com/news/a20261230PD230/cloud-ai-2027-asic-market-2026.html",
+   "date": "2026-12-30",
+   "summary": "The cloud AI market faces mounting uncertainty at the end of 2026, including a new US chip-control law due to be enacted without the president's signature on January 1, 2027, tighter financing conditions for emerging cloud providers, or neoclouds, and upheaval in Nvidia's management. Still, the chip industry generally expects cloud AI to return to demand fundamentals in 2027, with ASICs looking mo"
+  },
+  {
+   "id": "a2ff151108",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Huawei to double AI chip shipments in 2027, but China may not have the memory",
+   "url": "https://www.digitimes.com/news/a20261230VL212/huawei-2027-ai-chip-business-chips.html",
+   "date": "2026-12-30",
+   "summary": "Huawei has rebuilt its business to a size it has never reached before. Its next stage of growth depends on something it cannot simply will into existence: enough advanced chips and memory to meet China's demand for AI computing."
+  },
+  {
+   "id": "ef9e741ff0",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Samsung's chip boom fuels bonus dispute",
+   "url": "https://www.digitimes.com/news/a20261230VL217/samsung-2027-labor-chairman-operating-profit.html",
+   "date": "2026-12-30",
+   "summary": "Samsung Electronics is heading into 2027 wage negotiations with its labor unions divided over bonuses for semiconductor workers, as chairman Jay Y. Lee reportedly plans to meet chip employees on the first working day of the year."
+  },
+  {
+   "id": "0603ce6151",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Taiwan EV sales near 50,000 in record year on Tesla surge",
+   "url": "https://www.digitimes.com/news/a20261231PD208/2026-taiwan-tesla-sales-bev.html",
+   "date": "2026-12-30",
+   "summary": "Taiwan's battery electric vehicle (BEV) sales are on track for a record 2026 and could top 50,000 units, helped by a year-end rush of Tesla deliveries. BEVs have already passed 10% of the new-car market."
+  },
+  {
+   "id": "a65180015d",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "North American auto supply chain braces for more turmoil in 2027",
+   "url": "https://www.digitimes.com/news/a20261230PD221/north-america-automotive-supply-chain-2027-automakers-supply-chain.html",
+   "date": "2026-12-30",
+   "summary": "North America's automotive supply chain faced a series of policy and cost shocks in 2026. Four major automakers scaled back their battery electric vehicle (BEV) plans, recording more than US$70 billion in losses and impairment charges, while the US Congress recently passed legislation that would keep Chinese automakers out of the US market until at least 2042."
+  },
+  {
+   "id": "9237402e2a",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "China catches up to South Korea in 8.6G OLED mass production, KDIA says",
+   "url": "https://www.digitimes.com/news/a20261230PD216/oled-panel-display-exports-production-2027.html",
+   "date": "2026-12-30",
+   "summary": "South Korea's display exports are projected to grow 3.3% in 2027, helped by demand for higher-value OLED panels for foldable smartphones, IT products and vehicles, even as the global display market is expected to remain largely flat amid rising semiconductor prices and weakening demand for midrange and lower-end smartphones. However, South Korea's competitive advantage is under pressure as China a"
+  },
+  {
+   "id": "52777eb046",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Grid operators turn to AI and optimization software to ease transmission bottlenecks",
+   "url": "https://www.digitimes.com/news/a20261231PD210/transmission-electricity-capacity-demand-management.html",
+   "date": "2026-12-30",
+   "summary": "Power companies are turning to AI and optimization software to get more out of existing grids, as the AI era exposes a problem beyond generation shortages: transmission bottlenecks that keep electricity from reaching users. New transmission lines and substations take a long time to build."
+  },
+  {
+   "id": "fb25cde1d7",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Nissan's sales may fall below 3 million as HEV, EV battles spur alliance",
+   "url": "https://www.digitimes.com/news/a20261231PD209/nissan-sales-alliance-2026-market-capitalization.html",
+   "date": "2026-12-30",
+   "summary": "Nissan Motor Co. shares fell nearly 31% in 2026, their worst year in almost two decades, as losses mounted and investors grew concerned that CEO Ivan Espinosa's plan to return the automaker to profit by shrinking it may not go far enough, Bloomberg reported."
+  },
+  {
+   "id": "44846e95ea",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Column: Why Taiwan's new PFAS rules could put chipmaking trade secrets at risk",
+   "url": "https://www.digitimes.com/news/a20261229PD207/taiwan-materials-data.html",
+   "date": "2026-12-30",
+   "summary": "Taiwan plans to place 169 per- and polyfluoroalkyl substances (PFAS) under new reporting rules from January 1, 2027, a move that will test how far the semiconductor supply chain can open its chemical data to regulators without exposing suppliers' formulations."
+  },
+  {
+   "id": "47fbd4d49d",
+   "source": "digitimes",
+   "topic": "components",
+   "title": "Notebooks built Taiwan battery maker Celxpert, but its comeback rides on drones and AI servers",
+   "url": "https://www.digitimes.com/news/a20261230PD222/celxpert-2026-shipments-taiwan-revenue.html",
+   "date": "2026-12-30",
+   "summary": "A sharp fall in notebook shipments in the second half of 2026, with little momentum in sight, is driving component suppliers to look elsewhere for growth. Among them is Celxpert, a Taiwanese battery module maker with 28 years in the business, which is moving into drones and battery backup units (BBUs) for AI servers. President Lin Tsai-fu expects notebook-led 3C products to shrink from 47% of reve"
+  },
+  {
+   "id": "8bcbe53798",
+   "source": "gnews-eol",
+   "topic": "end of life",
+   "title": "Myant launches Myant DTX, the world’s first foundry to make every textile intelligent - The Courier-Journal",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSUE3RnpGNHVSVV9jV3VzVVB3RGJtNmpFVV8zOGp3WjNHNDRaWkdWalVFTC1DWEVaNHdOT05SWFBzS0dKdjYzOHVseGxPYVdBWV8yTXd4ZFRKOU9BLU03SU4zTmE2eGZKSWFOZFIxYXZKbGxxR19wdEhYT2F3UGM5MDdrdVNvMmxWd3BydEVsWnVpNDlQNTRxMkgxSmlaaU5ocGp0dGlyV1hqNVN4VklOTTBiLXBzU3o5am1yUENDQ25hcUJiWno2bVJlXzZRV0txdEMxeGNjS0xrN28?oc=5",
+   "date": "2026-12-30",
+   "summary": "Myant launches Myant DTX, the world’s first foundry to make every textile intelligent The Courier-Journal"
+  },
+  {
+   "id": "f2ea68a6fc",
+   "source": "gnews-eol",
+   "topic": "end of life",
+   "title": "Review Maps Environmental Costs Across Point-of-Care Diagnostic Designs - Bioengineer.org",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOU3Q2eVcyb0lwX0REdHE1VVU4Y1RZR1kyMldjQ29JY0NKbkVrUXBlbE1wTTJqVVo0VnVubDN0Q2xxc2VMSGtpR0hWaUhnX0lsYjMxQVpfM01tX0hMOVoyRkhsWHhsODJnXzB4YXl1R0NZZUFWTGVGelFKQVQzQnIzTmpHMkkzRXo3aFljSWNJczZiWDlTLWFFR1BVNFo?oc=5",
+   "date": "2026-12-30",
+   "summary": "Review Maps Environmental Costs Across Point-of-Care Diagnostic Designs Bioengineer.org"
+  },
+  {
+   "id": "c8f28947fd",
+   "source": "gnews-eol",
+   "topic": "end of life",
+   "title": "Semiconductor Hubs Gyeonggi, North Chungcheong See Income Rise but Local Spending Fall - 국민일보",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rWnN1VXhoMXhNZGxwZG9nUXZBVFp1b3ctREQ1VmxEYlJvLUJ3Vmdzd0pNeXZwNlJ6TkNvdjQtS0FSV1V1eTlFWTRCNEdBbFdGZWVIUTNsMkFjTnJl?oc=5",
+   "date": "2026-12-29",
+   "summary": "Semiconductor Hubs Gyeonggi, North Chungcheong See Income Rise but Local Spending Fall 국민일보"
+  },
+  {
+   "id": "95aa9a955e",
+   "source": "gnews-eol",
+   "topic": "end of life",
+   "title": "Electronic Components Market Size, Share | Report [2035] - Market Research Future",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWHZqYy1Rb1J1aWR1eTF5TkV5b3hWQTd4WkN5OW1Fdk5CWU9XTjFYMU5HeFhpMTFDOUY5ZHRUQ3E1UFVsQ2pqUUtYbVhHUlJSbFU4ZU5GbEVldUpZSl8xc2VxR2oybWJGVXNRLW9pVFRkS1Y4MklxajhKWWRzOFQ0bk9pZEVRZw?oc=5",
+   "date": "2026-12-26",
+   "summary": "Electronic Components Market Size, Share | Report [2035] Market Research Future"
+  },
+  {
+   "id": "c7df7c76b2",
+   "source": "gnews-eol",
+   "topic": "end of life",
+   "title": "Why Counterfeit Risk Keeps Human Buyers in the Loop of AI-Powered Electronics Procurement - AsiaTechDaily",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNU3VqNHRoRXlETXcybzRDaVBHTGx4MWdMbHhNYk02QzB2NmRINExsOEpER2JfR29KLUxQMllzVmxZc3dCM0RpUmpwWEFBNHRPdHlQbV84VlFoTUQ1TlZBbmR4SkE2b3NqUGVrM3N2alE1QkdfTmRJUlo0ZUNVQkctdUdiczc4clpjd3E3akxKdXNwYy1nNkljdDhJR2ZOdEluN1lyVVZLVjdQdw?oc=5",
+   "date": "2026-12-25",
+   "summary": "Why Counterfeit Risk Keeps Human Buyers in the Loop of AI-Powered Electronics Procurement AsiaTechDaily"
+  },
+  {
+   "id": "db9b37c6a6",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "DRAM Supply Shortage! Apple Willing to Pay 30% Procurement Premium to Samsung; SK Hynix Also Planning Price Increases - 富途牛牛",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcnBMS0F6QmdVWktCVW5oNVFsQzNzSUdvM0NFZUQtUFVVTlExT2JCREN3STE5NlJGN0xOa2tjalVMZ0s0WE5DNGRWOWlrRWcyWXRsMjd4QXI1c3UxcV9ibjBLSzBOeW9mSlVoTXFxaU50RFhOSTBxWGhLRDRuT3RmWGpxYXVSdVVlOHptQktVMlFfN1ozS19XNk41YXNlYXFUYlFJQWQ3RTlCSUU?oc=5",
+   "date": "2026-12-31",
+   "summary": "DRAM Supply Shortage! Apple Willing to Pay 30% Procurement Premium to Samsung; SK Hynix Also Planning Price Increases 富途牛牛"
+  },
+  {
+   "id": "9dc5896e47",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "Korean Power Equipment Makers Set for 4 Trillion Won Profit as US Transformer Boom Persists - Businesskorea",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ITFBxSUpwSG9yZC1UMjd6cWxxejVEc0lGZDBCVTZWN3RVcE5lbkFKYi1velpTZG5vQmRJNy1YUG5qLU0wTjhVUWpESXNQQld6WkN2ODZZQTZYbDZJaGJSVXd0dmxNdzM0Mkdvb0NQNXBYSEtu?oc=5",
+   "date": "2026-12-31",
+   "summary": "Korean Power Equipment Makers Set for 4 Trillion Won Profit as US Transformer Boom Persists Businesskorea"
+  },
+  {
+   "id": "62ed41b3b3",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "Broadband Fiber Amplifiers Market Growth to 2035 Supported by Demand for Multi-Wavelength Optical Coverage - IndexBox",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcWxIR0pBa3ZiWERYN3NaY3RVU08yRkFibkV0dFN4UFZkUWM4YlF0eXVhU0FIS0NDUnFURURVTkpsMmpkVlRaZjVTVzI2dHlnLURvWkYyYV9hdTVaZklMSG5saDZVanoyX0lKejhjOG93Vm5QMjdBc09kLTk1dUFmcFN6WlByQTh3bjJ2SzdURGFkZHN6UGJTRHA1Y1EwcXNVdlhLdl9UWS1FdjAzRUhjU3J3RmxwZUt2aFBpekxXNVBsNTZkZ19NTDM0cjBVUVBFcHc?oc=5",
+   "date": "2026-12-31",
+   "summary": "Broadband Fiber Amplifiers Market Growth to 2035 Supported by Demand for Multi-Wavelength Optical Coverage IndexBox"
+  },
+  {
+   "id": "d571fc1802",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "Meghalaya mine blast: Rescue tech shortage compounds search; 5th accused held - The Assam Tribune",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTDdpSHh5UE5SSDk3Y1RxWlg4UFJ3ZWRrUk1aR2ZKU3kySklTQVJNSWtiU3JfajJrV2ZNSHpHTGRGV1NfeVFTaDVwR1RDb0J1X1lrcVgxT1k3MVVCMFlBMXRreXIwaDRkWVZIc293bzRKY2Q1ZldDQ0lvcktvZ1ZNUTkycGdIR2ZlbjJIUE42Y1pXTjhadXlXRE5pOU5YM0lKdjJWMzM4QVVRaWdTX3ZqLVRicF9VX3Z0UnlF0gHAAUFVX3lxTE9CMGFvX283SklWN3ZnY1cyODM0SHFCczVvNzEtVHF5UTZIa3hLM3dJak9uOVpicklEekROUHI0bHpLWlU0RS1FOUxDcHlDVlRhblRNb09TT1VOUzJzOE1HOFB2eDlDMDVqTlZtNjRHN2JPc2V0SDl6dXZtT2tzSnMtNWZtU25ILUV0bEs3ejJtQkdUcERFcmhCbFZheVp2Y2xXMmxvc2ZXcUk2NEI2TG0zaWZrbFpCOEZ6Z19OdkZjdg?oc=5",
+   "date": "2026-12-31",
+   "summary": "Meghalaya mine blast: Rescue tech shortage compounds search; 5th accused held The Assam Tribune"
+  },
+  {
+   "id": "b5625fa93d",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "Blood Supply Shortage - EastTexasRadio.com",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tdFJxTWI4RGtLbVJMRFdqdVNTZ01tc3RhTWttV0NtX3JranJ5RlEwZ0FkbGxsSktPbXl6TkJmd01NRWxKSk51VVdITVZPTURFT0R3TnozU1haVFpyUHc?oc=5",
+   "date": "2026-12-30",
+   "summary": "Blood Supply Shortage EastTexasRadio.com"
+  },
+  {
+   "id": "89cea72aee",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "New Leaked Report: Despite Denying Munition Shortage, US Wasn't Ready for Iran War - Military.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYUlwaExfbHFHNzZqd1Jwc3Y1WG9uT2Y5M1NDRGszVHdkN2w1V0pSb25NNFhobnRMUzJxU2hneEFuRTVmVE1QRFJseUtPMGxRRnJ1ODRQcVlsaTRJdi1Uc1ZOVmtSdTkwQ2lVNXVJUDRuOU1oZl8tc0hBNjJoZ21uSlctVzVtenhXVy1yQ1hMdW9SVXA2RWg5SlZUbmwxWU5KVFlYQWJhVzlPX1VWVGxmNGxiVQ?oc=5",
+   "date": "2026-12-30",
+   "summary": "New Leaked Report: Despite Denying Munition Shortage, US Wasn't Ready for Iran War Military.com"
+  },
+  {
+   "id": "2afb481d11",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "AI Server Demand Diverts Capacity: Mobile DRAM Prices Surge 21% While NAND Falls 8%, Memory Market Polarizes - BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkbGhIMzNIMTBZRjk0ZG1UUjhSM0R5X2pUaEs2a3V2RDFQTU5YS3VONDFzMXA4ZUdZX0QtVGhVSEl3b21ZQ1d5Y19aWG9YR1ZIRU80bDVIWUY1eEdSUTM1NUNQTVg5aHd6NWg1NWFDbzBuaEFpM3c?oc=5",
+   "date": "2026-12-30",
+   "summary": "AI Server Demand Diverts Capacity: Mobile DRAM Prices Surge 21% While NAND Falls 8%, Memory Market Polarizes BigGo Finance"
+  },
+  {
+   "id": "1ab430946d",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "Astranis cuts satellite structural lead times from over a year to a single day - Dealroom",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZHYzNURoV3dwSS0xMTh5MkRBM2p1VUdCeFdPUVNxaWt4OVBWMWt3V0pMbmFTOVVYTzZwTlRENDlxcTFOdWoxZEl1cms3LV82SUY3R2E3THpMN2lDeXFoU2pmamc1d05heXUxbDA3eG44cUpOUkQ1NkpzcUwtLTJySGZFcFBfZXRrZUs5b0lQcmRVSFhIZGpXc28zMGpqWXZqWThpZURucGxWb2t4b092aUJ3?oc=5",
+   "date": "2026-12-30",
+   "summary": "Astranis cuts satellite structural lead times from over a year to a single day Dealroom"
+  },
+  {
+   "id": "e2501bbab7",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "Smartphone Memory Splits: Mobile DRAM Up 21%, NAND Down 8% - Seoul Economic Daily",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLWlWRHNCOGZwbXJjVjdGS2JpZHlsMFg5NnI3UWtYOENlWGRXUnBaanJGRTltSjhydGtxX3oybndxZHhVUFk5VXIyUnhmVG1rTjJTUXppbG9NQUlSNm1zLWlpTEpwZGVRT21FRWR0Z3FKTHNZNTFNNjRJUUYzSEhiaHVXVEJQME5iVElvQ3FuRWhkMnJyY0JVdFI2U2lPNVk?oc=5",
+   "date": "2026-12-30",
+   "summary": "Smartphone Memory Splits: Mobile DRAM Up 21%, NAND Down 8% Seoul Economic Daily"
+  },
+  {
+   "id": "e4430de6ad",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "Smartphone prices in India more than doubled in 5 years: Average price rises from ₹14,500 to ₹34,500, drive... - Bhaskar English",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVGRDVy1oYTFDRnVTbHREdDNZWVRFcWpUZHRkRDRPN1ZaOEU3dGdvaF90MWg5eXRNWnFQU01RaDJZZmRGaU84S0w4Q2oyWkVtWmdMNmFxR3R1bndSR2liNm40TWRVeFZVeGtKTkdRc0k2Q2NyMFlSazRSTmJ4SUlSd1pZYVBnSnNWMVV4VGlIbTZ2UkZ6WTFSa2tTT0lTNGRhbDVzelNnZllwdHZpb3JnLVZNX0l4S1hv0gG-AUFVX3lxTE0zTloxdUY0SVpKWkJTenhuUlN0X0hHQ0FXRHlrQ1k0b2d6cTVvNGlCekZVR2hmbndwTm9BRmhLeXlKb1ZDeE42ejdOWVpvbm93RnNJU2M2UWJ0WkVmQU8tQmJKREQ2SWtXbWVnbjVoUnB5QS1JczRvNl9NRUhyVm9SdkU2ZHBTWGhkOWI2U0ctb01BNXdaRGpRNmw3aVpmVVZRQzBhMmlfS0JubVM4WV8wbm5rejR3Z1B3aVBncnc?oc=5",
+   "date": "2026-12-30",
+   "summary": "Smartphone prices in India more than doubled in 5 years: Average price rises from ₹14,500 to ₹34,500, drive... Bhaskar English"
+  },
+  {
+   "id": "f062733e40",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "SK Hynix offers ASML hope as the Chinese market comes under pressure - Techzine Global",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQkVxNXdWa3lWcHJDUjh0b2NGaDdicTgyNWFPTGd1RksxMjgxZFY0VjZtY1psTDJRT0k5YVFwLXRwX1VZQmpzLVFkYUVUdnBOUTcyQmRwUUctbG1kdVEwV3pXdWlOY0luQ3cwNVEyb2o2WkdCNlVITGpfbVZVRlBQTXIxMWVTQ0JkZmYxMVJndVNfakQzNW1Yc3k4aTlpR2RUUFU3NFNoWi1TaDJ3a1diS3VldU9kNTRfX1NiLXJB?oc=5",
+   "date": "2026-12-30",
+   "summary": "SK Hynix offers ASML hope as the Chinese market comes under pressure Techzine Global"
+  },
+  {
+   "id": "ee8f0ba58c",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "SK Hynix stock rises as $6.94B ASML DUV equipment deal boosts AI capacity - Invezz",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdks2em16bm0wVDdvWE4ySDlldEJXWG1YTXQtNjJETXpGcldyUE5tZDRoSkdpcEF2T2w2djAzQ0E5Tzl2My04T2hnYmw0VjZta0FjbW1qVFpna01pVkJtNVM1QWtZT2tXRjRYeE9jR091QUpueFA5aXFfLTMtWVlHb19Bd3FKLVk1U2I1QzQwQ3F0MGFuMGxEQlFWOWhNb3FSOUM3My14TGxhOFcxX0VwS2c5Q1pZM3lCSWs0?oc=5",
+   "date": "2026-12-30",
+   "summary": "SK Hynix stock rises as $6.94B ASML DUV equipment deal boosts AI capacity Invezz"
+  },
+  {
+   "id": "2aa3dd62b9",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "Smartphone Prices Soar to Rs 34,500 by 2026: Govt Report - Rediff MoneyWiz",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPd0Z1bWxXU0xpdTk2Sms5M0FFQUY4aERZTTNZZ3pILXNoT01sNDJqb0tSUEdzSlhxdFF4SWlFWFJJbUZTYzFwSjNuMGpkOHlKckY2OU82U3pfeldBcnNKMFp3RkRGNUppZ3ktdEQ4dVZFcWplbm5iRkNuUGplTzYtV0tDd0gzUGd3X2ViSzNyRVNUV1h2c25yWDA5bGxKeFhXdm5kUHlYVVE3QUnSAbABQVVfeXFMT0VjQm9pX0p4Q2pHTGh4VTRycTBCYk5nVlRiZlNZaG5fZVhDTjlxM0VQcTlEVXlOTzJVTGpjXy1SR2Y4LVJ0SDJrbXJGbW1FajM0ODFEeHVqem1CNEtHcTB3cjBKT0VvTVNSYURxMWN0MVhfcEJJaXhBLVVKWHZCUF82NWZYcG1mRlp2OWxaSEtuVmZyOFNsX2I3YktGblpUWVVPaGd0aGQ2ZzlqN3hieXU?oc=5",
+   "date": "2026-12-30",
+   "summary": "Smartphone Prices Soar to Rs 34,500 by 2026: Govt Report Rediff MoneyWiz"
+  },
+  {
+   "id": "032f9d2587",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "Blood Supply Shortage - NewsBreak: Local News & Alerts",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOS04SmZ3SmZRNlJlZlVMTV9IRFZTMWJKY0E2MzZNNkZmY3RONXhENHVWbGNuYll6UG1KMEJ4dndHeGR0YjVxeXpKWEkxdmtKa0tBUmxYY2NzejV1N0NQUkRsbkN4OExYZmVWWGI5YW1RUmxLSnBSaFg1akFMUC1NbHgyZ01oSGtiRkhIMHpGaDJ0d2FZU2R4Mg?oc=5",
+   "date": "2026-12-30",
+   "summary": "Blood Supply Shortage NewsBreak: Local News & Alerts"
+  },
+  {
+   "id": "e58f80141f",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "HPE stock faces AI supply squeeze as CEO lifts commitments - AD HOC NEWS",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOU1NdXBubUh6dFB6NEhGaUdEWkxucXdUTnYxbG54NHdOOTZRbkhseGQxN3gtMkZrRFFVekdodTNnUklJT2lHSFV1SFhMV09rUTRRcFpOSWI5MzZzc1hKYm1oanZkdVdSRHpxQktnMjF4S2FkeDdxUEtWQ25rWmJmd3VjLWFGZVFjSWF5NkgzWjhGLW5LSG5BZEJGZERLOWtyLVdLbXVHT0lnX1JZUG00NlVlaWZJLXV0eDhnUGpR?oc=5",
+   "date": "2026-12-30",
+   "summary": "HPE stock faces AI supply squeeze as CEO lifts commitments AD HOC NEWS"
+  },
+  {
+   "id": "df72d2acc5",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "U.S. Removes CXMT from Pentagon's List of Chinese Military Companies, Notice Shows - SupplyChainBrain",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPR2RPSXIwX3FDWVlYZ3RSWnVPUmlMSmJUbXUwcFJwbWtUY3Y4NVM5Z2h2RTZUZkZwa1ZYUWVIZjhJWVBXVDhod1MteWhUM1N3cnZoLTA0R2hwZEh5T0tDMkpYZzgxVjM2aGp6MkF0d3pYdzZGTk5HRWtvcGl4ak5rUUVMaVZDNTRPdHBVVmo3dlVua1Q5dHYzSkpRZ3BVTVRzODVoR1VyWE1DT0N0ZGFmUHpsbmJvZVJya2pWeEFSMFZobWs4Q0RYZnFVVUdHN05NTTlnWnZ3UF9BandFTVVCelZPbVFIaGtLcEwydVZhZHRLMGFW?oc=5",
+   "date": "2026-12-29",
+   "summary": "U.S. Removes CXMT from Pentagon's List of Chinese Military Companies, Notice Shows SupplyChainBrain"
+  },
+  {
+   "id": "47f80ac532",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "Mulund locals hit streets over acute water shortage - Mumbai Mirror",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbHQ2Z21KNDY1UFJidnFIZzUwa1RvWDVjZmhGTXN6cS1UNndsLUtZX0p6OEpDUTJBYlozaFFtMTBDOUZZTjc0dldIZnI3dXFSTEtYeDI4ZEZ3VVkwbF8zbGlBVkFsMHFDUHhXcjNLN2Z0bjlYMnozVjdjOVh2VVM4X2pDY2FLTVB4RDNZWTVlRjQwWWpfRlVkSzhYQQ?oc=5",
+   "date": "2026-12-29",
+   "summary": "Mulund locals hit streets over acute water shortage Mumbai Mirror"
+  },
+  {
+   "id": "a2b0bfdabf",
+   "source": "gnews-shortage",
+   "topic": "shortage and price",
+   "title": "Memory outlook and shareholder returns shape Korean chip stock prospects - Chosunbiz",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUFN5blo1eGNzQ3hqb243bC1jZDRjb045Q3hndFdMdnJrN0I5bVo4RmVEY05JRnIxcjJSQ04wVkNybTVkc01XLU1fV1NvN2RlQjRoWmFtRUZfaFI2eFMyREJ6Q1JVWklHQ2JGaG9rYmQycDRnSlBFUGgxUUQ5UXZ5dNIBlAFBVV95cUxOUjd2RG5Udmc0SHVBWHd0LWE1UFBJaU9zTHhrbjg0eVFGajZpVXppQ3dURGllall3RmR2RUlFQ2k2VExqSi1oTUswSTQ4MFZPd1l5TzdjVmljUEtTTWVMUWtlbDAyVUpidUNrOURDZ2F1Qk01VzM5V2JwaV9jdFd1MC1lb1Vmd0I4YUlxN09aanA4VGFm?oc=5",
+   "date": "2026-12-28",
+   "summary": "Memory outlook and shareholder returns shape Korean chip stock prospects Chosunbiz"
+  },
+  {
+   "id": "e34296b483",
+   "source": "gnews-ems",
+   "topic": "EMS market",
+   "title": "News by CNBC TV18 on TradingView, 2026-12-31 — cnbctv:46e60fe50094b:0 - TradingView",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1MZnJvUWxCQU5EYTg1dm5SbXQ4ZHpObmtIQjB2ZllxVFphY09jNjJtNC1uWVlLQVdPZXUzcF9oWmZqVGxqUkpWSV81YUR5Rm5VWnIyWGNWVi03c2V6S3RRbzdLMTZLejg?oc=5",
+   "date": "2026-12-31",
+   "summary": "News by CNBC TV18 on TradingView, 2026-12-31 — cnbctv:46e60fe50094b:0 TradingView"
+  },
+  {
+   "id": "6e87946bba",
+   "source": "gnews-ems",
+   "topic": "EMS market",
+   "title": "Krungsri Sees Tepid Growth Prospects for CCET in FY2027, Initiates ‘Neutral’ Rating With THB6.2 Target - kaohoon international",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5rUDRrNXBOazlsN3pNdUZFQWhxV3lSSWwtaW1OeGRmZkpMeUhfZ3RxYzNINHk5c2hMRWp2TEplTXBxRHkwcXBZWGxLUXlLMmRPZk5fQ2duQ3BzaUplNmFHcg?oc=5",
+   "date": "2026-12-30",
+   "summary": "Krungsri Sees Tepid Growth Prospects for CCET in FY2027, Initiates ‘Neutral’ Rating With THB6.2 Target kaohoon international"
+  },
+  {
+   "id": "557d1d2196",
+   "source": "gnews-ems",
+   "topic": "EMS market",
+   "title": "Dixon Tech shares soar 13% from day's low; here's what triggered recovery - Business Today",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObXR3UmlwUXI4WTJJZDlUTWM1d2ZzY2hBZUpTRFZTekp2ckRnWnlvc1NFMXBESFk1emRjbFRZbUpSY3BCTnZjY1ExZVFOcm1NTGZKZFRReFJoOERMMDFUVk15cTRqQnBfbXBYWS1BUm4tVFBObExTbk54U1ZBa2V5M1RIenR6TTNRQ05KMmtvVTczUzV4Rl9vWlp1VXAwaGQ2eGxVUldOZ1A5ejhsMl9TdzBCc2JhMFNhYndLdGtfWkVjaHBybUpuMG5VbExTd3p6Sl9qdzRpVjLSAdgBQVVfeXFMTm10d1JpcFFyOFkySWQ5VE1jNXdmc2NoQWVKU0RWU3pKdnJEZ1p5b3NTRTFwREhZNXpkY2xUWW1KUmNwQk52Y2NRMWVRTnJtTUxmSmRUUXhSaDhETDAxVFZNeXE0akJwX21wWFktQVJuLVRQTmxMU25OeFNWQWtleTNUSHp0ek0zUUNOSjJrb1U3M1M1eEZfb1padVVwMGhkNnhsVVJXTmdQOXo4bDJfU3cwQnNiYTBTYWJ3S3RrX1pFY2hwcm1KbjBuVWxMU3d6ekpfanc0aVYy?oc=5",
+   "date": "2026-12-30",
+   "summary": "Dixon Tech shares soar 13% from day's low; here's what triggered recovery Business Today"
+  },
+  {
+   "id": "e441b06c95",
+   "source": "gnews-ems",
+   "topic": "EMS market",
+   "title": "Kaynes Tech shares plunge 10%, extend two-day losses to 14% after exit from F&O ban - TradingView",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTnpFVU55bXZmS2E0Zy1yYVJtZ3NFVlhnOFJjdTYzQVdTcHpyZW1HajdwNEhTX1pXU2RZZ0xFUkpvZm82WnByOUNKMlZueHlhZkRPNTZvYVNmSXdGdUJkYTFhcUM1WFFIaktEaUhFbVgzc1FSZ1hKOG8xNmxvZXBoaDRmMXdIRDJ4ZWJkVE1EblpXWDA1dV9BajFJMmF3c1RZQ3hTekxCUG9GeW5VZXRQMmQzbC1IZmVYRUUyZXJoZGxScXMxXzBTdHZwMGxiOHdDdDRHZWZPUWNtWUU?oc=5",
+   "date": "2026-12-30",
+   "summary": "Kaynes Tech shares plunge 10%, extend two-day losses to 14% after exit from F&O ban TradingView"
+  },
+  {
+   "id": "2f1ae7d8c3",
+   "source": "gnews-ems",
+   "topic": "EMS market",
+   "title": "ASE Technology vs. Amazon: Which AI Infrastructure Stock Has the Edge? - TradingView",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWHVkWXdwOHRaVWVtY204WHEwU2tvVlFVM28xeFJfM2xHa3p0QlRuZmZYVkNQbXdVQlBYVWlOR2lTeFVMbG5zR3g0dzEyOF9ZdWZQVGJKN2doOS1HSUVUajhjX2RoYnMwUXAwMy1HZ3pZS19PNjJwYXI4Q2xvT29QMGdoNWVrd3FhdmlGUkVlX3RkV0RzWHcydUl0Vmtnd29wU0c4eXgta0R0WTlaaVhTT2wtMDE0QUJaS1JjVUlFb0k?oc=5",
+   "date": "2026-12-30",
+   "summary": "ASE Technology vs. Amazon: Which AI Infrastructure Stock Has the Edge? TradingView"
+  },
+  {
+   "id": "fd41bce30b",
+   "source": "gnews-ems",
+   "topic": "EMS market",
+   "title": "News by CNBC TV18 on TradingView, 2026-12-30 — cnbctv:608d80d84094b:0 - TradingView",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hd0VvYnFFVWJEU3l6b1NVSmVrUDZIOWlXTGozUkdzVmJGNkRIb2loZjhQMWlMdTluMVFlNUpqRDU1NW1OenVpdXhaQUN0aTI2MWEwOFBLcFJDbzdENU82WmxSU1J5LW8?oc=5",
+   "date": "2026-12-30",
+   "summary": "News by CNBC TV18 on TradingView, 2026-12-30 — cnbctv:608d80d84094b:0 TradingView"
+  },
+  {
+   "id": "4bfd096f88",
+   "source": "gnews-ems",
+   "topic": "EMS market",
+   "title": "Dixon Tech shares plunged 14% today; here's why - Business Today",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbjJScWtyTmVDMnU1dGp2cTZnY240dGt3N01qWXBHc3RwUmNpc2djUGlHX3JNcm5LT1ZqaEVwZXBGU3FGZHBaT1RBRXlIaVI2US1hN1I2ZEFicVZNby1MT3JXVjA1UUtRMUowYldSWHRhaG44N2NENUtxanRWNTZ3dzVBLXJvMjBsRmR4Wmx1aHpQRTJ1RXExZmtjLURBSVBOeW1uREFORUVaR1VNSW1JLXB30gG3AUFVX3lxTE1TS0NxYzFVaHRpVS1UVU9KYXBVbHpvbzFSQ1NzaFFIMm1idVREZGRJeENyOUROYlVnVlJTdzFfTGswbTZCWGtEc3pBQ0xlanFHekFSNUZPdjB6UDcwV3loSURidXlRNlRtdjVuVWk0VkdJaWhaWng4WWJwaEdPQ3pWSTNZU2MzOS1nT0U1UjFkMjF4NF9mdXYydkpwaGh0OVNjaFczWV9Qcm1vU2wyd3JhSUEyZmEzWQ?oc=5",
+   "date": "2026-12-30",
+   "summary": "Dixon Tech shares plunged 14% today; here's why Business Today"
+  },
+  {
+   "id": "10c3936069",
+   "source": "gnews-ems",
+   "topic": "EMS market",
+   "title": "Avalon Technologies Raises FY27 Growth Guidance to 30% With ₹3,600 Cr Order Book: Will Its Semiconductor Bet Pay Off? - Trade Brains",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRFBRRU9nOExnYjJlUm5rX0lBZmVabU92N1IxZEVSaUE5NUJxS3Y4Q1ZKakRFdHQtWWphT2tmZ0lFM1Z3R2JHTEhaWE5jSTdCSE4wTFItYU5xb3Bpc0hlSXVsWDZtd1VjT19pZ1B3ZWozeDAyM3pPWFpuRjFpT1lVRVEyU0w5YjZGajZ2NC1YaFE2UUNFX0ZMNHhsaW84Zk9LT3pPV2N3SWcyMUVSalRWLTdpRWtaWnJ1QXEyQk82eFRFX2U3YUZlRjYzUHBaM0piaEFWMTZHZlV4V0dHcVA0LUt3SXRFZ29SclNJRVRsY3M?oc=5",
+   "date": "2026-12-30",
+   "summary": "Avalon Technologies Raises FY27 Growth Guidance to 30% With ₹3,600 Cr Order Book: Will Its Semiconductor Bet Pay Off? Trade Brains"
+  },
+  {
+   "id": "8044bb276e",
+   "source": "gnews-ems",
+   "topic": "EMS market",
+   "title": "Best Tech and AI Stocks to Buy in 2027: JBL for Value and AI Growth - inkl",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTjVlWXBacERKUmUxZFRLR0FWc1cxd1hjM3FFLVVuWnMxYzZGUUFaU2NIZGhPcm03bkxtMFBfRVh4WDNPclhWZXJzc2t4azRqZmg0UmJvVlZPT25Halgwb0MzdkhLT3cwbTJYOVYtam9GbkMyVjlBUDNZNnd3cVN6bDRjN3E4WGlyTUlvYmwycDhtcDhwaU5V?oc=5",
+   "date": "2026-12-27",
+   "summary": "Best Tech and AI Stocks to Buy in 2027: JBL for Value and AI Growth inkl"
+  }
+ ],
+ "baseline": []
+}
