@@ -1,0 +1,181 @@
+{
+ "judge": "Claude Opus 5.6 in Claude Code",
+ "decisions": [
+  {
+   "id": "6d973f110c",
+   "verdict": "act",
+   "why": "President Trump signed the Connected Vehicle Security Act on 30 December 2026. The House committee behind it and the law firm Holland & Knight both confirm this. The law bans Chinese cars, but it also reaches suppliers: connectivity software from companies tied to China, Russia, Iran or North Korea is barred from model year 2027, and connectivity hardware from 1 January 2030. That covers telematics units, Wi-Fi and Bluetooth modules, antennas and some chips. Passive parts are excluded. Much of this was already in a US rule from 2025, so it is not all new. New are the force of law, two more countries, heavy vehicles, battery electronics and a minimum fine of $1.5 million per violation. Some details still depend on rules the Commerce Department must write. The DigiTimes article is behind a paywall, and we did not read the text of the law.",
+   "action": "Add one question to the car supplier call notes: for products that end up in cars sold in the US, do you know which connectivity modules and chips come from a company with Chinese owners? Say that the hardware date is 2030, but designs for those cars are chosen earlier. Ask product whether Luminovo can show who owns a manufacturer. Until then, do not say that Luminovo checks this law, and do not give legal advice.",
+   "owner": "Product marketing",
+   "buyer": "Heads of procurement at car suppliers whose products end up in cars sold in the US",
+   "pipeline_effect": "Could give reps a dated reason to talk about what is in a parts list, in calls with car suppliers that are already planned. It does not matter to suppliers without US business, and 2030 may feel far away.",
+   "evidence_url": "https://www.hklaw.com/en/insights/publications/2026/12/the-connected-vehicle-security-act-what-companies-need-to-know",
+   "quote": "companies will need a current inventory by origin and supplier of their connectivity, automated-driving and battery-management hardware and software"
+  },
+  {
+   "id": "b7661ed641",
+   "verdict": "watch",
+   "why": "The US charges 15% on refined copper from 1 January 2027 and 30% from 2028. CNBC reports that copper in London and Shanghai rose by up to 9% on 31 December before easing, so this is not only a US story. Copper is in boards, cables and connectors, but we found no supplier that has raised prices because of it. The US also plans to add more copper products in the coming weeks. Act if a board, laminate or cable maker announces higher prices, or if the US list adds circuit boards or cable assemblies."
+  },
+  {
+   "id": "0d7d83788f",
+   "verdict": "watch",
+   "why": "Z2Data says Plexus, a contract manufacturer with more than 20,000 people, replaced four tools with its platform. That is our buyer group. But the page is from 17 October 2026 and Plexus started using the tools in spring 2026, so it is not new. This is the German version of the page. It is Z2Data's own story, and it covers part risk, suppliers and compliance; the part we read does not mention quoting. Act if a buyer or rep brings up Plexus, or if Z2Data names a contract manufacturer in Germany, Austria or Switzerland."
+  },
+  {
+   "id": "3ddb61b73e",
+   "verdict": "watch",
+   "why": "The India-EU trade deal would lower duties on electronics. Searches show it is not in force; estimates range from early 2027 to the 2027-28 financial year. The India Briefing article was not opened. Act when a start date is official, because buyers in Europe may then compare Indian contract manufacturers."
+  },
+  {
+   "id": "79bb2df37b",
+   "verdict": "ignore",
+   "why": "US duty on Canadian cars and car parts rises to 35%, with no start date yet. It is about where cars are built, not about electronic parts, and our buyers are mostly in Europe."
+  },
+  {
+   "id": "5d35e5d882",
+   "verdict": "ignore",
+   "why": "Shortage of lasers and special boards for AI data center optics. Our buyers rarely use these parts."
+  },
+  {
+   "id": "0e0899c2c3",
+   "verdict": "ignore",
+   "why": "Judging by the headline, the same 21% forecast for mobile memory as the act item in run 2026-12-31T0703Z. Not opened."
+  },
+  {
+   "id": "ccb6b7fd74",
+   "verdict": "ignore",
+   "why": "The reported Apple and Samsung memory deal again. Already covered in run 2026-12-31T0703Z, where neither company had confirmed it."
+  },
+  {
+   "id": "3a95519638",
+   "verdict": "ignore",
+   "why": "Outlook from Flip Electronics, which sells discontinued parts. General predictions and no new event."
+  },
+  {
+   "id": "c2be50f62b",
+   "verdict": "ignore",
+   "why": "AI data center chips with waits of up to two years. Judging by the headline, not parts our buyers use. Not opened."
+  },
+  {
+   "id": "56bdd06d9f",
+   "verdict": "ignore",
+   "why": "Humor column."
+  },
+  {
+   "id": "9fbdb6dcab",
+   "verdict": "ignore",
+   "why": "UK honours list."
+  },
+  {
+   "id": "5c1bc4e35f",
+   "verdict": "ignore",
+   "why": "Look back at 2026 chip acquisitions, no new event."
+  },
+  {
+   "id": "3678cf4c4c",
+   "verdict": "ignore",
+   "why": "List of popular articles."
+  },
+  {
+   "id": "d62281b807",
+   "verdict": "ignore",
+   "why": "Chip test equipment in India, no link to quoting or buying parts."
+  },
+  {
+   "id": "cff43a07c9",
+   "verdict": "ignore",
+   "why": "AI memory design, not a part our buyers source."
+  },
+  {
+   "id": "40191af79f",
+   "verdict": "ignore",
+   "why": "Interview on research policy."
+  },
+  {
+   "id": "c1d872f8e8",
+   "verdict": "ignore",
+   "why": "AI server revenue in Taiwan, no price or lead time for our buyers."
+  },
+  {
+   "id": "5a7ef1a1c8",
+   "verdict": "ignore",
+   "why": "Opinion on the AI boom."
+  },
+  {
+   "id": "7855f4caea",
+   "verdict": "ignore",
+   "why": "Revenue of Chinese chip equipment makers."
+  },
+  {
+   "id": "5c721021bc",
+   "verdict": "ignore",
+   "why": "Obituary of Delta's founder."
+  },
+  {
+   "id": "882e5b8d68",
+   "verdict": "ignore",
+   "why": "AI computing contract."
+  },
+  {
+   "id": "77a09e610a",
+   "verdict": "ignore",
+   "why": "AI chip exports to Thailand."
+  },
+  {
+   "id": "fa8fee1d0e",
+   "verdict": "ignore",
+   "why": "Lawsuit about AI servers."
+  },
+  {
+   "id": "04f8f0074d",
+   "verdict": "ignore",
+   "why": "Obituary of Delta's founder, second article."
+  },
+  {
+   "id": "f526582083",
+   "verdict": "ignore",
+   "why": "Stock market story, judging by the headline."
+  },
+  {
+   "id": "cf6f38ae43",
+   "verdict": "ignore",
+   "why": "Video games, caught by a keyword."
+  },
+  {
+   "id": "d0090fac02",
+   "verdict": "ignore",
+   "why": "Investor forecast for chip equipment."
+  },
+  {
+   "id": "1915db57c4",
+   "verdict": "ignore",
+   "why": "Market report for sale, unrelated product."
+  },
+  {
+   "id": "61ec0e3e02",
+   "verdict": "ignore",
+   "why": "Market report for sale, no event."
+  },
+  {
+   "id": "5425170ec8",
+   "verdict": "ignore",
+   "why": "Market report for sale; power grid capacitors, not the ceramic type."
+  },
+  {
+   "id": "5efcc1b166",
+   "verdict": "ignore",
+   "why": "Market report for sale on copper mining."
+  },
+  {
+   "id": "e308ff2835",
+   "verdict": "ignore",
+   "why": "Stock tips."
+  },
+  {
+   "id": "fe94b5d7c5",
+   "verdict": "ignore",
+   "why": "Incap cancels its own shares, a finance formality."
+  }
+ ]
+}
