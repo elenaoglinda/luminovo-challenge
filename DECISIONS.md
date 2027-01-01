@@ -1,6 +1,6 @@
 # Decisions
 
-28 December 2026, after all five radar runs.
+28 December 2026. Radar numbers updated on 1 January 2027, after nine runs.
 
 **The idea behind all four parts:** find a reason to talk, bring proof, ask for a parts list, follow it to a deal. The radar finds the reason. The sales tool and the battlecard bring the proof. The Crisis Desk asks for the list. The [impact model](impact/index.html) shows what each part could earn, and what would make us stop.
 
@@ -21,7 +21,7 @@ I turned down five ideas before this one ([DROPPED.md](bold-move/DROPPED.md)). S
 
 ## Where I overruled the radar
 
-Five runs judged 316 items: 6 act, 37 watch, 273 ignore. Reasons and sources: [OVERRULED.md](radar/OVERRULED.md).
+Nine runs judged 642 items: 10 act, 52 watch, 580 ignore. My decisions came after the fifth. Reasons and sources: [OVERRULED.md](radar/OVERRULED.md).
 
 - **Memory chips for cars: from "watch" to "act".** The radar wanted confirmed prices first. But Germany is a big market for car manufacturing, and a rep can ask about it today. About a third of the companies in the €5,000 test are now car suppliers.
 - **Cyient DLM: stays "act".** An Indian contract manufacturer has orders but not the materials. The agent suggested overruling it. I kept it, because others will recognise the story.
@@ -61,7 +61,7 @@ Nothing is connected yet. I would start with GitLab, because then the radar and 
 
 | Tool | What it does here |
 |---|---|
-| GitLab | Holds this repo, collects the news daily, and runs the five checks before a text goes live. |
+| GitLab | Holds this repo, collects the news daily, and runs the six checks before a text goes live. |
 | Claude | Decides act, watch or ignore, and writes down why. The commands `/radar`, `/deal` and `/desk` exist today. |
 | Slack, through n8n | Each "act" goes to its owner, who says yes or no. Every no is saved, so we learn where the radar is wrong. |
 | HubSpot | The case number links invitation, letter and deal. Real deal numbers replace the guesses in the model. |

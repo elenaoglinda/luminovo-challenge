@@ -11,6 +11,9 @@ A radar item is only worth something if somebody uses it. This page holds the te
 | [PFAS](#3-pfas-an-answer-for-reps) | 25 Dec | An answer for reps | Product says if PFAS data is available |
 | [Cyient DLM](#4-cyient-dlm-an-example-for-calls) | 28 Dec | An example for calls | Ready |
 | [Capacitor prices](#5-capacitor-prices-one-sentence-for-the-crisis-desk) | 29 Dec | One sentence for the Crisis Desk call | Someone opens the ministry's own table |
+| [Component prices](#6-component-prices-a-question-for-contract-manufacturers) | 30 Dec | A question for contract manufacturers | Replace the number after 14 January |
+| [Older memory chips](#7-older-memory-chips-a-second-question-for-car-suppliers) | 31 Dec | A second question for car suppliers | Ready |
+| [US law on connected cars](#8-us-law-on-connected-cars-a-question-for-car-suppliers) | 1 Jan | A question for car suppliers | Product says if Luminovo shows who owns a parts maker |
 
 ## 1. Rare earths: a note to manufacturers
 
@@ -96,3 +99,44 @@ A radar item is only worth something if somebody uses it. This page holds the te
 **Don't say:** "Capacitors cost 35% more." The number is an average over all types.
 
 - "Volume fell 1.4% and average price reached 0.94 yen per unit, up 34.7%" ([VLSI Korea, from Japan's trade statistics](https://www.vlsi.kr/en/japan-mlcc-export-asp-en/))
+
+## 6. Component prices: a question for contract manufacturers
+
+**For:** heads of quoting and sales.
+
+> "US producer prices for electronic components rose by about 12% in November alone. That's an average, and hardware for AI probably drives much of it, so your parts will look different. But how old are the prices in the quotes you have open right now?"
+
+**Don't say:** "Your parts cost 48% more." That is the US average over a full year. In Europe the number carries less weight, so use it to open the question, not to prove a point.
+
+- "Electronic components jumped 12.25%, the largest monthly increase on record" ([TheStreet Pro](https://pro.thestreet.com/market-commentary/hot-core-producer-prices-give-fed-no-reason-to-pause))
+- "printed circuit assemblies, boards and modules jumped 31.2%" ([same article](https://pro.thestreet.com/market-commentary/hot-core-producer-prices-give-fed-no-reason-to-pause))
+- The official index went from 94.811 in October to 106.411 in November. That is 12.2%, so we say "about 12%": [FRED, series WPU1178](https://fred.stlouisfed.org/series/WPU1178)
+
+## 7. Older memory chips: a second question for car suppliers
+
+Reps already ask car suppliers which products still use DDR4 or LPDDR4, and if the supply is secured after 2027 ([why](OVERRULED.md)). This question comes next.
+
+> "When does your price agreement for those chips end? Two research firms expect memory for phones to get more expensive early in 2027. Chips for cars are a separate market, so I'd like to hear what you see."
+
+**Don't say:** "LPDDR4 for cars goes up 21%." One firm forecasts that for phone memory. The other expects only small increases. Leave out the story about Apple and Samsung, because neither company has confirmed it.
+
+- "are expected to rise 21% and 13% respectively from the previous quarter" ([BigGo Finance on the Sigmaintell forecast, for LPDDR4X and LPDDR5X](https://finance.biggo.com/news/93f870f8-c0d9-4d08-a647-a149636ce6d4))
+- "PC and smartphone DRAM will post only modest gains" ([same article, on TrendForce](https://finance.biggo.com/news/93f870f8-c0d9-4d08-a647-a149636ce6d4))
+
+We read both forecasts in this article, not on the firms' own pages.
+
+## 8. US law on connected cars: a question for car suppliers
+
+**What happened:** on 30 December 2026 the US president signed a law that bans Chinese cars. It also reaches suppliers. Parts that connect a car, such as Bluetooth modules, antennas and some chips, may not come from China, Russia, Iran or North Korea. The same goes for makers that are more than 25% owned or controlled from there.
+
+**When:** 1 January 2030 for the parts that an older US rule already covers, and model year 2032 for the rest. Passive parts such as capacitors are not included.
+
+**For:** heads of procurement at car suppliers with products in cars sold in the US. For everyone else it doesn't matter.
+
+> "Do any of your products end up in cars sold in the US? Your customers will probably ask who made the wireless modules and chips in them, and who owns those makers. Could you answer that for one product today?"
+
+**Don't say:** "Luminovo checks this law" or "your parts are fine". Our public pages show geo risk, not who owns a parts maker. And we don't give legal advice: we read a law firm's summary, not the law itself.
+
+- "Connectivity hardware that the BIS rule does not already cover" ([Holland & Knight](https://www.hklaw.com/en/insights/publications/2026/12/the-connected-vehicle-security-act-what-companies-need-to-know)) has until model year 2032
+- "A supplier is covered if covered-country ownership or control exceeds 25 percent" ([Holland & Knight](https://www.hklaw.com/en/insights/publications/2026/12/the-connected-vehicle-security-act-what-companies-need-to-know))
+- "should expect automaker customers to ask for detailed information" ([Holland & Knight](https://www.hklaw.com/en/insights/publications/2026/12/the-connected-vehicle-security-act-what-companies-need-to-know)), even if the supplier has no owners in those countries
